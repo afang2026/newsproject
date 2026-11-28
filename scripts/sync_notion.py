@@ -18,12 +18,12 @@ This is plain text similarity (difflib), not an extra AI call.
 
 Separately, each run's surviving articles are also checked against a
 persistent "Storylines" database (storylines.json tracks it locally, kept to
-a rolling STORYLINE_WINDOW_DAYS window). One AI call per run decides, for
-each article, whether it continues an existing storyline or starts a new
-one; either way it writes a short note on how the article relates to - and,
-where relevant, how different outlets compare on - that storyline. This is
-how "related developments across sources and over time" get linked, as
-opposed to the single-scan executive summary above.
+a rolling STORYLINE_WINDOW_DAYS window). One AI call per batch of articles
+decides, for each article, whether it continues an existing storyline or
+starts a new one; either way it writes a short note on how the article
+relates to - and, where relevant, how different outlets compare on - that
+storyline. This is how "related developments across sources and over time"
+get linked, as opposed to the single-scan executive summary above.
 
 Required environment variables:
   ANTHROPIC_API_KEY
@@ -64,6 +64,7 @@ STORYLINES_STATE_PATH = "storylines.json"
 STATE_RETENTION_DAYS = 10
 STORYLINE_WINDOW_DAYS = 30  # storylines idle longer than this stop being offered as a match
 MAX_STORYLINES_IN_CONTEXT = 50  # keeps the classification prompt bounded even with many active storylines
+STORYLINE_BATCH_SIZE = 12  # articles classified per AI call, see STORYLINE_MAX_TOKENS_CEILING below
 NOTION_VERSION = "2025-09-03"
 ANTHROPIC_VERSION = "2023-06-01"
 CHICAGO = ZoneInfo("America/Chicago")
@@ -349,7 +350,13 @@ def ask_claude_for_executive_summary(processed):
 
 STORYLINE_BASE_TOKENS = 400
 STORYLINE_TOKENS_PER_ITEM = 90  # each assignment is a small JSON object plus a 1-2 sentence note
-STORYLINE_MAX_TOKENS_CEILING = 4000
+STORYLINE_MAX_TOKENS_CEILING = 8000
+# Classifying articles against storylines is batched (STORYLINE_BATCH_SIZE
+# articles per call, against the full active-storyline list each time) so a
+# large backlog can't blow the token ceiling and get silently truncated into
+# unparseable JSON - confirmed live: a cold batch of 7 articles against 0
+# storylines worked, but 50 articles against 7 storylines needed ~5530
+# tokens against a 4000 ceiling and came back as [] for the whole run.
 
 
 def _extract_json_object(text):
@@ -664,58 +671,69 @@ def main():
 
     storylines_state = prune_storylines_state(load_storylines_state(), now)
     now_iso = now.isoformat()
-    # Most-recently-updated first, capped so the classification prompt stays bounded.
+    # Most-recently-updated first; newly-created storylines get inserted at
+    # the front as we go, so later batches in this same run can match them.
     active_storylines = sorted(storylines_state.items(), key=lambda kv: kv[1]["last_updated"], reverse=True)
-    active_storylines = active_storylines[:MAX_STORYLINES_IN_CONTEXT]
-
-    try:
-        assignments = ask_claude_for_storyline_assignments(processed, active_storylines)
-    except urllib.error.URLError as e:
-        print(f"WARN: storyline classification failed, continuing without storyline links: {describe_error(e)}")
-        assignments = []
 
     storyline_titles = [None] * len(processed)  # aligned with `processed`, filled in below
-    for assignment in assignments:
+    for batch_start in range(0, len(processed), STORYLINE_BATCH_SIZE):
+        batch = processed[batch_start : batch_start + STORYLINE_BATCH_SIZE]
+        # Capped fresh each batch (not just once up front) since
+        # active_storylines can grow as new storylines are created mid-run.
+        call_storylines = active_storylines[:MAX_STORYLINES_IN_CONTEXT]
         try:
-            idx = int(assignment["article"])
-            item, ai_take, _ = processed[idx]
-        except (KeyError, TypeError, ValueError, IndexError):
+            assignments = ask_claude_for_storyline_assignments(batch, call_storylines)
+        except urllib.error.URLError as e:
+            print(
+                f"WARN: storyline classification failed for batch starting at "
+                f"{batch_start}, continuing without storyline links for it: {describe_error(e)}"
+            )
             continue
-        note = assignment.get("note", "")
-        if assignment.get("match") == "existing":
+
+        for assignment in assignments:
             try:
-                storyline_idx = int(assignment["storyline"])
-                page_id, info = active_storylines[storyline_idx]
+                local_idx = int(assignment["article"])
+                idx = batch_start + local_idx
+                item, ai_take, _ = processed[idx]
             except (KeyError, TypeError, ValueError, IndexError):
                 continue
-            try:
-                append_storyline_update(page_id, now, item, note)
-                info["article_count"] = info.get("article_count", 1) + 1
-                info["last_updated"] = now_iso
-                update_storyline_properties(page_id, info.get("summary", ""), now_iso, info["article_count"])
-            except urllib.error.URLError as e:
-                print(f"WARN: storyline update failed for {info.get('title', '')[:60]!r}: {describe_error(e)}")
-                continue
-            storylines_state[page_id] = info
-            storyline_titles[idx] = info.get("title")
-        elif assignment.get("match") == "new":
-            new_title = (assignment.get("title") or "").strip()
-            new_summary = (assignment.get("summary") or "").strip()
-            if not new_title:
-                continue
-            try:
-                page_id = create_storyline_page(new_title, new_summary, now_iso)
-                append_storyline_update(page_id, now, item, note)
-            except urllib.error.URLError as e:
-                print(f"WARN: could not create storyline {new_title[:60]!r}: {describe_error(e)}")
-                continue
-            storylines_state[page_id] = {
-                "title": new_title,
-                "summary": new_summary,
-                "last_updated": now_iso,
-                "article_count": 1,
-            }
-            storyline_titles[idx] = new_title
+            note = assignment.get("note", "")
+            if assignment.get("match") == "existing":
+                try:
+                    storyline_idx = int(assignment["storyline"])
+                    page_id, info = call_storylines[storyline_idx]
+                except (KeyError, TypeError, ValueError, IndexError):
+                    continue
+                try:
+                    append_storyline_update(page_id, now, item, note)
+                    info["article_count"] = info.get("article_count", 1) + 1
+                    info["last_updated"] = now_iso
+                    update_storyline_properties(page_id, info.get("summary", ""), now_iso, info["article_count"])
+                except urllib.error.URLError as e:
+                    print(f"WARN: storyline update failed for {info.get('title', '')[:60]!r}: {describe_error(e)}")
+                    continue
+                storylines_state[page_id] = info
+                storyline_titles[idx] = info.get("title")
+            elif assignment.get("match") == "new":
+                new_title = (assignment.get("title") or "").strip()
+                new_summary = (assignment.get("summary") or "").strip()
+                if not new_title:
+                    continue
+                try:
+                    page_id = create_storyline_page(new_title, new_summary, now_iso)
+                    append_storyline_update(page_id, now, item, note)
+                except urllib.error.URLError as e:
+                    print(f"WARN: could not create storyline {new_title[:60]!r}: {describe_error(e)}")
+                    continue
+                info = {
+                    "title": new_title,
+                    "summary": new_summary,
+                    "last_updated": now_iso,
+                    "article_count": 1,
+                }
+                storylines_state[page_id] = info
+                storyline_titles[idx] = new_title
+                active_storylines.insert(0, (page_id, info))
 
     save_storylines_state(storylines_state)
 
