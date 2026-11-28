@@ -1,6 +1,546 @@
 {
-  "generatedAt": "2026-11-28T07:18:57.444599+00:00",
+  "generatedAt": "2026-11-28T19:49:48.153255+00:00",
   "items": [
+    {
+      "id": "28f7593a55be7d53",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government",
+      "summary": "The move comes as Gadi Eisenkot seeks a governing coalition that would remove the Israeli prime minister from power entirely.",
+      "link": "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/",
+      "published": "2026-11-28T18:11:54+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "b0fc2a2f83a536d6",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+      "summary": "The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives.",
+      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+      "published": "2026-11-28T17:58:42+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "0197668f1d5f82fd",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "It’s Boom Times for Old TV Shows. New TV, Not So Much.",
+      "summary": "Fewer original series, decision fatigue and a desire for comfort have viewers escaping to the past.",
+      "link": "https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html",
+      "published": "2026-11-28T17:40:16+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "63709a8581147751",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+      "summary": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
+      "link": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
+      "published": "2026-11-28T17:33:36+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "ab72a65fbf058b5f",
+      "source": "The Wall Street Journal",
+      "section": "Technology",
+      "title": "Smartglasses Are Coming to Work. Is Your Office Ready?",
+      "summary": "The wearable devices make it easy to record surreptitiously, raising unique privacy and legal risks for employers.",
+      "link": "https://www.wsj.com/lifestyle/careers/smartglasses-workplace-privacy-legal-risks-b016c402?mod=rss_Technology",
+      "published": "2026-11-28T17:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
+    },
+    {
+      "id": "1ecf8021e0053bcc",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Israeli strike on Gaza kills 2 Doctors Without Borders staff, charity says",
+      "summary": "At least 17 Doctors Without Borders members have been killed in Gaza since October 2023, the charity said.",
+      "link": "https://www.washingtonpost.com/world/2026/11/28/israeli-strike-gaza-kills-2-doctors-without-borders-staff-charity-says/",
+      "published": "2026-11-28T16:55:16+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "4c1da25e83e0876e",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Why Russia Is Erasing Stalin’s Crimes",
+      "summary": "Across Russia, memorials to victims of Joseph Stalin’s repressive regime are being quietly dismantled as more and more critics of the war in Ukraine are jailed. Our Moscow correspondent Valerie Hopkins takes us to one example of this erasure.",
+      "link": "https://www.nytimes.com/video/world/europe/100000010915175/why-russia-is-erasing-stalins-crimes.html",
+      "published": "2026-11-28T16:28:07+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "68c2a61f02c3a2e3",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Do This to Protect Your Data",
+      "summary": "The cybersecurity expert Nicole Perlroth explains what you can do to help protect your digital information on “The Ezra Klein Show.” The bottom line? “Just assume that someone is trying to compromise you at all times.”",
+      "link": "https://www.nytimes.com/video/opinion/100000011300070/do-this-to-protect-your-data.html",
+      "published": "2026-11-28T16:26:11+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "898b3755f999aef4",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "How Trump Is Shifting America’s Alliances",
+      "summary": "Anne Applebaum joined for a special edition of Washington Week With The Atlantic to discuss how the president’s actions may be distancing the country from its democratic allies.",
+      "link": "https://www.theatlantic.com/national/2026/11/trump-allies-washington-week/689600/?utm_source=feed",
+      "published": "2026-11-28T16:23:01+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "1d86e2e1226e1c74",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
+      "summary": "Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.",
+      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
+      "published": "2026-11-28T16:22:55+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "64d9772ffcd0bf72",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Violent Protests in Albania: What to Know",
+      "summary": "Thousands have marched in student demonstrations over education, the cost of living, and a project linked to Jared Kushner, President Trump’s son-in-law.",
+      "link": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html",
+      "published": "2026-11-28T16:10:23+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "37a3de45aa0b636d",
+      "source": "The Wall Street Journal",
+      "section": "Technology",
+      "title": "Why Strict Privacy Laws Could Make Consumers Share More Personal Data",
+      "summary": "Research finds state regulations in California and Virginia made consumers less anxious and more willing to hand over shopping habits.",
+      "link": "https://www.wsj.com/tech/state-privacy-laws-consumer-data-sharing-3202963d?mod=rss_Technology",
+      "published": "2026-11-28T16:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
+    },
+    {
+      "id": "8432572081200bdf",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
+      "summary": "President Javier Milei of Argentina has taken aim at an oil project planned near the British territory. President Trump has said he is reviewing U.S. neutrality on the dispute.",
+      "link": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
+      "published": "2026-11-28T15:45:00+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "5ba407c4c138fcfe",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
+      "summary": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.",
+      "link": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+      "published": "2026-11-28T15:43:34+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "0d37155862f03c3f",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+      "summary": "The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.",
+      "link": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+      "published": "2026-11-28T15:39:19+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "8eaa97433539e86c",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Princess Kate’s new film talks about cancer and mortality. Here’s what to know.",
+      "summary": "\"Heal,\" a new documentary from Catherine, Princess of Wales, provides an unusually emotional account of her journey with cancer.",
+      "link": "https://www.washingtonpost.com/entertainment/tv/2026/11/28/princess-kates-new-film-talks-about-cancer-mortality-heres-what-know/",
+      "published": "2026-11-28T15:31:45+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "2e808e99e7e7ae4a",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "I Interrogated Saddam Hussein. This Is What We Got Wrong.",
+      "summary": "As the Iraqi dictator’s chief F.B.I. interrogator, I learned how much pre-Iraq war profilers got wrong about him.",
+      "link": "https://www.nytimes.com/2026/11/28/opinion/saddam-hussein-us-iraq-war.html",
+      "published": "2026-11-28T15:17:54+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "a872f6cac66846a5",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
+      "summary": "At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.",
+      "link": "https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html",
+      "published": "2026-11-28T14:48:45+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "a9419de7c05e5ae2",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "U.S. repelled drone incursion at British air base",
+      "summary": "In the mid-November incident at RAF Lakenheath, drones were deflected by U.S. electronic jamming mechanisms and other defenses, officials said Saturday.",
+      "link": "https://www.washingtonpost.com/world/2026/11/28/us-military-repelled-drone-incursion-british-air-base/",
+      "published": "2026-11-28T14:38:49+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "341e335a564d34b1",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "This Winter’s Forecast Could Get Very Weird",
+      "summary": "El Niño and the polar vortex are caught in a tug-of-war.",
+      "link": "https://www.theatlantic.com/science/2026/11/christmas-weather-el-nino-polar-vortex/689554/?utm_source=feed",
+      "published": "2026-11-28T14:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "c9c12734116be40e",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+      "summary": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
+      "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+      "published": "2026-11-28T13:25:27+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "bc302760d2a2aa1d",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "The Familiar Strangeness of Home",
+      "summary": "The complicated nostalgia of reconnecting with our former self",
+      "link": "https://www.theatlantic.com/newsletters/2026/11/familiar-strangeness-family-home-nostalgia/689592/?utm_source=feed",
+      "published": "2026-11-28T13:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "5cfd8ce4d2639a39",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Maybe She’s Born With It. Maybe It’s Aura Farming.",
+      "summary": "Online, charisma is something that can be optimized—and lost.",
+      "link": "https://www.theatlantic.com/culture/2026/11/aura-farming-modern-cool/689472/?utm_source=feed",
+      "published": "2026-11-28T13:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "64af0f12bc5e56a6",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Min Jin Lee: My Origin Story as an American",
+      "summary": "My father, like any ordinary parent, had to figure out how to live.",
+      "link": "https://www.nytimes.com/2026/11/28/opinion/min-jin-lee-nyt-175.html",
+      "published": "2026-11-28T12:24:06+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "a58bdea1f7e16198",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "What the World’s Richest Man Did to the World’s Poorest Children",
+      "summary": "In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.",
+      "link": "https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html",
+      "published": "2026-11-28T12:20:07+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "f8f0f8b403adf1c3",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Americans Have More Riding on the Stock Market Than Ever",
+      "summary": "Plus, a family feud as big as Texas hangs over Houston’s NFL team, and inside China’s $4 billion secondhand luxury boom.",
+      "link": "https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=rss_worldnews",
+      "published": "2026-11-28T12:02:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "788be1228895e2b3",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Trump’s War on the I.C.C. Would Leave Victims Nowhere to Turn",
+      "summary": "As Rodrigo Duterte faces trial, Trump is attacking the court that offers his victims a rare chance at justice.",
+      "link": "https://www.nytimes.com/2026/11/28/opinion/trump-icc-hague-duerte-garganta.html",
+      "published": "2026-11-28T12:00:21+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "1f598885a3410ed1",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "I Survived Auschwitz. A New Play Shows the Leisure Time of My Captors.",
+      "summary": "The SS guards weren’t monsters. They were human. That’s worse.",
+      "link": "https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html",
+      "published": "2026-11-28T12:00:18+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "98a185e363ef39f4",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Wasting Money Is Exactly What A.I. Companies Should Be Doing",
+      "summary": "The boom will waste billions in investments. It’s messy, but still the best way to nurture new tech companies.",
+      "link": "https://www.nytimes.com/2026/11/28/opinion/ai-boom-companies-investments-tech.html",
+      "published": "2026-11-28T12:00:15+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "903329d043f50fa0",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "America’s Power Is Eroding, One Bad Decision at a Time",
+      "summary": "Foreigners are still investing in the United States. But the country’s economic standing is still eroding.",
+      "link": "https://www.nytimes.com/2026/11/28/opinion/trump-america-economic-power.html",
+      "published": "2026-11-28T12:00:11+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "43d70fa1d3e4d091",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "The Civil-Rights Law That Activists Say Prohibits Civil-Rights Programs",
+      "summary": "Conservative advocacy groups are turning to an 1866 statute to say that scholarships and other efforts to help minority groups are no longer legal.",
+      "link": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/?utm_source=feed",
+      "published": "2026-11-28T12:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "4026caee2d2d35fc",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "The Houthis Are the Future of Warfare",
+      "summary": "The fate of the Saudis holds lessons for the U.S.",
+      "link": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/?utm_source=feed",
+      "published": "2026-11-28T12:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "29a1aea7a108cbc4",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Plot Twist newsletter: What the year’s best books (and bestsellers) reveal",
+      "summary": "Alexandra Suich Bass, our culture editor, notes how hard it is to anticipate what will sell well",
+      "link": "https://www.economist.com/culture/2026/11/28/plot-twist-newsletter-what-the-years-best-books-and-bestsellers-reveal",
+      "published": "2026-11-28T11:54:49+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "bbb0bdca37698dac",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways",
+      "summary": "‘Heal,’ a 30-minute authorized documentary released this week, offers glimpses into Catherine’s recovery since her 2024 cancer diagnosis and treatment.",
+      "link": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html",
+      "published": "2026-11-28T11:26:45+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "0b6026141c55b730",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Retail Therapy",
+      "summary": "It’s holiday shopping season. Do not panic.",
+      "link": "https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html",
+      "published": "2026-11-28T11:19:47+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "30a24fffef89ce77",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Checks and Balance newsletter: How GTA helped build the AI revolution",
+      "summary": "John Prideaux, our executive editor, on the unlikely origins of America’s technological supremacy",
+      "link": "https://www.economist.com/united-states/2026/11/28/checks-and-balance-newsletter-how-gta-helped-build-the-ai-revolution",
+      "published": "2026-11-28T11:14:32+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "2396f9ba3748fcc0",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Behind the Story: Canada’s Border Rules Are Splitting Up Haitian Families",
+      "summary": "Asylum seekers coming from the U.S. must qualify for an exception to the Safe Third Country Agreement to make a refugee claim at a Canadian border crossing.",
+      "link": "https://www.nytimes.com/2026/11/28/world/canada/us-border-haitian-families-third-safe-country.html",
+      "published": "2026-11-28T11:00:08+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "336fe698bc2b5a39",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "The shrinking number of prosecutors bringing DOJ’s high-profile cases",
+      "summary": "The Justice Department said it was taking a “more dynamic approach than previous administrations” to staffing its cases.",
+      "link": "https://www.washingtonpost.com/national-security/2026/11/28/shrinking-number-prosecutors-bringing-dojs-high-profile-cases/",
+      "published": "2026-11-28T11:00:01+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "8af4fb2dcb4e9c0e",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "News Quiz for Nov. 28, 2026",
+      "summary": "Test your knowledge of the week’s events with The Wall Street Journal News Quiz.",
+      "link": "https://www.wsj.com/articles/news-quiz-for-nov-28-2026-62cce1b4?mod=rss_worldnews",
+      "published": "2026-11-28T11:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "62c29a96009d470a",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Mexico City seethes over repeated viral episodes of ‘gringo racism’",
+      "summary": "The events have inflamed a wider debate over skyrocketing rental prices, gentrification and a flood of tourism.",
+      "link": "https://www.washingtonpost.com/world/2026/11/28/mexico-city-seethes-over-repeated-viral-episodes-gringo-racism/",
+      "published": "2026-11-28T11:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "c8d6d828672d25cf",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Presidential hopefuls focus on cost and corruption this Thanksgiving",
+      "summary": "Your weekly guide to the biggest news in the 2028 presidential race.",
+      "link": "https://www.washingtonpost.com/politics/2026/11/28/2028-presidential-hopefuls-weigh-costs-corruption-this-thanksgiving/",
+      "published": "2026-11-28T11:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "7e3ce2f359a5aa29",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "S&P Revises Outlook on France’s Credit Rating to Negative From Stable",
+      "summary": "The decision paves the way for a rating downgrade as mounting public debt and political uncertainty threaten the country’s finances.",
+      "link": "https://www.wsj.com/world/europe/s-p-revises-outlook-on-french-credit-rating-to-negative-from-stable-eab7384f?mod=rss_worldnews",
+      "published": "2026-11-28T10:19:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "fd63397e7d6f6235",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps",
+      "summary": "Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.",
+      "link": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
+      "published": "2026-11-28T10:02:18+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "1f930bd910b27766",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish",
+      "summary": "What could have caused the piles of carcasses beneath the mile-and-a-half-long floating bridge that extended Seattle’s light rail across a lake?",
+      "link": "https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html",
+      "published": "2026-11-28T10:02:01+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "b463284c2eb346a4",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Canada’s Arctic Reservists Know the Land. Fewer Young People Do.",
+      "summary": "Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.",
+      "link": "https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html",
+      "published": "2026-11-28T10:00:44+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "928a4c08bcb274e0",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
+      "summary": "The policies were pitched as a salve for aging Americans worried about care costs. Except many insurers flubbed the math.",
+      "link": "https://www.wsj.com/personal-finance/long-term-care-insurance-is-it-worth-it-d1e9f610?mod=rss_markets_main",
+      "published": "2026-11-28T10:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "ba9ec02a61c2f1ee",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "This top Ukrainian commander calls withdrawal from Donbas ‘unacceptable.’ He’s not alone.",
+      "summary": "Uncompromising views like those of Brig. Gen. Andriy Biletsky, the powerful leader of the Vivaldi Offensive, underscore President Volodymyr Zelensky’s limited room to maneuver in peace talks.",
+      "link": "https://www.washingtonpost.com/world/2026/11/28/this-top-ukrainian-commander-calls-withdrawal-donbas-unacceptable-hes-not-alone/",
+      "published": "2026-11-28T10:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "a04f5109b40297da",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Spanish voters are about to get their say on high living costs",
+      "summary": "With a national election Sunday, anger over living costs and a housing crisis could turn younger voters against a leftist government many say they’d otherwise support.",
+      "link": "https://www.washingtonpost.com/world/2026/11/28/spanish-voters-are-about-get-their-say-high-living-costs/",
+      "published": "2026-11-28T10:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "793927ba5ff4ff9e",
+      "source": "The Washington Post",
+      "section": "Business",
+      "title": "She wore yellow to Miley Cyrus’s wedding. I applaud her.",
+      "summary": "Hosts who dictate themed attire get hospitality wrong and can stick guests with unnecessary costs.",
+      "link": "https://www.washingtonpost.com/business/2026/11/28/she-wore-yellow-miley-cyruss-wedding-i-applaud-her/",
+      "published": "2026-11-28T10:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/business"
+    },
+    {
+      "id": "2611c20ea04ca115",
+      "source": "The Washington Post",
+      "section": "Business",
+      "title": "Can’t afford a home? Maybe you should buy one with your parents.",
+      "summary": "Purchasing a home with your parents offers some benefits — but think through the downsides, too.",
+      "link": "https://www.washingtonpost.com/business/2026/11/28/cant-afford-home-maybe-you-should-buy-one-with-your-parents/",
+      "published": "2026-11-28T10:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/business"
+    },
+    {
+      "id": "a04dbb779516acfa",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "How one of America’s least-known senators helped pass the permitting bill",
+      "summary": "Sen. Alan Armstrong (R-Oklahoma), a longtime natural gas industry executive, served as an obsessive cheerleader for the legislation.",
+      "link": "https://www.washingtonpost.com/politics/2026/11/28/alan-armstrong-is-leaving-senate-after-helping-it-pass-permitting-bill/",
+      "published": "2026-11-28T10:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "fc720bc01063b5cc",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "He fought for voting rights for 40 years. Then his party stopped listening.",
+      "summary": "How the Voting Rights Act went from political consensus to bitter partisanship.",
+      "link": "https://www.washingtonpost.com/politics/2026/11/28/republican-fought-voting-rights-40-years-then-his-party-stopped-listening/",
+      "published": "2026-11-28T10:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "7756a526c0940a28",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Baby, baby not?",
+      "summary": "The people choosing to go childfree",
+      "link": "https://www.economist.com/podcasts/2026/11/28/baby-baby-not",
+      "published": "2026-11-28T09:12:40+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "cd6dfed755399b8a",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "A Big Bookstore Arrives Near a Shop on the Corner. This Isn’t a Movie.",
+      "summary": "In a scenario straight out of “You’ve Got Mail,” a Barnes & Noble opened across from an indie bookstore. Some readers are rejoicing.",
+      "link": "https://www.nytimes.com/2026/11/28/nyregion/small-bookstore-barnes-and-noble.html",
+      "published": "2026-11-28T08:00:13+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
     {
       "id": "abe59a0f60787cee",
       "source": "The New York Times",
@@ -12,23 +552,13 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
-      "id": "63709a8581147751",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
-      "summary": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
-      "link": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
-      "published": "2026-11-28T05:01:18+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
       "id": "bb3536079076025f",
       "source": "The New York Times",
       "section": "World",
-      "title": "Abroad, Spain’s Leader Is a Left-Wing Hero. Will He Lose Power at Home?",
+      "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
       "summary": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
       "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
-      "published": "2026-11-28T05:01:09+00:00",
+      "published": "2026-11-28T05:01:10+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
@@ -162,16 +692,6 @@
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
     },
     {
-      "id": "bbb0bdca37698dac",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Princess Kate’s Cancer Documentary ‘Heal’: 3 Takeaways",
-      "summary": "‘Heal,’ a 30-minute authorized documentary released this week, offers glimpses into Catherine’s recovery since her 2024 cancer diagnosis and treatment.",
-      "link": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html",
-      "published": "2026-11-28T01:35:00+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
       "id": "56823ed8f3d49185",
       "source": "The New York Times",
       "section": "Home Page",
@@ -290,16 +810,6 @@
       "link": "https://www.nytimes.com/2026/11/27/business/nvidia-jensen-huang-trump-markets.html",
       "published": "2026-11-27T22:16:28+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "7e3ce2f359a5aa29",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "S&P Revises Outlook on France’s Credit Rating to Negative From Stable",
-      "summary": "The decision paves the way for a rating downgrade as mounting public debt and political uncertainty threaten the country’s finances.",
-      "link": "https://www.wsj.com/world/europe/s-p-revises-outlook-on-french-credit-rating-to-negative-from-stable-eab7384f?mod=rss_worldnews",
-      "published": "2026-11-27T22:08:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
       "id": "cf5800c34303b3a4",
@@ -752,16 +1262,6 @@
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
-      "id": "0197668f1d5f82fd",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "It’s Boom Times for Old TV Shows. New TV, Not So Much.",
-      "summary": "Fewer original series, decision fatigue and a desire for comfort have viewers escaping to the past.",
-      "link": "https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html",
-      "published": "2026-11-27T17:02:48+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
       "id": "7e91ae105d67c931",
       "source": "The Atlantic",
       "section": "All Stories",
@@ -778,7 +1278,7 @@
       "title": "What to Do About the Epidemic of Bad Dogs",
       "summary": "The status quo view of good and bad dog behavior is often deeply unfair to dogs.",
       "link": "https://www.nytimes.com/2026/11/27/opinion/what-to-do-about-the-epidemic-of-bad-dogs.html",
-      "published": "2026-11-27T16:39:59+00:00",
+      "published": "2026-11-27T16:40:00+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
@@ -830,16 +1330,6 @@
       "link": "https://www.wsj.com/opinion/jensen-huangs-bad-lesson-for-students-0f168587?mod=rss_opinion",
       "published": "2026-11-27T16:36:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "4c1da25e83e0876e",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Why Russia Is Erasing Stalin’s Crimes",
-      "summary": "Across Russia, memorials to victims of Joseph Stalin’s repressive regime are being quietly dismantled as more and more critics of the war in Ukraine are jailed. Our Moscow correspondent Valerie Hopkins takes us to one example of this erasure.",
-      "link": "https://www.nytimes.com/video/world/europe/100000010915175/why-russia-is-erasing-stalins-crimes.html",
-      "published": "2026-11-27T16:29:46+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "7b7915bf6ba569e8",
@@ -914,12 +1404,12 @@
     {
       "id": "42787d33eece4f7e",
       "source": "The New York Times",
-      "section": "Home Page",
+      "section": "Business",
       "title": "Black Friday Deals and Holiday Sales Are Big Money for Influencers",
       "summary": "A growing part of a brand’s Black Friday and Cyber Monday marketing strategy rests on paying top dollar for social media influencers to post videos.",
       "link": "https://www.nytimes.com/2026/11/27/business/influencers-black-friday-deals-holiday-shopping.html",
-      "published": "2026-11-27T15:29:05+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+      "published": "2026-11-27T15:29:06+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
     },
     {
       "id": "aac0da8ce510e729",
@@ -1362,6 +1852,16 @@
       "source_url": "https://feeds.washingtonpost.com/rss/business"
     },
     {
+      "id": "0c53811e61aea0b4",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "He Lost His Wife—Then Devised an Estate-Planning Fix Anyone Can Do",
+      "summary": "Grieving heirs often find themselves chasing down critical family information when their loved ones die. Enter the “death box.”",
+      "link": "https://www.wsj.com/personal-finance/death-box-estate-planning-b1c9c7d8?mod=rss_markets_main",
+      "published": "2026-11-27T10:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
       "id": "41e6bec44fb13ef5",
       "source": "The Economist",
       "section": "Latest Stories",
@@ -1398,7 +1898,7 @@
       "title": "Why Is the Trump Administration So Focused on the Threat of Far-Left Terror?",
       "summary": "The administration’s increasing focus on far-left terrorist groups has left many counterterrorism experts confounded.",
       "link": "https://www.nytimes.com/2026/11/27/opinion/international-world/far-left-terrorism-threat-america.html",
-      "published": "2026-11-27T06:29:26+00:00",
+      "published": "2026-11-27T06:29:27+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
@@ -2732,6 +3232,16 @@
       "source_url": "https://www.economist.com/latest/rss.xml"
     },
     {
+      "id": "6b333ae8b0426b6d",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "My Balloon Training for the Macy’s Thanksgiving Day Parade",
+      "summary": "For the 100th parade, our host flew one of its icons.",
+      "link": "https://www.nytimes.com/2026/11/25/podcasts/the-daily/dont-let-go-my-balloon-training-for-the-macys-thanksgiving-day-parade.html",
+      "published": "2026-11-26T10:15:43+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
       "id": "9bf6f622ae806de5",
       "source": "The New York Times",
       "section": "Home Page",
@@ -3458,7 +3968,7 @@
       "title": "Are You Estranged From a Family Member?",
       "summary": "How do you navigate the holidays when you are estranged from family?",
       "link": "https://www.nytimes.com/2026/11/25/opinion/family-holidays-estranged.html",
-      "published": "2026-11-25T21:10:22+00:00",
+      "published": "2026-11-25T21:10:23+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
@@ -3950,16 +4460,6 @@
       "link": "https://www.wsj.com/politics/national-security/no-evidence-china-orchestrated-jensen-huangs-affair-officials-brief-congress-00228bb7?mod=rss_Technology",
       "published": "2026-11-25T15:46:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
-    },
-    {
-      "id": "68c2a61f02c3a2e3",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Do This to Protect Your Data",
-      "summary": "The cybersecurity expert Nicole Perlroth explains what you can do to help protect your digital information on “The Ezra Klein Show.” The bottom line? “Just assume that someone is trying to compromise you at all times.”",
-      "link": "https://www.nytimes.com/video/opinion/100000011300070/do-this-to-protect-your-data.html",
-      "published": "2026-11-25T15:40:38+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
       "id": "8ea6c487602d4281",
@@ -6680,86 +7180,6 @@
       "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/top-financial-advisors-for-retirees?mod=rss_markets_main",
       "published": "2026-11-21T20:45:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "3164b2dc6085d0db",
-      "source": "The New York Times",
-      "section": "Technology",
-      "title": "G.T.A. VI Is a Monumental Human Achievement",
-      "summary": "Anthropic goes public, Jensen Huang wants back in at Nvidia, and software patches seem to be breaking everything. But first, let’s talk about G.T.A.",
-      "link": "https://www.nytimes.com/2026/11/20/podcasts/hardfork-gta6-nvidia-anthropic.html",
-      "published": "2026-11-21T19:12:00+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
-    },
-    {
-      "id": "cec451cdb41e809f",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "WSJ Opinion: Gig Work Is Good Work",
-      "summary": "A recent survey of delivery workers shows that Americans see flexible work as crucial to keeping up with rising prices, says Benjamin Glasner.",
-      "link": "https://www.wsj.com/video/wsj-opinion-gig-work-is-good-work/C4BD38EA-CB0A-45F1-9A92-C99749AF94C8?mod=rss_opinion",
-      "published": "2026-11-21T16:22:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "a904ff6ae804c6e0",
-      "source": "The Wall Street Journal",
-      "section": "Technology",
-      "title": "How to Protect Yourself From Scammers Exploiting Outage Chaos",
-      "summary": "When you get an urgent message about a travel or service disruption, the first rule is: Don’t panic.",
-      "link": "https://www.wsj.com/tech/personal-tech/cyber-scams-tech-outages-tips-a5500927?mod=rss_Technology",
-      "published": "2026-11-21T16:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
-    },
-    {
-      "id": "5077181eb050ca74",
-      "source": "The New York Times",
-      "section": "Technology",
-      "title": "How Jensen Huang Made Humiliation Routine at Nvidia",
-      "summary": "The Nvidia co-founder’s belittling behavior toward employees goes back decades. It once led to a confidential settlement agreement with an executive who said Mr. Huang “terrorized” staff.",
-      "link": "https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html",
-      "published": "2026-11-21T15:55:46+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
-    },
-    {
-      "id": "396a564936b2ce75",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "The Russian POW Camp Where Sex Abuse Became Part of the System",
-      "summary": "The Pakino prison is a microcosm of how Russia is systemizing the sexual abuse of Ukrainian men.",
-      "link": "https://www.wsj.com/world/europe/the-russian-pow-camp-where-sex-abuse-became-part-of-the-system-465d59ef?mod=rss_worldnews",
-      "published": "2026-11-21T15:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "1e9868f1ff19fc00",
-      "source": "The Atlantic",
-      "section": "International",
-      "title": "Fighting a Radical Militia Was Not Part of the Plan",
-      "summary": "Saudi Arabia was looking forward to a frictionless future before the Houthis got involved.",
-      "link": "https://www.theatlantic.com/international/2026/11/houthis-saudi-arabia-war/689532/?utm_source=feed",
-      "published": "2026-11-21T12:00:00+00:00",
-      "source_url": "https://www.theatlantic.com/feed/channel/international/"
-    },
-    {
-      "id": "2992449eb45555a7",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Checks and Balance newsletter: The crowded field for 2028",
-      "summary": "Charlotte Howard, our US editor, on how presidential hopefuls are trying to stand out",
-      "link": "https://www.economist.com/united-states/2026/11/21/checks-and-balance-newsletter-the-crowded-field-for-2028",
-      "published": "2026-11-21T11:04:39+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "1f5d23fc0ca8e7e5",
-      "source": "The New York Times",
-      "section": "Technology",
-      "title": "A New Era of A.I.-Driven Chaos? That Might Just Be Progress.",
-      "summary": "If artificial intelligence is giving rise to outages, cyberattacks and more, it’s consistent with history, in that it shows how new innovations often set off calamitous failure before they make life better.",
-      "link": "https://www.nytimes.com/2026/11/21/science/outages-tech-history.html",
-      "published": "2026-11-21T10:02:10+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
     }
   ]
 }
