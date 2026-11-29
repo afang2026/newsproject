@@ -40,7 +40,10 @@ Required environment variables:
                                       this project directly via the Notion
                                       API, so its property names are fixed:
                                       Title/Summary/Last Updated/Article
-                                      Count/Status).
+                                      Count/Status/Category). Category is
+                                      assigned once, at creation, from the
+                                      fixed STORYLINE_CATEGORIES list - it
+                                      doesn't change as a storyline grows.
 
 Exit codes:
   0 - success, even if some individual items failed
@@ -72,6 +75,21 @@ CHICAGO = ZoneInfo("America/Chicago")
 # Title-similarity thresholds (difflib ratio on normalized titles).
 EXACT_TITLE_THRESHOLD = 0.97  # treat near-identical strings as "same", not just ==
 SIMILAR_TITLE_THRESHOLD = 0.6
+
+# Must exactly match the "Category" select options on the Storylines Notion
+# database (added via a one-time schema migration, not by this script).
+STORYLINE_CATEGORIES = [
+    "Politics & Government",
+    "World & Conflict",
+    "Business & Economy",
+    "Technology & AI",
+    "Science & Health",
+    "Climate & Environment",
+    "Culture & Media",
+    "Society & Opinion",
+    "Personal Finance",
+    "Sports",
+]
 
 MAX_ITEMS_PER_RUN = int(os.environ.get("MAX_ITEMS_PER_RUN", "150"))
 ANTHROPIC_MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-haiku-5-5")
@@ -405,8 +423,11 @@ def ask_claude_for_storyline_assignments(processed, active_storylines):
         "other articles in this batch cover the same development - how "
         "sources compare.\n"
         "- \"new\": it doesn't continue any existing storyline. Give a short "
-        "title (under 8 words), a 1-sentence summary of the storyline, and a "
-        "1-sentence opening note.\n"
+        "title (under 8 words), a 1-sentence summary of the storyline, a "
+        "1-sentence opening note, and a \"category\" - pick exactly ONE from "
+        "this fixed list (copy the string exactly): "
+        + ", ".join(f'"{c}"' for c in STORYLINE_CATEGORIES) + ". Pick whichever "
+        "fits best even if imperfect; never invent a new category.\n"
         "Default to \"new\" whenever there's no genuine existing match - almost "
         "any hard-news or policy/economics/politics article plausibly gets "
         "follow-up coverage later, so it's worth seeding a storyline for even "
@@ -418,7 +439,7 @@ def ask_claude_for_storyline_assignments(processed, active_storylines):
         "in exactly this shape:\n"
         '{"assignments": [{"article": 0, "match": "existing", "storyline": 2, '
         '"note": "..."}, {"article": 1, "match": "new", "title": "...", '
-        '"summary": "...", "note": "..."}]}\n\n'
+        '"summary": "...", "note": "...", "category": "..."}]}\n\n'
         "EXISTING STORYLINES:\n" + "\n".join(storyline_lines) + "\n\n"
         "NEW ARTICLES:\n" + "\n".join(article_lines)
     )
@@ -478,17 +499,20 @@ def append_summary_blocks(page_id, summary_text):
     )
 
 
-def create_storyline_page(title, summary, now_iso):
+def create_storyline_page(title, summary, now_iso, category=None):
+    properties = {
+        "Title": {"title": [{"text": {"content": title[:2000]}}]},
+        "Summary": {"rich_text": [{"text": {"content": summary[:2000]}}]},
+        "Last Updated": {"date": {"start": now_iso}},
+        "Article Count": {"number": 1},
+        "Status": {"select": {"name": "Active"}},
+    }
+    if category in STORYLINE_CATEGORIES:
+        properties["Category"] = {"select": {"name": category}}
     payload = {
         "parent": {"type": "data_source_id", "data_source_id": NOTION_STORYLINES_DATA_SOURCE_ID},
         "icon": {"type": "emoji", "emoji": "🧵"},
-        "properties": {
-            "Title": {"title": [{"text": {"content": title[:2000]}}]},
-            "Summary": {"rich_text": [{"text": {"content": summary[:2000]}}]},
-            "Last Updated": {"date": {"start": now_iso}},
-            "Article Count": {"number": 1},
-            "Status": {"select": {"name": "Active"}},
-        },
+        "properties": properties,
     }
     data = http_json(
         "https://api.notion.com/v1/pages",
@@ -717,10 +741,14 @@ def main():
             elif assignment.get("match") == "new":
                 new_title = (assignment.get("title") or "").strip()
                 new_summary = (assignment.get("summary") or "").strip()
+                new_category = (assignment.get("category") or "").strip()
+                if new_category not in STORYLINE_CATEGORIES:
+                    print(f"WARN: storyline {new_title[:60]!r} got an unrecognized category {new_category!r}, leaving uncategorized")
+                    new_category = None
                 if not new_title:
                     continue
                 try:
-                    page_id = create_storyline_page(new_title, new_summary, now_iso)
+                    page_id = create_storyline_page(new_title, new_summary, now_iso, new_category)
                     append_storyline_update(page_id, now, item, note)
                 except urllib.error.URLError as e:
                     print(f"WARN: could not create storyline {new_title[:60]!r}: {describe_error(e)}")
@@ -730,6 +758,7 @@ def main():
                     "summary": new_summary,
                     "last_updated": now_iso,
                     "article_count": 1,
+                    "category": new_category,
                 }
                 storylines_state[page_id] = info
                 storyline_titles[idx] = new_title
