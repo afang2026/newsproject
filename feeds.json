@@ -1,6 +1,116 @@
 {
-  "generatedAt": "2026-11-29T00:16:48.612720+00:00",
+  "generatedAt": "2026-11-29T06:52:17.479132+00:00",
   "items": [
+    {
+      "id": "b9b082d2fc5eb0bb",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
+      "summary": "Shivani Tirkey was among 3,000 people whose future was thrown into uncertainty in one Indian state after protests over irregularities in tests taken by applicants.",
+      "link": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
+      "published": "2026-11-29T06:06:16+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "73979540d8790a23",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85",
+      "summary": "He was a crucial part of the group’s tight harmonies and contributed lyrics to classic songs, but earned the ire of fans by repeatedly suing his bandmates.",
+      "link": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
+      "published": "2026-11-29T05:11:02+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "f7b8794fa029d114",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "My Knee Is Wrecked. It Opened My Eyes.",
+      "summary": "Life on the wrong side of the Sharpie line is tough but instructive.",
+      "link": "https://www.nytimes.com/2026/11/24/opinion/disability-politics-trump-sharpie-line.html",
+      "published": "2026-11-29T05:02:30+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "8cb5adb1fc98d748",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Afrikaners Cry Foul Over White Supremacy Accusations",
+      "summary": "Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.",
+      "link": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
+      "published": "2026-11-29T05:01:14+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "4b8d5045df4f1a4d",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+      "summary": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
+      "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+      "published": "2026-11-29T05:01:05+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "94031a80a6e273b6",
+      "source": "The New York Times",
+      "section": "Technology",
+      "title": "Looking for the Formula to Stop an Apocalypse",
+      "summary": "Mike Winer and his colleagues are trying to build a mathematical safeguard to keep A.I. under human control. They fear they are running out of time.",
+      "link": "https://www.nytimes.com/2026/11/22/magazine/looking-for-the-formula-to-stop-an-apocalypse.html",
+      "published": "2026-11-29T03:49:44+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+    },
+    {
+      "id": "9a05b52144f8ea44",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "On the Trail With Spain’s Prime Minister, as He Tries to Pull Out a Win",
+      "summary": "Pedro Sánchez, Europe’s most prominent left-wing leader, seems set to lose power in an upcoming election. Our reporter trailed his last-ditch effort to turn his campaign around.",
+      "link": "https://www.nytimes.com/2026/11/21/world/europe/spain-sanchez-interview-election-basketball.html",
+      "published": "2026-11-29T03:19:29+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "5ba407c4c138fcfe",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
+      "summary": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.",
+      "link": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+      "published": "2026-11-29T03:06:38+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "d42f228ccb2b9581",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "India’s Caste Census Spurs Political Reckoning Over Affirmative Action",
+      "summary": "The government is embarking on a massive count of the country’s castes, an effort that is stirring friction over quotas for jobs and schooling.",
+      "link": "https://www.wsj.com/world/india/indias-caste-census-spurs-political-reckoning-over-affirmative-action-f5c22f5e?mod=rss_worldnews",
+      "published": "2026-11-29T03:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "41acad6d15053ff5",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Powerful Storm Is Poised to Inundate Southern California Next Week",
+      "summary": "The storm could bring the biggest rainfall event of the season so far to Southern California and lead to flooding and mudslides, forecasters said.",
+      "link": "https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html",
+      "published": "2026-11-29T01:37:53+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "22da78f49820ce08",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "As Russia Seizes More Private Assets, Even Loyalists Are No Longer Safe",
+      "summary": "Moscow’s accelerating push to nationalize businesses is helping to fund the war and reward Putin’s inner circle.",
+      "link": "https://www.wsj.com/world/russia/as-russia-seizes-more-private-assets-even-loyalists-are-no-longer-safe-6e22ba2b?mod=rss_worldnews",
+      "published": "2026-11-29T01:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
     {
       "id": "3f4d160a3ddc3565",
       "source": "The New York Times",
@@ -8,7 +118,7 @@
       "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
       "summary": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
       "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-      "published": "2026-11-28T23:27:13+00:00",
+      "published": "2026-11-28T23:27:14+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
@@ -114,12 +224,12 @@
     {
       "id": "c9c12734116be40e",
       "source": "The New York Times",
-      "section": "Home Page",
+      "section": "World",
       "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
       "summary": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
       "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-      "published": "2026-11-28T20:20:41+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+      "published": "2026-11-28T20:20:42+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "1f598885a3410ed1",
@@ -148,7 +258,7 @@
       "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
       "summary": "The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives.",
       "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-      "published": "2026-11-28T17:58:42+00:00",
+      "published": "2026-11-28T17:58:43+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
@@ -240,16 +350,6 @@
       "link": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
       "published": "2026-11-28T15:45:00+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "5ba407c4c138fcfe",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
-      "summary": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.",
-      "link": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
-      "published": "2026-11-28T15:43:34+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
     },
     {
       "id": "0d37155862f03c3f",
@@ -4152,16 +4252,6 @@
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
     },
     {
-      "id": "f7b8794fa029d114",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "My Knee Is Wrecked. It Opened My Eyes.",
-      "summary": "Life on the wrong side of the Sharpie line is tough but instructive.",
-      "link": "https://www.nytimes.com/2026/11/24/opinion/disability-politics-trump-sharpie-line.html",
-      "published": "2026-11-25T19:42:26+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
       "id": "dbea7e0a9365d0f3",
       "source": "The New York Times",
       "section": "Home Page",
@@ -7112,16 +7202,6 @@
       "source_url": "https://www.economist.com/latest/rss.xml"
     },
     {
-      "id": "94031a80a6e273b6",
-      "source": "The New York Times",
-      "section": "Technology",
-      "title": "Looking for the Formula to Stop an Apocalypse",
-      "summary": "Mike Winer and his colleagues are trying to build a mathematical safeguard to keep A.I. under human control. They fear they are running out of time.",
-      "link": "https://www.nytimes.com/2026/11/22/magazine/looking-for-the-formula-to-stop-an-apocalypse.html",
-      "published": "2026-11-22T12:27:46+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
-    },
-    {
       "id": "8b4feb63441c0c0c",
       "source": "The Economist",
       "section": "Latest Stories",
@@ -7210,16 +7290,6 @@
       "link": "https://www.wsj.com/personal-finance/retirement/baby-boomers-aging-eec29458?mod=rss_markets_main",
       "published": "2026-11-22T10:00:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "83665c4568db84c3",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "How Kim Jong Un Gets Away With Building Nukes and Ghosting Trump",
-      "summary": "The nuclear arsenal controlled by the North Korean dictator has grown stronger while Washington falls further behind in its quest to dismantle it.",
-      "link": "https://www.wsj.com/world/asia/kim-jong-un-north-korea-trump-2920ff49?mod=rss_worldnews",
-      "published": "2026-11-22T02:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     }
   ]
 }
