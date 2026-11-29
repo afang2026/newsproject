@@ -1,6 +1,76 @@
 {
-  "generatedAt": "2026-11-28T21:24:46.906388+00:00",
+  "generatedAt": "2026-11-29T00:16:48.612720+00:00",
   "items": [
+    {
+      "id": "3f4d160a3ddc3565",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+      "summary": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
+      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+      "published": "2026-11-28T23:27:13+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "6d4dc19b2da78a1b",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Travelers Pack Caution and Patience as They Head to Airports",
+      "summary": "On one of the busiest travel weekends of the year, passengers say they are approaching flights with wary optimism after a series of aviation problems.",
+      "link": "https://www.nytimes.com/2026/11/28/us/travel-worries-thanksgiving-weekend.html",
+      "published": "2026-11-28T23:05:35+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "1d86e2e1226e1c74",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
+      "summary": "Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.",
+      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
+      "published": "2026-11-28T22:56:52+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "777b15abd9cd2282",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+      "summary": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
+      "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
+      "published": "2026-11-28T22:43:59+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "28f7593a55be7d53",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government",
+      "summary": "The move comes as Gadi Eisenkot’s efforts to form a coalition government were gaining steam. Eisenkot and Netanyahu agreed to meet Sunday.",
+      "link": "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/",
+      "published": "2026-11-28T22:30:21+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "0cf4b9f4a6c1c5f3",
+      "source": "The Washington Post",
+      "section": "Business",
+      "title": "Trump-backed crypto token plunges by more than 50 percent overnight",
+      "summary": "World Liberty Financial’s WLFI is down more than 60 percent in the past week, with most of the decline taking place Friday evening.",
+      "link": "https://www.washingtonpost.com/business/2026/11/28/trump-backed-crypto-token-plunges-by-more-than-50-percent-overnight/",
+      "published": "2026-11-28T22:29:15+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/business"
+    },
+    {
+      "id": "788ef47609f8879b",
+      "source": "The Washington Post",
+      "section": "Business",
+      "title": "How much does waiting to claim Social Security increase your monthly benefit?",
+      "summary": "You can claim Social Security retirement benefits at 62, but you may want to wait.",
+      "link": "https://www.washingtonpost.com/business/2026/11/28/how-much-does-waiting-claim-social-security-increase-your-monthly-benefit/",
+      "published": "2026-11-28T21:30:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/business"
+    },
     {
       "id": "47226d8669ce0930",
       "source": "The New York Times",
@@ -22,23 +92,13 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
-      "id": "3f4d160a3ddc3565",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
-      "summary": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
-      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-      "published": "2026-11-28T20:52:08+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
       "id": "cd6dfed755399b8a",
       "source": "The New York Times",
       "section": "Home Page",
       "title": "A Big Bookstore Arrives Near a Shop on the Corner. This Isn’t a Movie.",
       "summary": "In a scenario straight out of “You’ve Got Mail,” a Barnes & Noble opened across from an indie bookstore. Some readers are rejoicing.",
       "link": "https://www.nytimes.com/2026/11/28/nyregion/small-bookstore-barnes-and-noble.html",
-      "published": "2026-11-28T20:51:17+00:00",
+      "published": "2026-11-28T20:51:18+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
@@ -52,16 +112,6 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
-      "id": "777b15abd9cd2282",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
-      "summary": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
-      "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
-      "published": "2026-11-28T20:25:09+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
       "id": "c9c12734116be40e",
       "source": "The New York Times",
       "section": "Home Page",
@@ -70,16 +120,6 @@
       "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
       "published": "2026-11-28T20:20:41+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "28f7593a55be7d53",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government",
-      "summary": "The move comes as Gadi Eisenkot’s efforts to form a coalition government were gaining steam. Eisenkot and Netanyahu agreed to meet Sunday.",
-      "link": "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/",
-      "published": "2026-11-28T20:03:41+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
     },
     {
       "id": "1f598885a3410ed1",
@@ -170,16 +210,6 @@
       "link": "https://www.theatlantic.com/national/2026/11/trump-allies-washington-week/689600/?utm_source=feed",
       "published": "2026-11-28T16:23:01+00:00",
       "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "1d86e2e1226e1c74",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
-      "summary": "Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.",
-      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
-      "published": "2026-11-28T16:22:55+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "64d9772ffcd0bf72",
