@@ -1,15 +1,1175 @@
 {
-  "generatedAt": "2026-12-04T13:18:39.271442+00:00",
+  "generatedAt": "2026-12-05T07:07:28.889552+00:00",
   "items": [
+    {
+      "id": "f6183ec0735c8f44",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
+      "summary": "Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump’s national security adviser.",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
+      "published": "2026-12-05T06:05:49+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "7a7e0e99b45a43ca",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Trump announces Mike Waltz as next White House press secretary",
+      "summary": "Waltz, currently the ambassador to the United Nations and a former congressman from Florida, was the president’s national security adviser before the “Signalgate” scandal.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/04/trump-announces-mike-waltz-new-press-secretary/",
+      "published": "2026-12-05T05:28:39+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "9d768a6de0568fb6",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+      "summary": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
+      "link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+      "published": "2026-12-05T05:24:34+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "b1700f04c6968d4a",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
+      "summary": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.",
+      "link": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+      "published": "2026-12-05T05:01:18+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "2e3d0d1cdd6cb021",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Banished in a Genocide, With Food as One of the Last Links to Home",
+      "summary": "For Rohingya living in refugee camps, displacement threatens their culinary traditions. But still they cook.",
+      "link": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
+      "published": "2026-12-05T05:01:10+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "d2be09f8e73d8562",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+      "summary": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
+      "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "published": "2026-12-05T05:01:08+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "4d5c0ee910cb556a",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "Pepper…and Salt",
+      "summary": "",
+      "link": "https://www.wsj.com/opinion/pepperand-salt-4aef7a32?mod=rss_opinion",
+      "published": "2026-12-05T05:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "7325cdb4557a9f22",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
+      "summary": "The student, Benjamin Day, who was fixated with the television series about a serial killer, lured a woman to “a Dexter-style ‘kill room’” in England in 2025, a judge said.",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
+      "published": "2026-12-05T04:33:16+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "b8472c5d5ebb38f9",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "U.S. military jet goes down near Iran; pilot is safely rescued",
+      "summary": "The aircraft went down as the U.S. military remains locked in a low-grade conflict with Iran that includes strikes on each side.",
+      "link": "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
+      "published": "2026-12-05T04:12:56+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "dff0d3f9cf92a6d6",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
+      "summary": "The reasons for the crash were unclear, including whether the jet was hit by an Iranian missile. The pilot was in the water for less than an hour before he was rescued, officials said.",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+      "published": "2026-12-05T03:56:39+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "9ce2cd78e0696664",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Man Dies A Week After Subway Attack, Family Says",
+      "summary": "The man, Liang Jiecai, 42, had been attacked by three youths, including a 12-year-old, prosecutors said. He had been in a coma ever since, his family said.",
+      "link": "https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html",
+      "published": "2026-12-05T03:53:04+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "d62d9dbe579be4b2",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+      "summary": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
+      "link": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+      "published": "2026-12-05T03:37:41+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "e8759160909ef074",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Fort Hood Execution Resurfaces Pain for Survivors and Victims’ Families",
+      "summary": "Former Maj. Nidal Malik Hasan is scheduled to die by firing squad on Saturday for the 2009 mass shooting. Some survivors and families of the slain plan to watch, while others just want to move on.",
+      "link": "https://www.nytimes.com/2026/12/04/us/fort-hood-hasan-survivors-families.html",
+      "published": "2026-12-05T03:29:47+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "64820429ad889085",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War",
+      "summary": "Speaking to a hawkish audience a month after his party’s midterm elections losses, the president said that in the Iran war, the United States could “finish them off whenever we want.”",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
+      "published": "2026-12-05T03:11:56+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "8a7f8ac5a0099928",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+      "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
+      "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+      "published": "2026-12-05T03:03:13+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "ae853a96af5d3f3d",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "The North Korean Youth Retreat Accused of Indoctrinating Ukrainian Children",
+      "summary": "A claim that Ukrainian children were sent to a North Korean retreat spurred a rancorous exchange of sanctions and envoy recalls.",
+      "link": "https://www.wsj.com/world/north-korea-youth-camp-ukraine-children-0ab4ed90?mod=rss_worldnews",
+      "published": "2026-12-05T03:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "5046af25129c8556",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Eight New Things We Learned From the Jensen Huang Testimony Transcript",
+      "summary": "The Nvidia CEO appeared before House committees earlier this week for a closed-door interview",
+      "link": "https://www.wsj.com/business/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3?mod=rss_worldnews",
+      "published": "2026-12-05T02:27:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "aa98c7500bf70bb2",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "This Should Be Task 1 for Schumer",
+      "summary": "It is a choice between a Democratic majority that can govern and accomplish its goals and one that must explain its failures to a restless electorate.",
+      "link": "https://www.nytimes.com/2026/12/02/opinion/filibuster-democrats-schumer-blue-wave.html",
+      "published": "2026-12-05T02:14:20+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "f6d1f131d193fab8",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go",
+      "summary": "The lawyer by trade was viewed as a steady hand in the wake of the financial crisis, but now some say his cautious approach is costing the bank.",
+      "link": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5?mod=rss_markets_main",
+      "published": "2026-12-05T02:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "5287431ad2a54ee7",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Lessons From Years of Conversation With Warren Buffett",
+      "summary": "The investing legend seemed even more curious and eager to learn in person.",
+      "link": "https://www.wsj.com/finance/investing/lessons-from-years-of-conversation-with-warren-buffett-4837a326?mod=rss_markets_main",
+      "published": "2026-12-05T02:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "8e2b59dcaa4a179f",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Nvidia Should Not Be Too Big to Fail",
+      "summary": "Treating Nvidia like a national champion makes the U.S. more vulnerable and the AI industry more fragile.",
+      "link": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?mod=rss_markets_main",
+      "published": "2026-12-05T02:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "64647fcfa08450e9",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
+      "summary": "President Trump blasted as “cancel culture” a vote by Orange County leaders to remove the film star’s name from the California airport.",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
+      "published": "2026-12-05T01:35:26+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "7bfb0d02c7870cab",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Trump casts ‘America First’ as an extension of Reagan’s legacy",
+      "summary": "The two Republican presidents have presented vastly different conceptions of America’s place in the world.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/04/trump-return-reagans-library-where-his-vision-collides-with-legacy/",
+      "published": "2026-12-05T01:33:29+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "78a653c550705007",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+      "summary": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
+      "link": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+      "published": "2026-12-05T01:27:50+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "7bca1ab85cdb0e0c",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "ICE Agent Shoots a Man in San Antonio, the Police Say",
+      "summary": "A witness and the city’s mayor suggested the man, who was in stable condition, was shot in the back while fleeing. It was the latest in a series of violent encounters involving federal agents in Texas.",
+      "link": "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html",
+      "published": "2026-12-05T01:27:23+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "9123f66cb02a305c",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+      "summary": "Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity to challenge his conviction and death sentence in the federal courts.",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+      "published": "2026-12-05T01:25:15+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "9c3ee994ffe2bee3",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "summary": "The AI chip maker says failures in the reporting of executives’ relationships mean that past audit reports can’t be relied upon.",
+      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+      "published": "2026-12-05T01:19:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "67968d46b92bae93",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Supreme Court declines to halt Fort Hood shooter’s execution by firing squad",
+      "summary": "The Fort Hood gunman was convicted of 13 counts of premeditated murder for the 2009 massacre in Texas.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/04/supreme-court-declines-halt-fort-hood-shooters-execution-by-firing-squad/",
+      "published": "2026-12-05T01:14:38+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "639faddce361b564",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Why Is Israel Holding This Student Without Charges?",
+      "summary": "The Netanyahu government is attacking Arab political participation.",
+      "link": "https://www.nytimes.com/2026/12/04/opinion/israel-arrest-mahdi-tounsi.html",
+      "published": "2026-12-05T01:11:13+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "efa8c0cfbe7df2ef",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Canadian man flies plane over Cuba, drops pamphlets, crash-lands in Florida",
+      "summary": "Steve Mylrea had said he wanted to “liberate Cuba.” He brought his dog, Mexicali.",
+      "link": "https://www.washingtonpost.com/world/2026/12/04/plane-flies-over-cuba-dropping-leaflets-that-challenge-communist-rule/",
+      "published": "2026-12-05T01:03:42+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "ae7454f0bd148b5a",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump’s Truce",
+      "summary": "Jensen Huang’s hearing signaled that lawmakers from both parties want to put national security back at the center of the U.S.-China relationship.",
+      "link": "https://www.wsj.com/politics/policy/nvidia-china-us-relationship-ec968e6b?mod=rss_worldnews",
+      "published": "2026-12-05T01:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "ed679241588f56bc",
+      "source": "The Wall Street Journal",
+      "section": "Technology",
+      "title": "The Literary World Is in Denial About AI",
+      "summary": "An author who incorporates technology into his fiction writes: Embrace the machine or get left behind.",
+      "link": "https://www.wsj.com/arts-culture/books/the-literary-world-is-in-denial-about-ai-28dc0870?mod=rss_Technology",
+      "published": "2026-12-05T01:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
+    },
+    {
+      "id": "7a60c726d017902f",
+      "source": "The New York Times",
+      "section": "Technology",
+      "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+      "summary": "Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.",
+      "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+      "published": "2026-12-05T00:58:32+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+    },
+    {
+      "id": "dacc075f7cc052aa",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "The Key Moment in Jensen Huang’s Senate Testimony",
+      "summary": "The Nvidia C.E.O. seemed particularly unnerved in one telling moment.",
+      "link": "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html",
+      "published": "2026-12-05T00:52:51+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "68a9d203f27b5fd0",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+      "summary": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.",
+      "link": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+      "published": "2026-12-05T00:49:20+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "8867be8dbabdb22e",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+      "summary": "The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+      "published": "2026-12-05T00:39:36+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "84bf75d4cbf4a351",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+      "summary": "Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.",
+      "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "published": "2026-12-05T00:28:51+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "0167086965516896",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+      "summary": "The American jet fighter was flying a mission near the Strait of Hormuz when the plane went down.",
+      "link": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05?mod=rss_worldnews",
+      "published": "2026-12-05T00:03:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "2fc6b6ef407868d9",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
+      "summary": "In a corporate filing, the chip maker said it would miss a deadline to file a quarterly report because it had identified a series of “material weaknesses” within the company.",
+      "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+      "published": "2026-12-04T23:56:41+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "32f5241fb88cb65a",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Looming Execution of Fort Hood Shooter Reverberates in U.S.S. Cole Terror Trial",
+      "summary": "A Navy officer was excused from a jury at Guantánamo Bay after saying a canceled Pentagon plan to livestream the execution hardened his opposition to capital punishment.",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/uss-cole-bombing-fort-hood-shooter.html",
+      "published": "2026-12-04T23:40:13+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "6a056cbeecabbb8e",
+      "source": "The Washington Post",
+      "section": "Business",
+      "title": "AI boom means the world now has more billionaires than ever",
+      "summary": "The number of global billionaires surpassed 3,000 for the first time ever as the AI boom mints new members of the ultra-wealthy.",
+      "link": "https://www.washingtonpost.com/business/2026/12/04/number-global-billionaires-surges-ai-boom/",
+      "published": "2026-12-04T23:15:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/business"
+    },
+    {
+      "id": "23846e499598f3d0",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "Isn’t This News?",
+      "summary": "Networks ignore bipartisan law to let America build.",
+      "link": "https://www.wsj.com/opinion/isnt-this-news-3de2d489?mod=rss_opinion",
+      "published": "2026-12-04T22:57:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "f094eed3fd756609",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Opinion | Congress Can Make a Deal on Tariffs",
+      "summary": "Lawmakers should reclaim trade oversight while upholding the president’s successful agreements.",
+      "link": "https://www.wsj.com/opinion/congress-can-make-a-deal-on-tariffs-fe7e4772?mod=rss_worldnews",
+      "published": "2026-12-04T22:49:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "2b546d7d7fefc66b",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "Judge Chuang’s Misguided Sentence for John Bolton",
+      "summary": "The judge abets a political prosecution by sending the former national security adviser to prison.",
+      "link": "https://www.wsj.com/opinion/john-bolton-prison-sentence-six-months-theodore-chuang-ae78eef1?mod=rss_opinion",
+      "published": "2026-12-04T22:42:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "c8e5c0761f28a6a6",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "Last Chance for a Military Rebuild",
+      "summary": "If Republicans don’t act now, defense will suffer and U.S. deterrence will continue to ebb.",
+      "link": "https://www.wsj.com/opinion/defense-spending-republicans-congress-donald-trump-pentagon-a8043c74?mod=rss_opinion",
+      "published": "2026-12-04T22:40:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "d2195bb9be5e7b69",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Opinion | A Lesson in Digital Fool’s Gold",
+      "summary": "The risk to encryption shows the folly of a Bitcoin stockpile.",
+      "link": "https://www.wsj.com/opinion/bitcoin-crypto-stockpile-donald-trump-nsa-4ae93b20?mod=rss_markets_main",
+      "published": "2026-12-04T22:38:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "05c60ef7e7a0d4a9",
+      "source": "The Washington Post",
+      "section": "Business",
+      "title": "Pentagon releases few details on Hasan execution by firing squad",
+      "summary": "Journalists have been largely left in the dark for Fort Hood execution. Very little is known, including the number of witnesses and makeup of the firing squad.",
+      "link": "https://www.washingtonpost.com/business/2026/12/04/pentagon-promised-media-spectacle-fort-hood-execution-journalists-are-dark/",
+      "published": "2026-12-04T22:36:25+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/business"
+    },
+    {
+      "id": "bdd8d0514d933ca9",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
+      "summary": "Plus, a pilot’s highflying “beef” with Cuba and John Bolton’s prison sentence.",
+      "link": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main",
+      "published": "2026-12-04T22:27:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "c4067690c9afd551",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "I’m Warren Buffett’s Son. How Much Does One Person Need?",
+      "summary": "My dad played by the rules. He knew they were rigged.",
+      "link": "https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html",
+      "published": "2026-12-04T22:22:07+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "ca4657bcf224d7bc",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Ro Khanna’s Clumsy Campaigning",
+      "summary": "The representative is aware that Democratic voters want to see more combative leadership, but his attempts to deliver it keep landing awkwardly.",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/ro-khanna-campaigning-democratic-voters/689687/?utm_source=feed",
+      "published": "2026-12-04T22:21:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "35fad2a07998afb3",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Maybe Jensen Huang Needs a New Lawyer",
+      "summary": "The Nvidia CEO told Congress that he didn’t report his affair. That’s potentially a crime.",
+      "link": "https://www.theatlantic.com/national-security/2026/12/jensen-huang-security-clearance-nvidia/689684/?utm_source=feed",
+      "published": "2026-12-04T22:18:46+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "c837cf084677e00a",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Wall Street’s AI Revival Is Running on Fumes",
+      "summary": "Shares of Nvidia and other artificial-intelligence stocks slumped after withering questions from lawmakers and a slowdown scare from OpenAI.",
+      "link": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
+      "published": "2026-12-04T22:18:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "b107d03d8a80ae94",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "GOP congressman’s travel spending did not violate rules, House panel says",
+      "summary": "The Ethics Committee has closed its case regarding Rep. Lance Gooden (R-Texas), who called the report a vindication.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/04/rep-lance-gooden-r-texas-cleared-ethics-inquiry-into-expenses/",
+      "published": "2026-12-04T22:13:57+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "17f24f1c0e3df3ce",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Opinion | The Spanish Right Wins, and Francisco Franco Is Still Dead",
+      "summary": "The likely next foreign minister says the country will return to normal after years of leftist misrule.",
+      "link": "https://www.wsj.com/opinion/the-spanish-right-wins-and-francisco-franco-is-still-dead-399c2a59?mod=rss_worldnews",
+      "published": "2026-12-04T22:11:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "87236db800f28bb8",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Opinion | Putin Needs an Endgame. Let’s Give Him One",
+      "summary": "The West may seek ‘coexistence’ with Russia’s current leader, but that isn’t the way to achieve peace.",
+      "link": "https://www.wsj.com/opinion/putin-needs-an-endgame-lets-give-him-one-f89988a7?mod=rss_worldnews",
+      "published": "2026-12-04T22:10:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "3f6d3bd030c7611b",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Financial Services Roundup: Market Talk",
+      "summary": "Find insight on National Bank, Deutsche Bank, U.K. bank stocks and more in the latest Market Talks covering financial services.",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-62e0fa44?mod=rss_markets_main",
+      "published": "2026-12-04T22:09:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "320d7a2b2fea748b",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Donald Trump Has Ruined Conspiracy Theories",
+      "summary": "Indulgence in conspiracy theorizing and the appetite to understand the complexities of real conspiracies have drifted further and further apart.",
+      "link": "https://www.nytimes.com/2026/12/03/opinion/jfk-trump-conspiracy-theory.html",
+      "published": "2026-12-04T22:07:14+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "ceaae3dd408cfb19",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
+      "summary": "The Nobel Prize-winning novelist Kazuo Ishiguro explores what it means to be human amid sweeping historical and technological changes.",
+      "link": "https://www.nytimes.com/video/opinion/100000011314592/my-favorite-novel-about-ai-isnt-really-about-ai.html",
+      "published": "2026-12-04T22:03:59+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "14243eb813b38ffa",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+      "summary": "Employers shed jobs in November while the unemployment rate sank, showing a tight supply of workers even with anemic job creation.",
+      "link": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
+      "published": "2026-12-04T22:01:05+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "76d64d7acc3cf60c",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Three Writers Debate Ultraprocessed Food",
+      "summary": "The Trump administration proposed a new definition for ultraprocessed foods.",
+      "link": "https://www.nytimes.com/2026/12/04/opinion/ultraprocessed-foods-maha-rfk-jr.html",
+      "published": "2026-12-04T21:59:40+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "79cec423cfa07c8e",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "summary": "Find insight on oil futures, BP, Harbour Energy and more in the latest Market Talks covering energy and utilities.",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-4b6caff3?mod=rss_markets_main",
+      "published": "2026-12-04T21:57:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "ee30b6f4f0f2e9d4",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "16 Books We Read This Week",
+      "summary": "The rise of military aviation, the father of modern ecology, filming ‘Frasier’ and more.",
+      "link": "https://www.wsj.com/opinion/16-books-we-read-this-week-17ff7b3c?mod=rss_opinion",
+      "published": "2026-12-04T21:57:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "5007a0435190a4cc",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "A Fight Over Money Is Pitting Europe’s Past Against Its Future",
+      "summary": "Some of Europe’s richer countries want to cap EU spending and funnel it to security and tech, while opponents are fighting to keep farm subsidies.",
+      "link": "https://www.wsj.com/world/europe/a-fight-over-money-is-pitting-europes-past-against-its-future-92f31b17?mod=rss_worldnews",
+      "published": "2026-12-04T21:55:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "140f567cc147f777",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "The Real Way A.I. Is Going to Ruin Our Lives",
+      "summary": "Because L.L.M.s are exceptionally good at helping humans deceive one another, they make a cheap and easy vehicle for scams.",
+      "link": "https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html",
+      "published": "2026-12-04T21:54:56+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "ed6174adcd8068c6",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
+      "summary": "In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.",
+      "link": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
+      "published": "2026-12-04T21:54:20+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "e75e58ff679a958b",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Auto & Transport Roundup: Market Talk",
+      "summary": "Find insight on Ford, BMW, Michelin and more in the latest Market Talks covering the auto and transport sector.",
+      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-dcbe767b?mod=rss_markets_main",
+      "published": "2026-12-04T21:53:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "08562f6b60e8f56d",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+      "summary": "U.S. stocks fell sharply after a revenue-growth warning from OpenAI and unconvincing Senate testimony from Nvidia Chief Executive Jensen Huang extended a crisis of confidence in the artificial-intelligence boom.",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6?mod=rss_markets_main",
+      "published": "2026-12-04T21:52:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "fbda2617078d09f5",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "A Win for the Kennedy Center, but Not for Trump",
+      "summary": "The distressed arts complex can finally proceed with a renovation. Only the president is standing in the way.",
+      "link": "https://www.theatlantic.com/culture/2026/12/kennedy-center-renovation/689685/?utm_source=feed",
+      "published": "2026-12-04T21:38:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "c1fb691de4040ef5",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "Why Is the AR-15 America’s Favorite Rifle, and Can States Regulate Them ‘Up the Wazoo’?",
+      "summary": "Stephen Gutowski, a firearms reporter with the Reload, explains why he builds AR-15s in his spare time, what he saw at the Supreme Court during this week's gun case, and how states might react if the Justices strike down bans on \"assault weapons.\"",
+      "link": "https://www.wsj.com/podcasts/opinion-potomac-watch/why-is-the-ar-15-americas-favorite-rifle-and-can-states-regulate-them-up-the-wazoo/34B89BCC-84DF-44AF-8634-C65222C77370?mod=rss_opinion",
+      "published": "2026-12-04T21:29:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "b1ef1cb3a90fd104",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him",
+      "summary": "The industry has learned exactly the wrong lesson.",
+      "link": "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html",
+      "published": "2026-12-04T21:25:19+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "b01a0d927d188387",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "OpenAI Misses Targets",
+      "summary": "Plus, Nvidia’s shares plunge, crypto slide continues and equities fall",
+      "link": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
+      "published": "2026-12-04T21:24:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "c1003f4a6e691c50",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "This Law Opens Up a Huge Opportunity for Democrats",
+      "summary": "There are things for everyone to love and to dislike in the new permitting reform law.",
+      "link": "https://www.nytimes.com/2026/12/04/opinion/democrats-infrastructure-permitting-law.html",
+      "published": "2026-12-04T21:23:46+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "399d2b4bec184ef7",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
+      "summary": "The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.",
+      "link": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
+      "published": "2026-12-04T21:12:39+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "dcee3352f1db797c",
+      "source": "The New York Times",
+      "section": "Technology",
+      "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
+      "summary": "President Trump visited the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday.",
+      "link": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+      "published": "2026-12-04T21:06:07+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+    },
+    {
+      "id": "13001ed4363a1bdc",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "The Humiliation of Jensen Huang",
+      "summary": "And what it means for the balance of power between Silicon Valley and Washington",
+      "link": "https://www.theatlantic.com/podcasts/2026/12/the-humiliation-of-jensen-huang/689670/?utm_source=feed",
+      "published": "2026-12-04T21:06:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "d606ba462cef3b92",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
+      "summary": "The markets were dragged down by Nvidia and other technology companies, with investors also jarred by weaker-than-expected labor market data.",
+      "link": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+      "published": "2026-12-04T21:05:12+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "2be08c6c40ad6146",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
+      "summary": "The Nobel Prize-winning novelist Kazuo Ishiguro explores what it means to be human amid sweeping historical and technological changes.",
+      "link": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
+      "published": "2026-12-04T21:03:22+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "0c31c6a85bf311bc",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Can ultra-processed foods be healthy?",
+      "summary": "A new definition from the American government clarifies how",
+      "link": "https://www.economist.com/science-and-technology/2026/12/04/can-ultra-processed-foods-be-healthy",
+      "published": "2026-12-04T21:01:36+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "011c82b9e596e748",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Eisenkot rebuffs 11th-hour unity government push by Netanyahu",
+      "summary": "As his deadline to form a new Israeli government approaches, opposition leader Gadi Eisenkot is still in talks with the ultra-Orthodox United Torah Judaism party.",
+      "link": "https://www.washingtonpost.com/world/2026/12/04/eisenkot-rebuffs-11th-hour-unity-government-push-by-netanyahu/",
+      "published": "2026-12-04T21:00:01+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "6115888814d7fea2",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Trump touts U.S. chipmaking as he defends embattled Nvidia chief",
+      "summary": "Trump is scheduled to speak at Taiwan Semiconductor Manufacturing Co.’s sprawling Phoenix campus, where the company already makes Nvidia’s Blackwell chips.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/04/trump-tout-us-chipmaking-he-defends-embattled-nvidia-chief/",
+      "published": "2026-12-04T20:57:48+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "c1508b35c46d50b7",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Oil Futures Extend Losses on Supply Outlook",
+      "summary": "Oil futures fell for a second straight session on an abundant supply outlook, ending the week close to where they started.",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97?mod=rss_markets_main",
+      "published": "2026-12-04T20:51:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "e81325356e12e745",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Tracking who Trump is appointing to fill key administration roles",
+      "summary": "Follow President Trump’s progress filling over 800 positions, among about 1,300 that require Senate confirmation, in this tracker from The Washington Post and the Partnership for Public Service.",
+      "link": "https://www.washingtonpost.com/politics/interactive/2025/trump-appointee-tracker/",
+      "published": "2026-12-04T20:28:38+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "5aa65ada28383850",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "U.S. Natural Gas Futures Give Back Some Gains",
+      "summary": "U.S. natural gas futures pulled back after three straight sessions of gains amid a mild start to the winter.",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-give-back-some-gains-65e64b7a?mod=rss_markets_main",
+      "published": "2026-12-04T20:24:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "721c2c72d2b02369",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+      "summary": "Recent intrusions into systems used by the C.I.A., the F.B.I. and the Agriculture Department appear likely to be the work of China-affiliated hackers, officials said.",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+      "published": "2026-12-04T20:22:25+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "101a0f07f591d09c",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "The Interrogation of Jensen Huang",
+      "summary": "Readers react to the dramatic congressional testimony by the Nvidia chief executive. Also: A time for A.I. pacts.",
+      "link": "https://www.nytimes.com/2026/12/04/opinion/jensen-huang-nvidia.html",
+      "published": "2026-12-04T20:18:10+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "2da96527d635f4a6",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+      "summary": "Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.",
+      "link": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
+      "published": "2026-12-04T20:17:51+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "9d179ef1d4478e7d",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "How Terrorists Are Weaponizing A.I.",
+      "summary": "Terrorists are paying A.I. customers just like anyone else. Antonia Juelich, a terrorism researcher at the University of Cambridge, interviewed 27 former Boko Haram militants about how the terrorist organization uses A.I. to upgrade explosives and plan deadly attacks. As Big Tech takes terrorists’ subscription money, it’s clear A.I. labs can’t be trusted to regulate themselves. Fortunately, a fix…",
+      "link": "https://www.nytimes.com/video/opinion/100000011323292/how-terrorists-are-weaponizing-ai.html",
+      "published": "2026-12-04T20:12:44+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "c8f46b211cd2bfdf",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "German Defense Minister Warns U.S. Against Embracing Putin’s Vision for Europe",
+      "summary": "Boris Pistorius said NATO wouldn’t roll back its presence on its eastern flank and cautioned U.S. negotiators against buying into Russian narratives about the causes of the Ukraine war.",
+      "link": "https://www.wsj.com/world/europe/german-defense-minister-warns-u-s-against-embracing-putins-vision-for-europe-d1ac6f53?mod=rss_worldnews",
+      "published": "2026-12-04T20:08:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "00a8284b416dc5ae",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "The A.I. Debt Pile, Explained",
+      "summary": "The A.I. boom is running on debt. And some of the money funding this boom comes from pension funds and insurers — meaning that everyday Americans are exposed to the risks. In this video, the economist Natasha Sarin explains who is financing these data centers, why the risks are growing and whether there’s still time to correct course.",
+      "link": "https://www.nytimes.com/video/opinion/100000011326355/the-ai-debt-pile-explained.html",
+      "published": "2026-12-04T19:58:14+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "be4358eb77ed905b",
+      "source": "The Washington Post",
+      "section": "Business",
+      "title": "Wage growth at lowest level since the height of the pandemic",
+      "summary": "Inflation continues to outpace growth in workers’ earnings, new federal data shows.",
+      "link": "https://www.washingtonpost.com/business/2026/12/04/wage-growth-lowest-level-since-height-pandemic/",
+      "published": "2026-12-04T19:50:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/business"
+    },
+    {
+      "id": "11a74e8ab698d533",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
+      "summary": "U.S. Treasury and European government bond yields extended their falls on Friday after a sharp miss in November’s U.S. employment report.",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
+      "published": "2026-12-04T19:45:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "93b2f080b51fb2e5",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Democrats and Republicans Can Agree on One Thing",
+      "summary": "Jensen Huang is taking them for fools.",
+      "link": "https://www.theatlantic.com/ideas/2026/12/jensen-huang-nvidia-hearing/689678/?utm_source=feed",
+      "published": "2026-12-04T19:41:52+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "eaf7d00ecda0cb53",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
+      "summary": "Tech shares led U.S. stocks lower following Nvidia Chief Executive Jensen Huang’s struggles on Capitol Hill and a Wall Street Journal report that OpenAI is lagging internal revenue targets.",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
+      "published": "2026-12-04T19:41:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "f2b077dc64428f80",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "Is New York’s Government Wasteful? All Signs Point to Yes",
+      "summary": "The Times discovers a blacksmith on the city’s payroll and swoons.",
+      "link": "https://www.wsj.com/opinion/is-new-yorks-government-wasteful-all-signs-point-to-yes-e4e92672?mod=rss_opinion",
+      "published": "2026-12-04T19:38:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "437f55fadbf8454c",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "Higher Education’s Leader of the Opposition",
+      "summary": "Vanderbilt University’s chancellor thinks that a university's role is to educate, not pontificate.",
+      "link": "https://www.wsj.com/opinion/higher-educations-leader-of-the-opposition-13976c0c?mod=rss_opinion",
+      "published": "2026-12-04T19:38:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "9c9fa170ff904a80",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Low-Flying Aircraft Enters Cuban Airspace, Drops Leaflets in ‘Operation Meatstick’",
+      "summary": "A Cuban jet fighter scrambled over Havana after the small plane flew over the city’s Capitol building.",
+      "link": "https://www.wsj.com/world/americas/low-flying-aircraft-enters-cuban-airspace-drops-leaflets-calling-for-freedom-9b63676f?mod=rss_worldnews",
+      "published": "2026-12-04T19:29:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "8c6ec7b7df69690d",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
+      "summary": "Wall Street Journal articles had cast doubt on the fraudster’s background and promise of “guaranteed” returns.",
+      "link": "https://www.wsj.com/finance/investing/ponzi-schemer-paul-regan-sentenced-to-15-years-in-federal-prison-59179181?mod=rss_markets_main",
+      "published": "2026-12-04T19:24:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "5f608a09d0fea4d9",
+      "source": "The New York Times",
+      "section": "Technology",
+      "title": "Jensen Huang’s New Jackets",
+      "summary": "The chief executive of Nvidia ditched the leather at his congressional hearing. Why?",
+      "link": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
+      "published": "2026-12-04T19:15:29+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+    },
+    {
+      "id": "8de7049ffe24a7d7",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Call Me, Ishmael",
+      "summary": "Does reading make you hotter?",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/books-briefing-reading-dating-singles/689679/?utm_source=feed",
+      "published": "2026-12-04T19:15:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "c1d9e6886be02f4c",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Gold Futures Pick Up on Weaker-Than-Expected U.S. Payrolls",
+      "summary": "Gold futures shook off early weakness and settled higher after the November employment report showed an unexpected drop in payrolls.",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
+      "published": "2026-12-04T19:12:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "febc257e62e1f99a",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Former Trump adviser John Bolton sentenced to six months in prison",
+      "summary": "Bolton, who admitted to mishandling classified information, served as national security adviser in Donald Trump’s first term before becoming a critic of the president.",
+      "link": "https://www.washingtonpost.com/national-security/2026/12/04/former-trump-adviser-john-bolton-sentenced-six-months-prison/",
+      "published": "2026-12-04T19:07:20+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "678857faf3a21912",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
+      "summary": "Freedom Holding, run by Kazakhstani Timur Turlov, faked holdings in big deals like Airbnb, the agency says.",
+      "link": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
+      "published": "2026-12-04T18:58:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "71c4a96d842f8061",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
+      "summary": "The flagship cryptocurrency fell to its lowest level since January 2024, amid growing concerns over the security of the cryptography underpinning digital assets.",
+      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
+      "published": "2026-12-04T18:52:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "8fdde56298128a4c",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "World Economic Forum Selects Christine Lagarde as Next Chair",
+      "summary": "The pick comes after months of speculation that the departing ECB head might return to French politics.",
+      "link": "https://www.wsj.com/world/europe/world-economic-forum-selects-christine-lagarde-as-next-chair-18b78f6c?mod=rss_worldnews",
+      "published": "2026-12-04T18:45:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "4dd5f6c311e36fa6",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "The Tiny Ultra-Orthodox Party Set to Play Kingmaker in Israel",
+      "summary": "Gadi Eisenkot will likely need to reach a deal with the United Torah Judaism party to oust Benjamin Netanyahu.",
+      "link": "https://www.wsj.com/world/middle-east/the-tiny-ultra-orthodox-party-set-to-play-kingmaker-in-israel-ea25100e?mod=rss_worldnews",
+      "published": "2026-12-04T18:43:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "b69bbab20d796b14",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Jensen Huang’s Senate Reality Check Signals the Tech Reckoning Ahead",
+      "summary": "The Nvidia CEO has long been able to sell a vision for the future but his version of the present didn’t hold up during a Senate hearing.",
+      "link": "https://www.wsj.com/business/jensen-huang-hearing-tech-reckoning-59ae4571?mod=rss_worldnews",
+      "published": "2026-12-04T18:43:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "f593a4462280f91c",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Trump’s super PAC exhausted hundreds of millions before devastating GOP losses",
+      "summary": "In total, MAGA Inc. poured $471 million into midterms races.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/04/trumps-maga-inc-super-pac-spent-471-million-before-big-gop-losses/",
+      "published": "2026-12-04T18:30:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "d7c6023d24699eed",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "What’s a Neocloud? The A.I. Bet You Didn’t Know You Were Making.",
+      "summary": "The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.",
+      "link": "https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html",
+      "published": "2026-12-04T18:20:01+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "28d0d7061ac2242b",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Marco Rubio Has Disqualified Himself From the Presidency",
+      "summary": "The secretary of state will not save the G.O.P.",
+      "link": "https://www.nytimes.com/2026/12/03/opinion/rubio-trump-presidency-ozturk-iran.html",
+      "published": "2026-12-04T18:18:02+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "6287d617f3903d51",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Christine Lagarde Lands a New Job Running the Davos Forum",
+      "summary": "The World Economic Forum said Ms. Lagarde, the soon-to-be-former president of the European Central Bank, has been offered the top job, and will likely begin in March.",
+      "link": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html",
+      "published": "2026-12-04T18:17:50+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
     {
       "id": "8195d70d5d028ff9",
       "source": "The New York Times",
-      "section": "Home Page",
+      "section": "World",
       "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
       "summary": "The authorities said that the situation was under control.",
       "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-      "published": "2026-12-04T13:08:09+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+      "published": "2026-12-04T18:14:42+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "638e960776c429fc",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Trump says Jensen Huang’s future should largely be determined by lawmakers",
+      "summary": "The statement marked a shift from the president's unbridled support for the Nvidia CEO, whom he continues to defend.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/04/trump-says-jensen-huangs-future-should-largely-be-determined-by-lawmakers/",
+      "published": "2026-12-04T18:11:37+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "3eec793b290127d1",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Do Spain’s Elections Signal a Right-Wing Turn in Europe?",
+      "summary": "Immigration, income inequality and inflation haven’t had the same influence elsewhere that they’ve had in the E.U.",
+      "link": "https://www.nytimes.com/2026/12/02/opinion/europe-conservative-spain-election.html",
+      "published": "2026-12-04T18:11:18+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "10513979e01326da",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "China Is Rebuilding Its Spy Service for the A.I. Contest",
+      "summary": "Once focused on the Communist Party’s political enemies, China’s main spy agency has a new target: Silicon Valley.",
+      "link": "https://www.nytimes.com/2026/12/03/opinion/nvidia-spy-scandal-china.html",
+      "published": "2026-12-04T18:07:01+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "0bacbf1772a2613e",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Donate This Holiday Season: Elevated Access Needs Your Help",
+      "summary": "Elevated Access has helped thousands of people in need.",
+      "link": "https://www.nytimes.com/2026/12/04/opinion/charity-holiday-gift-elevated-access.html",
+      "published": "2026-12-04T17:48:46+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "eb67f6bc195ef5a3",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+      "summary": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.",
+      "link": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+      "published": "2026-12-04T17:47:35+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "eb817139214b8108",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Congress Is Suddenly Remembering How to Do Its Job",
+      "summary": "The Jensen Huang hearing was a preview of what real oversight could look like in the year ahead.",
+      "link": "https://www.theatlantic.com/ideas/2026/12/nvidia-jensen-huang-congress/689675/?utm_source=feed",
+      "published": "2026-12-04T17:45:48+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
     },
     {
       "id": "5606795655bf72a5",
@@ -18,8 +1178,478 @@
       "title": "Explosion at Russian Nuclear-Research Facility Kills Five",
       "summary": "Russian authorities said a fire has been contained and the fatal accident poses no further danger.",
       "link": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews",
-      "published": "2026-12-04T13:06:00+00:00",
+      "published": "2026-12-04T17:43:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "f86731e2cff066a1",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Who is Alice Huang, the woman in the middle of the Nvidia spy scandal?",
+      "summary": "",
+      "link": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal",
+      "published": "2026-12-04T17:35:15+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "874dc551fe556b6e",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "The Duterte dynasty is on trial, in Manila and The Hague",
+      "summary": "Philippine Vice President Sara Duterte-Carpio took the stand in her impeachment trial Friday as her father, former president Rodrigo Duterte, faces the International Criminal Court.",
+      "link": "https://www.washingtonpost.com/world/2026/12/04/duterte-dynasty-is-trial-manila-hague/",
+      "published": "2026-12-04T17:33:45+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "2454f6c5d661d9c0",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Maduro-era judges and their critics vie for seats on Venezuela’s new Supreme Court",
+      "summary": "More than 1,000 candidates have entered Venezuela’s chaotic Supreme Court selection process, a proving ground for the U.S.-brokered path to elections.",
+      "link": "https://www.washingtonpost.com/world/2026/12/04/maduro-era-judges-their-critics-vie-seats-venezuelas-new-supreme-court/",
+      "published": "2026-12-04T17:33:21+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "a09686ecd3d88475",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Here’s the latest.",
+      "summary": "",
+      "link": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-pinned",
+      "published": "2026-12-04T17:33:02+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "c4202e6707344eb5",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Israel Says It Killed Armed Militants in Southern Syria",
+      "summary": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.",
+      "link": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+      "published": "2026-12-04T17:28:55+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "5bc8b624e09736a5",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
+      "summary": "The actions represent an unusual level of interference in an agency that is supposed to be nonpolitical and driven by science.",
+      "link": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html",
+      "published": "2026-12-04T17:26:04+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "09b10e44a37bb875",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "‘Like the Walking Dead’: Life After Iran’s Bloody Crackdown",
+      "summary": "The clampdown on the protests earlier this year has left opponents of the regime in disarray.",
+      "link": "https://www.wsj.com/world/middle-east/like-the-walking-dead-life-after-irans-bloody-crackdown-7f76b7b7?mod=rss_worldnews",
+      "published": "2026-12-04T17:26:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "0f477e6a96c20e48",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
+      "summary": "A set of 10 principles developed after the king hosted a summit of A.I. leaders in Scotland steers away from calling for tough new regulations on the industry.",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
+      "published": "2026-12-04T17:18:53+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "4dea2566f7709578",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+      "summary": "Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.",
+      "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+      "published": "2026-12-04T17:15:03+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "1a70d44dcb16ea38",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "NYSE and Nasdaq Are About to Open Overnight. It’s Only the Beginning.",
+      "summary": "On the night of Dec. 6, exchanges including the Nasdaq and the New York Stock Exchange’s all-electronic sister exchange will open up a new overnight trading session for U.S. stocks and ETFs.",
+      "link": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1?mod=rss_markets_main",
+      "published": "2026-12-04T17:02:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "a1f4fa02578c88de",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "How One Walmart Executive Changed Card Fees Everywhere",
+      "summary": "Mike Cook wanted lower fees and more options for debit cards and credit cards. “To be a great negotiator, you have to be someone who’s not afraid of conflict.”",
+      "link": "https://www.wsj.com/business/walmart-mike-cook-credit-card-fees-visa-mastercard-fedffb2c?mod=rss_markets_main",
+      "published": "2026-12-04T17:01:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "6ad8f5975c56cfd5",
+      "source": "The Wall Street Journal",
+      "section": "Technology",
+      "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
+      "summary": "Senators pressed the Nvidia CEO over conflicting realities between his famously hands-on management style and his testimony about compliance and security.",
+      "link": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=rss_Technology",
+      "published": "2026-12-04T16:59:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
+    },
+    {
+      "id": "8ddc4af0e612a8ff",
+      "source": "The Wall Street Journal",
+      "section": "Technology",
+      "title": "Wave-Powered Buoys Aim to Move Data Centers Out to Sea",
+      "summary": "Plus, testing an AI-designed pain pill, how Tesla is trying to mass produce the driverless Cybercab and the U.S. Army’s modernization push.",
+      "link": "https://www.wsj.com/tech/wave-powered-buoys-aim-to-move-data-centers-out-to-sea-568fc7e2?mod=rss_Technology",
+      "published": "2026-12-04T16:55:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
+    },
+    {
+      "id": "2894f5b6418485b0",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Silicon Valley’s spying problem goes beyond Nvidia.",
+      "summary": "",
+      "link": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/silicon-valleys-spying-problem-goes-beyond-nvidia",
+      "published": "2026-12-04T16:46:12+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "f7c123309f320baf",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Freedom Holding Charged With Defrauding Investors Through Brokerage Firm",
+      "summary": "The SEC said the financial services company was misleading about its overseas brokerage business and financial condition, and now owes customers almost $4 billion.",
+      "link": "https://www.wsj.com/finance/regulation/freedom-holding-charged-with-defrauding-investors-through-brokerage-firm-a60ebb7e?mod=rss_markets_main",
+      "published": "2026-12-04T16:38:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "b81fab8d2641c073",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Can Congress get its act together?",
+      "summary": "Our weekly podcast on America. This week, the potential for bipartisanship in Washington",
+      "link": "https://www.economist.com/podcasts/2026/12/04/can-congress-get-its-act-together",
+      "published": "2026-12-04T16:35:19+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "8b1364b334e68462",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+      "summary": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+      "published": "2026-12-04T16:33:03+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "9554aacaeb385537",
+      "source": "The Washington Post",
+      "section": "Business",
+      "title": "Turn investment losses into tax savings",
+      "summary": "Tax-loss harvesting is a way to offset a stock's slump.",
+      "link": "https://www.washingtonpost.com/business/2026/12/04/turn-investment-losses-into-tax-savings/",
+      "published": "2026-12-04T16:30:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/business"
+    },
+    {
+      "id": "3b2ac13cb49a028f",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "The Importance of Banning Assault Weapons",
+      "summary": "AR-15s and similar weapons are exceptionally dangerous.",
+      "link": "https://www.wsj.com/opinion/the-importance-of-banning-assault-weapons-7c2e864f?mod=rss_opinion",
+      "published": "2026-12-04T16:23:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "0b3c254d1a445c5a",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "The Labor Tensions in Major League Baseball",
+      "summary": "Readers debate the lockout and who’s to blame.",
+      "link": "https://www.wsj.com/opinion/the-labor-tensions-in-major-league-baseball-be44575e?mod=rss_opinion",
+      "published": "2026-12-04T16:23:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "e3233facdf7863b6",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
+      "summary": "Changes in the trajectory of the U.S. population are affecting the shape of the work force.",
+      "link": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+      "published": "2026-12-04T16:22:59+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "64611910f6a40158",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "The Case for Pass/Fail Grades in Medical School",
+      "summary": "Graded tests aren’t always the best way to assess student performance.",
+      "link": "https://www.wsj.com/opinion/the-case-for-pass-fail-grades-in-medical-school-9b579492?mod=rss_opinion",
+      "published": "2026-12-04T16:19:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "9ba667f30b952594",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Opinion | Canada’s Broken Healthcare System Isn’t Worth Envying",
+      "summary": "I couldn’t get a simple colonoscopy scheduled for 10 months.",
+      "link": "https://www.wsj.com/opinion/canadas-broken-healthcare-system-isnt-worth-envying-c3e9aefd?mod=rss_worldnews",
+      "published": "2026-12-04T16:18:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "098a41dc8d16548f",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "Warren Buffett’s True Legacy",
+      "summary": "While he was a great investor, he will also be remembered for his wisdom and character.",
+      "link": "https://www.wsj.com/opinion/warren-buffetts-true-legacy-580afb9b?mod=rss_opinion",
+      "published": "2026-12-04T16:18:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "79f70c4477df8cdb",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+      "summary": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
+      "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+      "published": "2026-12-04T16:14:24+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "739d9135a14fe2c6",
+      "source": "The Washington Post",
+      "section": "Business",
+      "title": "U.S. unexpectedly loses 6,000 jobs in November, as labor market stalls",
+      "summary": "The disappointing data defy President Donald Trump’s bullish views on the country’s economic strength.",
+      "link": "https://www.washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market/",
+      "published": "2026-12-04T16:12:09+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/business"
+    },
+    {
+      "id": "ec51f7131c9a373c",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "The Story Behind Today’s Chickens",
+      "summary": "Chickens used to be scrawny backyard animals, until a government co-sponsored contest and agricultural businesses turbocharged their genetics. Lewis Bollard, managing director of the Farm Animal Welfare Fund, explains the origin of the modern chicken on “The Ezra Klein Show.”",
+      "link": "https://www.nytimes.com/video/opinion/100000011322272/the-story-behind-todays-chickens.html",
+      "published": "2026-12-04T16:00:07+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "4e965856f08d1374",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Drones bring menorahs to Jewish soldiers in Ukraine ahead of Hanukkah",
+      "summary": "Ukraine’s Federation of Jewish Communities organized the air drops ahead of the holiday, launching eight deliveries from a point six miles from the front line.",
+      "link": "https://www.washingtonpost.com/world/2026/12/04/drones-bring-menorahs-jewish-soldiers-ukraine-ahead-hanukkah/",
+      "published": "2026-12-04T16:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "3e1fd5f065910abf",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "A Nebula Close-Up",
+      "summary": "Day 4 of the 2026 Space Telescope Advent Calendar",
+      "link": "https://www.theatlantic.com/photography/2026/12/day-4-2026-space-telescope-advent-calendar-nebula-close/689627/?utm_source=feed",
+      "published": "2026-12-04T15:43:31+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "fce7e088d9c751fd",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Congress puts the pressure on the administration for more Epstein files",
+      "summary": "What happened under Trump this week that you might have missed.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/04/congress-puts-pressure-administration-more-epstein-files/",
+      "published": "2026-12-04T15:34:47+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "d30fd125c7ca5681",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Aaron Rodgers Violated the Code",
+      "summary": "The quarterback misread everyone, especially the fraternity of former players.",
+      "link": "https://www.theatlantic.com/ideas/2026/12/aaron-rodgers-steelers-controversy/689669/?utm_source=feed",
+      "published": "2026-12-04T15:14:49+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "cbaac858a5806a05",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "The Public Interrogation of Jensen Huang",
+      "summary": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened.",
+      "link": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+      "published": "2026-12-04T15:08:51+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "74c57285da747830",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "We Outlawed Animal Cruelty. Except Where It’s Most Common.",
+      "summary": "Most of us are disturbed by the way factory farms treat livestock. Lewis Bollard at Coefficient Giving explains what we can do about it.",
+      "link": "https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
+      "published": "2026-12-04T15:04:06+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "51a0bac72c4bfe8c",
+      "source": "The Wall Street Journal",
+      "section": "Technology",
+      "title": "Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’",
+      "summary": "Plus, OpenAI’s growth stall spooks investors",
+      "link": "https://www.wsj.com/cio-journal/cognitions-3-billion-fundraising-reflects-massive-market-for-intelligence-d74e8409?mod=rss_Technology",
+      "published": "2026-12-04T15:02:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
+    },
+    {
+      "id": "745c0785ecfae356",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Well Informed newsletter: examining the “extreme exercise hypothesis”",
+      "summary": "Everyone agrees that exercise is good for you. But Tim Cross, our senior science writer, asks whether you can overdo it",
+      "link": "https://www.economist.com/science-and-technology/2026/12/04/well-informed-newsletter-examining-the-extreme-exercise-hypothesis",
+      "published": "2026-12-04T14:59:27+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "790935a47af9e3d3",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "5 killed in spontaneous blast at Russian nuclear facility, officials say",
+      "summary": "The Sarov research center, which develops nuclear and conventional weapons, said there is no threat to the public.",
+      "link": "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/",
+      "published": "2026-12-04T14:55:08+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "eaea4397e7ab8272",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Brasília, Where City Planning Went Too Far",
+      "summary": "The joy and excitement of urban life requires an element of surprise.",
+      "link": "https://www.theatlantic.com/ideas/2026/12/urban-planning-cities-brasilia/689663/?utm_source=feed",
+      "published": "2026-12-04T14:35:13+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "5d2cee1e01391ae3",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Dollar Falls as Dismal Payrolls Weigh on Fed Outlook",
+      "summary": "The dollar weakened alongside Treasury yields, as disappointing payrolls data reduced the prospect of prolonged monetary tightening.",
+      "link": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main",
+      "published": "2026-12-04T14:14:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "21dc56a2905fb349",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "You’re About to Make Your Last Mortgage Payment. Now What?",
+      "summary": "You could reward yourself. But then make sure you have enough in cash to cover home repairs. Or consider paying down credit card debt.",
+      "link": "https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html",
+      "published": "2026-12-04T14:00:04+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "fd8509118eab07cf",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "AI Has Resurrected the Wrong Writers",
+      "summary": "Russians have turned Gogol and Tolstoy into AI, which means it’s time for a word stronger than irony .",
+      "link": "https://www.theatlantic.com/books/2026/12/ai-tolstoy-does-not-want-you-use-ai/689660/?utm_source=feed",
+      "published": "2026-12-04T14:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "e1b2f304b5e56d5d",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Photos of the Week: Meat Bags, Tom Turkey, Gingerbread Village",
+      "summary": "A home in Germany filled with 650 Christmas trees, a holiday light show in Athens, a postponed Thanksgiving Day Parade in New York City, ice structures being built in China, and much more",
+      "link": "https://www.theatlantic.com/photography/2026/12/photos-of-the-week-meat-bags-tom-turkey-gingerbread-village/689659/?utm_source=feed",
+      "published": "2026-12-04T14:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "07eb02be6afd3f38",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Will the UN’s next leader be its last?",
+      "summary": "With the old world order crumbling, the choice of secretary-general has never felt more consequential",
+      "link": "https://www.economist.com/interactive/1843/2026/12/04/will-the-uns-next-leader-be-its-last",
+      "published": "2026-12-04T13:59:06+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "a052f13c3f769825",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
+      "summary": "The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.",
+      "link": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
+      "published": "2026-12-04T13:55:06+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "e50dc4c0d08a3689",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "The Smallest Coup in the World",
+      "summary": "The mayor of Newbern, Alabama, won reelection in a landslide. So why did some townspeople keep resisting him?",
+      "link": "https://www.theatlantic.com/magazine/2027/01/patrick-braxton-newbern-alabama-mayor/689403/?utm_source=feed",
+      "published": "2026-12-04T13:30:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "3d0848173015d26c",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Edmundo González, who proved he beat Maduro in 2024 vote, returns to Venezuela",
+      "summary": "He had fled his country two years ago after Venezuelan authorities claimed Nicolás Maduro was the winner and issued a warrant for his arrest.",
+      "link": "https://www.washingtonpost.com/world/2026/12/04/edmundo-gonzlez-who-proved-he-beat-maduro-2024-vote-returns-venezuela/",
+      "published": "2026-12-04T13:30:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "4aa1ea88d9d894ed",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "California Judge Likely to Rule Against Tesla in Racism Case",
+      "summary": "A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area.",
+      "link": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
+      "published": "2026-12-04T13:28:34+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "42aa60428f43d9f4",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Moscow threatens retaliation after U.S. arrests Russian journalist",
+      "summary": "Mikhail Akinchenko, a correspondent for state-run Channel One, was taken into custody this week outside Washington. The broadcaster was put under U.S. sanctions in 2022.",
+      "link": "https://www.washingtonpost.com/world/2026/12/04/russia-threatens-retaliation-after-us-arrests-journalist-mikhail-akinchenko/",
+      "published": "2026-12-04T13:14:59+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
     },
     {
       "id": "2e627e10c8cdcbee",
@@ -118,7 +1748,7 @@
       "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
       "summary": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
       "link": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
-      "published": "2026-12-04T12:38:51+00:00",
+      "published": "2026-12-04T12:38:52+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
@@ -142,16 +1772,6 @@
       "source_url": "https://feeds.washingtonpost.com/rss/politics"
     },
     {
-      "id": "4aa1ea88d9d894ed",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "California Judge Likely to Rule Against Tesla in Racism Case",
-      "summary": "A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area.",
-      "link": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
-      "published": "2026-12-04T12:23:26+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
       "id": "34bce8eaf9829e90",
       "source": "The New York Times",
       "section": "Home Page",
@@ -159,26 +1779,6 @@
       "summary": "Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.",
       "link": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
       "published": "2026-12-04T12:21:51+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "5d2cee1e01391ae3",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Dollar Could Rise Further if Fed Signals Back-To-Back Hikes",
-      "summary": "The euro fell against the dollar, and the greenback will likely strengthen if the Federal Reserve raises interest rates on Wednesday and signals another increase for January.",
-      "link": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main",
-      "published": "2026-12-04T12:19:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "4dea2566f7709578",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
-      "summary": "Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.",
-      "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
-      "published": "2026-12-04T12:12:41+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
@@ -212,16 +1812,6 @@
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
     },
     {
-      "id": "8b1364b334e68462",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript",
-      "summary": "A purported conversation between the French and British leaders is widely considered bogus. So why is Moscow so eager to spread it?",
-      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
-      "published": "2026-12-04T11:50:04+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
       "id": "21ffee3fce5051b7",
       "source": "The New York Times",
       "section": "Home Page",
@@ -250,16 +1840,6 @@
       "link": "https://www.wsj.com/finance/investing/potato-chips-are-trouncing-microchips-dont-overpay-8a413546?mod=rss_markets_main",
       "published": "2026-12-04T11:30:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "0bacbf1772a2613e",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Donate This Holiday Season: Elevated Access Needs Your Help",
-      "summary": "Elevated Access has helped thousands of people in need.",
-      "link": "https://www.nytimes.com/2026/12/04/opinion/charity-holiday-gift-elevated-access.html",
-      "published": "2026-12-04T11:26:27+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
       "id": "2132a22c7ec31039",
@@ -310,16 +1890,6 @@
       "link": "https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html",
       "published": "2026-12-04T11:08:37+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
-    },
-    {
-      "id": "cbaac858a5806a05",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "The Public Interrogation of Jensen Huang",
-      "summary": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened.",
-      "link": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
-      "published": "2026-12-04T11:01:39+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
     },
     {
       "id": "6febd338a91f2dcf",
@@ -412,26 +1982,6 @@
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
     },
     {
-      "id": "7a60c726d017902f",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
-      "summary": "Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.",
-      "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
-      "published": "2026-12-04T10:04:12+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "639faddce361b564",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Why Is Israel Holding This Student Without Charges?",
-      "summary": "The Netanyahu government is attacking Arab political participation.",
-      "link": "https://www.nytimes.com/2026/12/04/opinion/israel-arrest-mahdi-tounsi.html",
-      "published": "2026-12-04T10:04:04+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
       "id": "8de86aaa9bf9e7a6",
       "source": "The New York Times",
       "section": "Home Page",
@@ -442,36 +1992,6 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
-      "id": "74c57285da747830",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "How to Help Hundreds of Billions of Animals",
-      "summary": "Most of us are disturbed by the way factory farms treat livestock. Lewis Bollard at Coefficient Giving explains what we can do about it.",
-      "link": "https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
-      "published": "2026-12-04T10:03:53+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "78a653c550705007",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
-      "summary": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
-      "link": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-      "published": "2026-12-04T10:02:55+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "399d2b4bec184ef7",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Are Tech Stocks a Bargain or Are They Heading for Trouble?",
-      "summary": "The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.",
-      "link": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
-      "published": "2026-12-04T10:02:49+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
       "id": "c51ea973c5c6a971",
       "source": "The New York Times",
       "section": "Home Page",
@@ -480,16 +2000,6 @@
       "link": "https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html",
       "published": "2026-12-04T10:02:41+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "d7c6023d24699eed",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Do You Know What a Neocloud Is? Your Retirement Fund Might.",
-      "summary": "The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.",
-      "link": "https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html",
-      "published": "2026-12-04T10:02:41+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
       "id": "ba9e1972c7d72bae",
@@ -512,32 +2022,12 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
-      "id": "11a74e8ab698d533",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report",
-      "summary": "Treasury and European government bond yields fell as equity and cryptocurrency market jitters continued.",
-      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
-      "published": "2026-12-04T10:02:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
       "id": "b6ff7dc7ced4f0d1",
       "source": "The New York Times",
       "section": "Home Page",
       "title": "She Lived Out of a Car as a Child. Soon She’ll Lead the Texas Supreme Court.",
       "summary": "The first female chief justice elected to the high court, Maggie Ellis is part of a wave of Democratic judges who could reshape Texas law.",
       "link": "https://www.nytimes.com/2026/12/04/us/maggie-ellis-texas-supreme-court.html",
-      "published": "2026-12-04T10:01:52+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "140f567cc147f777",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "The Real Way A.I. Is Going to Ruin Our Lives",
-      "summary": "Because L.L.M.s are exceptionally good at helping humans deceive one another, they make a cheap and easy vehicle for scams.",
-      "link": "https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html",
       "published": "2026-12-04T10:01:52+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
@@ -568,7 +2058,7 @@
       "title": "10 Best Video Games of 2026: G.T.A. 6 and More",
       "summary": "Many of the year’s standout games, including G.T.A. VI and Big Walk, are deeply concerned with relationships and what it means to find connection.",
       "link": "https://www.nytimes.com/2026/12/04/arts/best-video-games-2026.html",
-      "published": "2026-12-04T10:00:45+00:00",
+      "published": "2026-12-04T10:00:46+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
     },
     {
@@ -578,6 +2068,16 @@
       "title": "Don’t Count Out ‘Bloomies’",
       "summary": "Barneys is dead. Saks, Neiman Marcus and Bergdorf Goodman are not long out of bankruptcy. But Bloomingdale’s is ready for the moment.",
       "link": "https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html",
+      "published": "2026-12-04T10:00:28+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "4c152dbb0fe798ae",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Don’t Count Out ‘Bloomie’s’",
+      "summary": "Barneys is dead. Saks, Neiman Marcus and Bergdorf Goodman are not long out of bankruptcy. But Bloomingdale’s is ready for the moment.",
+      "link": "https://www.nytimes.com/2026/12/04/style/bloomingdales-department-store.html",
       "published": "2026-12-04T10:00:28+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
     },
@@ -600,16 +2100,6 @@
       "link": "https://www.washingtonpost.com/business/2026/12/04/here-how-get-good-medicare-prescription-drug-plan/",
       "published": "2026-12-04T10:00:00+00:00",
       "source_url": "https://feeds.washingtonpost.com/rss/business"
-    },
-    {
-      "id": "7bfb0d02c7870cab",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Trump to return to Reagan’s library, where his vision collides with a legacy",
-      "summary": "The two Republican presidents have presented vastly different conceptions of America’s place in the world.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/04/trump-return-reagans-library-where-his-vision-collides-with-legacy/",
-      "published": "2026-12-04T10:00:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
     },
     {
       "id": "9de6a05a33550eab",
@@ -662,16 +2152,6 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
     },
     {
-      "id": "eaf7d00ecda0cb53",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Stock Futures Lower as Tech Jitters Return on OpenAI Revenue Concerns",
-      "summary": "U.S. stock futures were lower on revived fears over the sustainability of a tech-led market rebound.",
-      "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
-      "published": "2026-12-04T09:32:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
       "id": "d12124abed243f11",
       "source": "The New York Times",
       "section": "World",
@@ -680,26 +2160,6 @@
       "link": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
       "published": "2026-12-04T09:25:30+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "c1d9e6886be02f4c",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Gold Futures Drop on Stronger Dollar, With Focus on U.S. Jobs Data",
-      "summary": "Gold prices fell on a stronger dollar ahead of U.S. nonfarm payrolls expected later on Friday.",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
-      "published": "2026-12-04T09:18:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "71c4a96d842f8061",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Bitcoin Falls Further on Mounting Encryption Security Concerns",
-      "summary": "Bitcoin extended its losses to reach a 28-month low on Friday on growing concerns over the security of the cryptography underpinning digital assets.",
-      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
-      "published": "2026-12-04T09:08:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
     },
     {
       "id": "144ddae11c7579d8",
@@ -720,16 +2180,6 @@
       "link": "https://www.wsj.com/world/russia/moscow-threatens-the-west-over-a-call-the-u-k-and-france-say-didnt-happen-2fdfb24c?mod=rss_worldnews",
       "published": "2026-12-04T08:29:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "8a7f8ac5a0099928",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
-      "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
-      "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-      "published": "2026-12-04T07:45:53+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "40858d319b011cf9",
@@ -768,7 +2218,7 @@
       "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
       "summary": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
       "link": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-      "published": "2026-12-04T06:28:41+00:00",
+      "published": "2026-12-04T06:28:42+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
@@ -838,18 +2288,8 @@
       "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
       "summary": "The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.",
       "link": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
-      "published": "2026-12-04T04:52:09+00:00",
+      "published": "2026-12-04T04:52:10+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "6ad8f5975c56cfd5",
-      "source": "The Wall Street Journal",
-      "section": "Technology",
-      "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
-      "summary": "Senators pressed the Nvidia CEO over conflicting realities between his famously hands-on management style and his testimony about compliance and security.",
-      "link": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=rss_Technology",
-      "published": "2026-12-04T02:33:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
     },
     {
       "id": "3014f41de3ac9cc8",
@@ -879,16 +2319,6 @@
       "summary": "CEO Greg Abel faces investors far less tolerant of what makes Berkshire different—and far more willing to share those views when the stock underperforms.",
       "link": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=rss_markets_main",
       "published": "2026-12-04T02:04:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "c1508b35c46d50b7",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Oil Muted as Positive Supply Signs Vie With War Risks",
-      "summary": "Oil prices were subdued at the start of the Asian session after declining as the prospect of oversupply overshadowed continued concerns about hostilities in the Middle East.",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97?mod=rss_markets_main",
-      "published": "2026-12-04T02:02:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
     },
     {
@@ -922,16 +2352,6 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
     },
     {
-      "id": "dacc075f7cc052aa",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "The Key Moment in Jensen Huang’s Senate Testimony",
-      "summary": "The Nvidia C.E.O. seemed particularly unnerved in one telling moment.",
-      "link": "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html",
-      "published": "2026-12-04T01:46:45+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
       "id": "a09c10face9d66b2",
       "source": "The Atlantic",
       "section": "All Stories",
@@ -940,16 +2360,6 @@
       "link": "https://www.theatlantic.com/newsletters/2026/12/what-the-aids-crisis-left-behind/689665/?utm_source=feed",
       "published": "2026-12-04T00:48:00+00:00",
       "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "5f608a09d0fea4d9",
-      "source": "The New York Times",
-      "section": "Technology",
-      "title": "Jensen Huang’s New Jackets",
-      "summary": "The chief executive of Nvidia ditched the leather at his congressional hearing. Why?",
-      "link": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
-      "published": "2026-12-04T00:26:24+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
     },
     {
       "id": "c3ede9fb0f26d30b",
@@ -1030,16 +2440,6 @@
       "link": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main",
       "published": "2026-12-03T23:07:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "320d7a2b2fea748b",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Donald Trump Has Ruined Conspiracy Theories",
-      "summary": "Indulgence in conspiracy theorizing and the appetite to understand the complexities of real conspiracies have drifted further and further apart.",
-      "link": "https://www.nytimes.com/2026/12/03/opinion/jfk-trump-conspiracy-theory.html",
-      "published": "2026-12-03T22:55:32+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
       "id": "cba06b741e2f1e66",
@@ -1158,7 +2558,7 @@
       "title": "So Many Honey Traps, So Little Time",
       "summary": "The hive mind takes many forms.",
       "link": "https://www.nytimes.com/2026/12/03/opinion/huang-trump-schumer-caine.html",
-      "published": "2026-12-03T22:23:56+00:00",
+      "published": "2026-12-03T22:23:57+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
@@ -1176,19 +2576,9 @@
       "source": "The New York Times",
       "section": "Opinion",
       "title": "Disney Doesn’t Want You to See ‘Song of the South’",
-      "summary": "The case for watching ‘Song of the South’",
+      "summary": "The case for watching “Song of the South”",
       "link": "https://www.nytimes.com/2026/12/03/opinion/song-south-disney-movie.html",
-      "published": "2026-12-03T22:06:40+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "c4067690c9afd551",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "I’m Warren Buffett’s Son. How Much Does One Person Need?",
-      "summary": "My dad played by the rules. He knew they were rigged.",
-      "link": "https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html",
-      "published": "2026-12-03T22:02:39+00:00",
+      "published": "2026-12-03T22:06:41+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
@@ -1282,16 +2672,6 @@
       "source_url": "https://feeds.washingtonpost.com/rss/politics"
     },
     {
-      "id": "28d0d7061ac2242b",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Marco Rubio Has Disqualified Himself From the Presidency",
-      "summary": "The secretary of state will not save the G.O.P.",
-      "link": "https://www.nytimes.com/2026/12/03/opinion/rubio-trump-presidency-ozturk-iran.html",
-      "published": "2026-12-03T21:36:39+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
       "id": "f304544655807d9b",
       "source": "The Wall Street Journal",
       "section": "Markets",
@@ -1328,7 +2708,7 @@
       "title": "We Analyzed the Opinion Essays You Shared Most This Year. Are You OK?",
       "summary": "The year in Opinion, wrapped.",
       "link": "https://www.nytimes.com/2026/12/03/opinion/spotify-wrapped-nyt.html",
-      "published": "2026-12-03T21:14:39+00:00",
+      "published": "2026-12-03T21:14:40+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
@@ -1582,16 +2962,6 @@
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
     },
     {
-      "id": "9d179ef1d4478e7d",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "How Terrorists Are Weaponizing A.I.",
-      "summary": "Terrorists are paying A.I. customers just like anyone else. Antonia Juelich, a terrorism researcher at the University of Cambridge, interviewed 27 former Boko Haram militants about how the terrorist organization uses A.I. to upgrade explosives and plan deadly attacks. As Big Tech takes terrorists’ subscription money, it’s clear A.I. labs can’t be trusted to regulate themselves. Fortunately, a fix…",
-      "link": "https://www.nytimes.com/video/opinion/100000011323292/how-terrorists-are-weaponizing-ai.html",
-      "published": "2026-12-03T18:59:28+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
       "id": "0e3a5ebef8e685e6",
       "source": "The Wall Street Journal",
       "section": "Markets",
@@ -1620,16 +2990,6 @@
       "link": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
       "published": "2026-12-03T18:44:40+00:00",
       "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "e81325356e12e745",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Tracking who Trump is appointing to fill key administration roles",
-      "summary": "Follow President Trump’s progress filling over 800 positions, among about 1,300 that require Senate confirmation, in this tracker from The Washington Post and the Partnership for Public Service.",
-      "link": "https://www.washingtonpost.com/politics/interactive/2025/trump-appointee-tracker/",
-      "published": "2026-12-03T18:41:52+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
     },
     {
       "id": "d025352c6f8340c6",
@@ -1720,6 +3080,16 @@
       "link": "https://www.theatlantic.com/ideas/2026/12/investing-warren-buffett-berkshire-hathaway/689647/?utm_source=feed",
       "published": "2026-12-03T17:47:00+00:00",
       "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "1a1f69b72da6d012",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "New timeline discrepancies emerge during Jensen Huang’s testimony.",
+      "summary": "",
+      "link": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony",
+      "published": "2026-12-03T17:38:37+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
     },
     {
       "id": "d96cbbb0da921f23",
@@ -2612,16 +3982,6 @@
       "source_url": "https://feeds.washingtonpost.com/rss/politics"
     },
     {
-      "id": "79f70c4477df8cdb",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
-      "summary": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
-      "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-      "published": "2026-12-03T13:48:13+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
       "id": "14a9d31c48ca8053",
       "source": "The Wall Street Journal",
       "section": "Markets",
@@ -2730,16 +4090,6 @@
       "link": "https://www.economist.com/interactive/briefing/2026/12/03/china-is-defying-the-laws-of-economics-to-manufacture-ever-more",
       "published": "2026-12-03T12:10:14+00:00",
       "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "b1ef1cb3a90fd104",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him",
-      "summary": "The industry has learned exactly the wrong lesson.",
-      "link": "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html",
-      "published": "2026-12-03T12:02:31+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
       "id": "82bcb935ad0f2cd1",
@@ -3232,16 +4582,6 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
-      "id": "10513979e01326da",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "China Is Rebuilding Its Spy Service for the A.I. Contest",
-      "summary": "Once focused on the Communist Party’s political enemies, China’s main spy agency has a new target: Silicon Valley.",
-      "link": "https://www.nytimes.com/2026/12/03/opinion/nvidia-spy-scandal-china.html",
-      "published": "2026-12-03T06:00:06+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
       "id": "2a53b1f87d681d56",
       "source": "The New York Times",
       "section": "World",
@@ -3632,16 +4972,6 @@
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
     },
     {
-      "id": "aa98c7500bf70bb2",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "This Should Be Task 1 for Schumer",
-      "summary": "It is a choice between a Democratic majority that can govern and accomplish its goals and one that must explain its failures to a restless electorate.",
-      "link": "https://www.nytimes.com/2026/12/02/opinion/filibuster-democrats-schumer-blue-wave.html",
-      "published": "2026-12-02T21:52:35+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
       "id": "ff16225a113f3eb9",
       "source": "The Wall Street Journal",
       "section": "Markets",
@@ -3752,16 +5082,6 @@
       "source_url": "https://feeds.washingtonpost.com/rss/politics"
     },
     {
-      "id": "3eec793b290127d1",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Do Spain’s Elections Signal a Right-Wing Turn in Europe?",
-      "summary": "Immigration, income inequality and inflation haven’t had the same influence elsewhere that they’ve had in the E.U.",
-      "link": "https://www.nytimes.com/2026/12/02/opinion/europe-conservative-spain-election.html",
-      "published": "2026-12-02T21:04:40+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
       "id": "1d377d74814dbfba",
       "source": "The Washington Post",
       "section": "Politics",
@@ -3780,16 +5100,6 @@
       "link": "https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html",
       "published": "2026-12-02T21:02:35+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "ed6174adcd8068c6",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
-      "summary": "In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.",
-      "link": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
-      "published": "2026-12-02T20:58:12+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "f885a1a81082a1a7",
@@ -4238,7 +5548,7 @@
       "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
       "summary": "Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production.",
       "link": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
-      "published": "2026-12-02T16:28:19+00:00",
+      "published": "2026-12-02T16:28:20+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
@@ -6162,6 +7472,16 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
     },
     {
+      "id": "5cd50778c5fea5e6",
+      "source": "The New York Times",
+      "section": "Technology",
+      "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
+      "summary": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.",
+      "link": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthropic-crack-code.html",
+      "published": "2026-12-01T16:47:02+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+    },
+    {
       "id": "848fb35d033a5c4c",
       "source": "The Wall Street Journal",
       "section": "World News",
@@ -6662,16 +7982,6 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
-      "id": "2be08c6c40ad6146",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
-      "summary": "The Nobel Prize-winning novelist Kazuo Ishiguro explores what it means to be human amid sweeping historical and technological changes.",
-      "link": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
-      "published": "2026-12-01T10:04:06+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
       "id": "b1f0317478cb5748",
       "source": "The New York Times",
       "section": "Technology",
@@ -6730,16 +8040,6 @@
       "link": "https://www.washingtonpost.com/politics/2026/12/01/supreme-court-hear-case-ar-15-bans-sandy-hook-mom-fought/",
       "published": "2026-12-01T10:00:00+00:00",
       "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "ceaae3dd408cfb19",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
-      "summary": "The Nobel Prize-winning novelist Kazuo Ishiguro explores what it means to be human amid sweeping historical and technological changes.",
-      "link": "https://www.nytimes.com/video/opinion/100000011314592/my-favorite-novel-about-ai-isnt-really-about-ai.html",
-      "published": "2026-12-01T09:58:00+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
       "id": "86d4bcdafcdbd759",
@@ -10020,946 +11320,6 @@
       "link": "https://www.economist.com/podcasts/2026/11/28/baby-baby-not",
       "published": "2026-11-28T09:12:40+00:00",
       "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "abe59a0f60787cee",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Trump’s Embrace of Xi and Huang Stuns China Critics in Washington",
-      "summary": "Warnings from hard-liners have grown more urgent amid what some call a winner-take-all race for A.I. dominance.",
-      "link": "https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html",
-      "published": "2026-11-28T05:19:36+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "78aae8ce2fbae0d4",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "FIFA May Scrap the Peace Prize It Gave to Trump",
-      "summary": "Gianni Infantino, the global soccer body’s leader, has stirred concern over his ties to President Trump. Now FIFA is rethinking the award he gave Mr. Trump last year.",
-      "link": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html",
-      "published": "2026-11-28T05:01:05+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "fbfee203b089a888",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "Pepper…and Salt",
-      "summary": "",
-      "link": "https://www.wsj.com/opinion/pepperand-salt-8f06f1d9?mod=rss_opinion",
-      "published": "2026-11-28T05:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "374d8c4afeadcbb1",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Andrea Stewart-Cousins, New York’s First Female Senate Majority Leader, Dies",
-      "summary": "Ms. Stewart-Cousins, 76, served in the State Senate for 20 years. Her sudden death leaves a leadership void among top state Democrats.",
-      "link": "https://www.nytimes.com/2026/11/27/us/andrea-stewart-cousins-dead.html",
-      "published": "2026-11-28T03:28:49+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "e9644ffa973c2df5",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "A Handgun on His Hip, Colombia’s New President Turns Drug War Into Theater",
-      "summary": "Abelardo de la Espriella is waging war on cocaine-fueled guerrillas, but fiscal woes and heavily armed militants pose obstacles.",
-      "link": "https://www.wsj.com/world/americas/colombia-president-espriella-military-drug-traffickers-17a62644?mod=rss_worldnews",
-      "published": "2026-11-28T03:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "d3f6c67c02e900b4",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Why Karl Marx’s Ideas Are Making a Comeback in Europe",
-      "summary": "From nationalizations to price controls, socialist policies are experiencing a renaissance across Europe.",
-      "link": "https://www.wsj.com/world/europe/why-karl-marxs-ideas-are-making-a-comeback-in-europe-79c4330b?mod=rss_worldnews",
-      "published": "2026-11-28T03:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "ae1840c5bb1d7386",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "How Starlink Limits Force Ukraine to Fight With the Brakes On",
-      "summary": "Fly a drone too fast and the connection might cut out. Too slow, and it becomes easier to intercept.",
-      "link": "https://www.wsj.com/world/how-starlink-limits-force-ukraine-to-fight-with-the-brakes-on-3fd1d605?mod=rss_worldnews",
-      "published": "2026-11-28T03:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "c5246cab57b98fb0",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Supreme Court Rulings Cheered by Republicans Wound Up Hurting Them",
-      "summary": "Decisions on voting rights, immigration and corruption generated a backlash that helped spur turnout that drove the Democratic sweep of Congress.",
-      "link": "https://www.nytimes.com/2026/11/27/us/politics/supreme-court-rulings-midterms-voting.html",
-      "published": "2026-11-28T02:46:33+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "3b71dcf2c9349c48",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Planning Board to Hold Last-Minute Meeting to Consider Trump’s D.C. Construction",
-      "summary": "President Trump will lose control over the National Capital Planning Commission after Democrats take control of Congress in January. It could give final approval to some of his prized projects.",
-      "link": "https://www.nytimes.com/2026/11/27/us/politics/planning-board-trump-construction-meeting.html",
-      "published": "2026-11-28T02:33:52+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "7846d48857904db7",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Thanksgiving Storm Leaves More Than 400,000 Without Power on the East Coast",
-      "summary": "Conditions continued to improve on Friday after heavy rain and strong winds lashed the coast from Virginia to New York. But many remained without power and travel disruptions persisted.",
-      "link": "https://www.nytimes.com/2026/11/27/us/thanksgiving-weather-east-coast-storm.html",
-      "published": "2026-11-28T02:11:55+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "3c0291539054e814",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Some Americans canceled or postponed Thanksgiving dinners amid power outages and storms.",
-      "summary": "Some Americans canceled or postponed Thanksgiving dinners amid power outages and storms. They were rescheduled to Friday, Saturday and beyond.",
-      "link": "https://www.nytimes.com/2026/11/27/us/thanksgiving-delayed-storm.html",
-      "published": "2026-11-28T02:07:54+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "888237144e95858a",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Americans Are More Exposed to the Stock Market Than Ever Before",
-      "summary": "A wave of investment in U.S. stock funds has continued even during a dizzying market downturn.",
-      "link": "https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac?mod=rss_markets_main",
-      "published": "2026-11-28T02:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "5c54949c4f6ece5a",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Anita DeFrantz, Who Rowed Her Way Into Olympic History, Dies at 74",
-      "summary": "She was the first Black woman to win an Olympic medal in rowing. She then became a relentless advocate for women’s inclusion in the Olympics.",
-      "link": "https://www.nytimes.com/2026/11/27/sports/anita-defrantz-dead.html",
-      "published": "2026-11-28T01:52:45+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "ec00911c481492cb",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Citigroup’s $35 Billion Bookkeeping Snafu Sparks Shake-Up in Upper Ranks",
-      "summary": "Several London-based executives are leaving as a top risk official oversees the cleanup from the bank’s trading hub.",
-      "link": "https://www.wsj.com/finance/banking/citigroups-35-billion-bookkeeping-snafu-sparks-shake-up-in-upper-ranks-71d8afe9?mod=rss_markets_main",
-      "published": "2026-11-28T01:44:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "56823ed8f3d49185",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "For One Stormy Moment, D.C. Reveled in a Blank Wall Where Trump’s Name Once Hung",
-      "summary": "High winds dislodged a section of tarp obscuring the removal of the president’s name from the John F. Kennedy Center for the Performing Arts, whipping up some members of the capital.",
-      "link": "https://www.nytimes.com/2026/11/27/us/politics/kennedy-center-trump-name-tarp.html",
-      "published": "2026-11-28T01:26:03+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "d324f2cba3e0be0f",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "NBC Pulls an Ad That Some Described as Antisemitic",
-      "summary": "The commercial appeared during a “Saturday Night Live” holiday special on Wednesday.",
-      "link": "https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html",
-      "published": "2026-11-28T00:46:42+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "2a667eed04b7c754",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "JPMorgan Plans a Private Club for Well-Heeled Clients in a 1930s Branch",
-      "summary": "The mansion-like historic structure is being renovated for lounges and a dining room, kitchen and bar, city documents show.",
-      "link": "https://www.wsj.com/finance/banking/jpmorgan-plans-a-private-club-for-well-heeled-clients-in-a-1930s-branch-c609a03c?mod=rss_markets_main",
-      "published": "2026-11-28T00:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "a78acb8d070cc4c5",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "WSJ Opinion: A World Without Youth: The Economics of a Shrinking World",
-      "summary": "According to research paper, 'Terra Incognita: The Economics of a Shrinking World,' humanity is not having enough children to replace ourselves in the future. Co-author, Jesús Fernández-Villaverde, has been touring the U.S. to share his findings, conjectures and economic policy suggestions for what might reverse the trend.",
-      "link": "https://www.wsj.com/video/wsj-opinion-a-world-without-youth-the-economics-of-a-shrinking-world/4EE99C9E-978F-4B79-A563-A9973FF576FF?mod=rss_opinion",
-      "published": "2026-11-28T00:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "9a6cc45cdac77cf9",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Five Big Questions for the 2028 Presidential Race",
-      "summary": "Will JD Vance and Marco Rubio run? What about Kamala Harris and Alexandria Ocasio-Cortez? And, of course, what role will President Trump play?",
-      "link": "https://www.nytimes.com/2026/11/27/us/politics/2028-presidential-race-questions.html",
-      "published": "2026-11-27T23:51:52+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "22aa5aed5ce2fb90",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Police Link Release of Substance at Don Toliver Concert to Robbery Attempts",
-      "summary": "The police in Manchester, England, said they believed “organized criminals targeted people in the crowd to commit a series of robberies” during the concert on Sunday night.",
-      "link": "https://www.nytimes.com/2026/11/27/world/europe/don-toliver-manchester-substance-robberies.html",
-      "published": "2026-11-27T23:24:27+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "4c5c77e193704339",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "France’s Bookstores, Beloved Curators of Literature, Are in a Deep Crisis",
-      "summary": "Caught between rising costs and price regulations, French booksellers are closing at a record pace, depriving new authors of vital shelf space.",
-      "link": "https://www.nytimes.com/2026/11/27/world/europe/france-bookstore-crisis-closures.html",
-      "published": "2026-11-27T23:11:38+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "8d34dbd9dbcc3070",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "GOP governors invite Texans to move to their states to flee blue wave",
-      "summary": "Alabama, Louisiana and Oklahoma leaders seized on Democrats’ sweep of every statewide office in Texas with relocation pitches.",
-      "link": "https://www.washingtonpost.com/politics/2026/11/27/gop-governors-invite-texans-move-their-states-flee-blue-wave/",
-      "published": "2026-11-27T22:45:58+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "d6617ac1c9f9449a",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "The Times That Tried Men’s Souls",
-      "summary": "Both Washington and the British were stuck in the mud somewhere in the swamps of Jersey.",
-      "link": "https://www.wsj.com/opinion/the-times-that-tried-mens-souls-198d8e5d?mod=rss_opinion",
-      "published": "2026-11-27T22:37:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "5e1306a447e5b170",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "What to Know About the (Rescheduled) Macy’s Thanksgiving Parade",
-      "summary": "Yes, there will be balloons. Some people even got a sneak peek at them. Here’s what to expect for Saturday’s version of the postponed holiday event.",
-      "link": "https://www.nytimes.com/2026/11/27/nyregion/rescheduled-macys-thanksgiving-parade.html",
-      "published": "2026-11-27T22:32:37+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "53860584cb1d5a7a",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "How to Live Calmly, Despite Stock Market Whiplash",
-      "summary": "Nvidia has been down, up, and down again, and the market has followed. But there’s no need for long-term, diversified investors to alter their course, our columnist says.",
-      "link": "https://www.nytimes.com/2026/11/27/business/nvidia-jensen-huang-trump-markets.html",
-      "published": "2026-11-27T22:16:28+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "cf5800c34303b3a4",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Opinion | Nvidia and Failing U.S. Export Controls",
-      "summary": "New reports show the extent of Chinese access to high-end chips, a good subject for Congress to investigate.",
-      "link": "https://www.wsj.com/opinion/nvidia-chips-u-s-export-controls-china-jensen-huang-c457c915?mod=rss_worldnews",
-      "published": "2026-11-27T21:52:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "43b84f443e06b29a",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "Disney Beats the FCC in Court",
-      "summary": "A federal judge says the agency’s threats against ABC violate the First Amendment.",
-      "link": "https://www.wsj.com/opinion/fcc-disney-brendan-carr-lawsuit-loren-alikhan-de27f8cf?mod=rss_opinion",
-      "published": "2026-11-27T21:50:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "eb41129ffa9b8ab9",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "The Plot to Subvert the Electoral College",
-      "summary": "Democrats now control enough states for a popular vote compact, a goal of the political left.",
-      "link": "https://www.wsj.com/opinion/the-plot-to-subvert-the-electoral-college-16540209?mod=rss_opinion",
-      "published": "2026-11-27T21:50:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "c83b65afea14b01f",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "The False Claims Act and the Constitution",
-      "summary": "A Fifth Circuit judge throws constitutional doubt on qui tam suits.",
-      "link": "https://www.wsj.com/opinion/the-false-claims-act-and-the-constitution-qui-tam-suits-50a4e089?mod=rss_opinion",
-      "published": "2026-11-27T21:49:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "a24563f140e37531",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Opinion | Vladimir Putin: Grandmaster of Stalemate",
-      "summary": "The Russian president will make no concessions in Ukraine, even as the war he started destroys his country.",
-      "link": "https://www.wsj.com/opinion/vladimir-putin-grandmaster-of-stalemate-ddd1c304?mod=rss_worldnews",
-      "published": "2026-11-27T21:48:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "053342e93905826e",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "Why Democrats Should Pursue Air-Traffic Reform",
-      "summary": "Events have set them up to achieve real bipartisan progress on something voters care about.",
-      "link": "https://www.wsj.com/opinion/why-democrats-should-pursue-air-traffic-reform-258a3fd1?mod=rss_opinion",
-      "published": "2026-11-27T21:48:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "155c6540cfe80c20",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Opinion | Treasury Aims at China, Hits American Cancer Patients",
-      "summary": "A proposed federal ban on U.S. joint ventures with Chinese biotech could cut drug development in oncology by about 20%.",
-      "link": "https://www.wsj.com/opinion/treasury-aims-at-china-hits-american-cancer-patients-c6656739?mod=rss_worldnews",
-      "published": "2026-11-27T21:46:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "b0a8b26b8308f6da",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War",
-      "summary": "Russian officials see artificial intelligence as a way to solve the country’s pressing problems. But Russia’s technological development has been held back.",
-      "link": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
-      "published": "2026-11-27T21:41:12+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "7861e45dfb16c20b",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "The Radicals Educating Philadelphia’s Children",
-      "summary": "A senior school official labeled Israel a ‘terrorist’ state and condoned violence against Jews.",
-      "link": "https://www.wsj.com/opinion/the-radicals-educating-philadelphias-children-480d935c?mod=rss_opinion",
-      "published": "2026-11-27T21:35:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "e786eb3a4c753504",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Tech Stocks Jump as Investors Take a Break From AI Jitters",
-      "summary": "The Nasdaq composite finished its best week since April, while the Dow and S&P 500 also ended the week strong.",
-      "link": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?mod=rss_markets_main",
-      "published": "2026-11-27T21:16:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "bc2f4b2e58f3fb01",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Treasury Yields Gain As U.S. Equities Rally",
-      "summary": "U.S. Treasury yields recovered from their pre-Thanksgiving retreat and moved higher as equities posted Black Friday gains and the U.S. dollar strengthened.",
-      "link": "https://www.wsj.com/finance/investing/short-term-jgb-yields-rise-on-elevated-tokyo-inflation-data-713a900b?mod=rss_markets_main",
-      "published": "2026-11-27T21:10:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "3d5f7afe20e5d9b5",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Johannesburg Lawmakers Snub Helen Zille in Mayoral Election",
-      "summary": "The selection of Herman Mashaba to lead South Africa’s wealthiest city was a blow to Helen Zille, the candidate whose party won the most votes in the election.",
-      "link": "https://www.nytimes.com/2026/11/27/world/africa/johannesburg-mayor-zille-mashaba-anc.html",
-      "published": "2026-11-27T20:51:21+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "7a271742dea2067c",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "Mexico condemns DEA tip line asking people to report corrupt officials in Sinaloa",
-      "summary": "The Mexican president described the tip line as a form of U.S. “interference.”",
-      "link": "https://www.washingtonpost.com/world/2026/11/27/mexico-condemns-dea-tip-line-asking-people-report-corrupt-officials-sinaloa/",
-      "published": "2026-11-27T20:47:01+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "5920506cbb72a3b4",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting",
-      "summary": "Oil futures ended the session lower with the market awaiting the weekend meeting of OPEC and its allies to discuss output policy for 2027.",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-markets-track-mideast-developments-u-s-inventories-6daf3fb1?mod=rss_markets_main",
-      "published": "2026-11-27T20:47:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "7937db83c9431598",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "U.S. Natural Gas Futures Fall on Milder Near-Term Weather Outlook",
-      "summary": "U.S. natural gas futures settled lower with the Nymex January contract falling 4.5% to $3.491/mmBtu in its first trading day at the front of the curve.",
-      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-as-front-month-shifts-to-january-3b1ef621?mod=rss_markets_main",
-      "published": "2026-11-27T20:44:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "790776947fb441c9",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Sen. Deb Fischer’s husband died by suicide, her office says",
-      "summary": "The office of the senator from Nebraska initially said that Bruce Fischer had “passed away peacefully.”",
-      "link": "https://www.washingtonpost.com/politics/2026/11/27/sen-deb-fischers-husband-died-by-suicide-her-office-says/",
-      "published": "2026-11-27T20:36:09+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "3b56a2ca387901c8",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Supreme Court Rulings Cheered by Republicans Wound Up Hurting Them",
-      "summary": "Decisions on voting rights, immigration and corruption generated a backlash that helped spur turnout that drove the Democratic sweep of Congress.",
-      "link": "https://www.nytimes.com/2026/11/27/us/supreme-court-rulings-midterms-voting.html",
-      "published": "2026-11-27T20:34:25+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "b196e67f1d839721",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting",
-      "summary": "Oil futures settled lower with traders weighing renewed threats to Middle Eastern supplies and awaiting a weekend meeting of the Organization of the Petroleum Exporting Countries and its allies to discuss output policy for 2027.",
-      "link": "https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550?mod=rss_worldnews",
-      "published": "2026-11-27T20:31:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "b13a8736352e1304",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Trump officials to speed president’s projects with special meeting before new Congress",
-      "summary": "The National Capital Planning Commission will hold a meeting Dec. 31 intended to advance a golf course overhaul and the president’s other redevelopment priorities.",
-      "link": "https://www.washingtonpost.com/politics/2026/11/27/white-house-speed-trump-projects-with-special-meeting-ahead-new-congress/",
-      "published": "2026-11-27T20:26:11+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "dced2cd5458eb9cd",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Precious Metals Rally as AI Trade Revives Risk Appetite",
-      "summary": "Precious-metal prices surged as investors returned to the artificial-intelligence trade and global stocks rebounded, boosting risk appetite and easing pressure on assets that had been sold to meet liquidity needs.",
-      "link": "https://www.wsj.com/finance/commodities-futures/precious-metals-rally-as-ai-trade-revives-risk-appetite-86477a98?mod=rss_markets_main",
-      "published": "2026-11-27T20:20:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "230cc41ac001d466",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Common Grounds for Impeachment",
-      "summary": "What should House Democrats focus on? There is so much to choose from.",
-      "link": "https://www.nytimes.com/2026/11/24/opinion/trump-impeachment-investigations-democrats.html",
-      "published": "2026-11-27T20:10:28+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "1e196d2cecc7eb86",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Illinois will not opt in to federal school voucher program",
-      "summary": "Gov. JB Pritzker joins other Democrats who oppose the effort.",
-      "link": "https://www.washingtonpost.com/politics/2026/11/25/illinois-will-not-opt-federal-school-voucher-program/",
-      "published": "2026-11-27T20:10:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "6d86d9eb3f05e651",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "After heavy strikes by Iran, U.S. naval base in Bahrain faces uncertain future",
-      "summary": "Neighborhoods around a major American naval facility are deserted, and the nearby businesses are wondering what comes next.",
-      "link": "https://www.washingtonpost.com/world/2026/11/27/after-heavy-strikes-by-iran-major-us-naval-base-bahrain-faces-uncertain-future/",
-      "published": "2026-11-27T20:07:19+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "52ed80104792d347",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Canada’s Supreme Court Upholds Quebec’s Religious-Symbols Ban",
-      "summary": "The law, the first of its kind in North America, bars most public-sector employees from wearing religious symbols, such as the hijab and the kippah, while on the job.",
-      "link": "https://www.wsj.com/world/americas/canadas-supreme-court-upholds-quebecs-religious-symbols-ban-c1d8371a?mod=rss_worldnews",
-      "published": "2026-11-27T19:51:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "cad4ceb6975fbc00",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Photos: Macy’s Thanksgiving Day Parade History and Wacky Moments",
-      "summary": "It isn’t always easy to keep New York City’s Thanksgiving parade on track. Here’s a look back at notable moments and mishaps.",
-      "link": "https://www.nytimes.com/2026/11/26/nyregion/macys-thanksgiving-parade-history-timeline.html",
-      "published": "2026-11-27T19:28:36+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "57a33ff82d141f93",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "U.S. Strikes Vessel Attempting Blockade Run Near Iran",
-      "summary": "President Trump is pressuring Tehran’s economy as diplomatic talks hit a wall.",
-      "link": "https://www.wsj.com/world/middle-east/u-s-strikes-vessel-attempting-blockade-run-near-iran-338439e4?mod=rss_worldnews",
-      "published": "2026-11-27T19:07:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "c34a9de085fe1c8c",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Jobs Are Too Messy for A.I. to Take Them All",
-      "summary": "Reports of a job apocalypse on the way have been greatly exaggerated.",
-      "link": "https://www.nytimes.com/2026/11/27/opinion/ai-jobs.html",
-      "published": "2026-11-27T19:06:12+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "5664c100f8cf40dc",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "‘GTA VI’ release has swept PlayStation 5 off the shelves worldwide",
-      "summary": "The highly anticipated game landed in an already strained market, where console manufacturers have been hit hard by a global memory chip shortage.",
-      "link": "https://www.washingtonpost.com/world/2026/11/27/gta-vi-release-has-swept-playstation-5-off-shelves-worldwide/",
-      "published": "2026-11-27T18:57:17+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "0492b90c7cf3bf44",
-      "source": "The Washington Post",
-      "section": "Business",
-      "title": "Denials soar for ‘extraordinary ability’ visa in program once used by Melania Trump",
-      "summary": "The decline has prompted concern from immigration advocates about the United States losing its competitive edge.",
-      "link": "https://www.washingtonpost.com/business/2026/11/27/trump-administration-has-escalated-denials-einstein-visa/",
-      "published": "2026-11-27T18:40:12+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/business"
-    },
-    {
-      "id": "5010cd8d5d7fb546",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "How Israel’s odd-couple politics could be close to toppling Netanyahu",
-      "summary": "Alliances that seemed unthinkable before the Oct. 27 election are now possible or even likely, as campaign trail taboos give way to realpolitik coalition talks.",
-      "link": "https://www.washingtonpost.com/world/2026/11/27/how-israels-odd-couple-politics-could-be-close-toppling-netanyahu/",
-      "published": "2026-11-27T18:24:12+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "8c5c81499d22dea0",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Auto & Transport Roundup: Market Talk",
-      "summary": "Gain insight on Gulf airlines, Canadian autoworkers and more in the latest Market Talks covering the auto and transport sector.",
-      "link": "https://www.wsj.com/business/earnings/auto-transport-roundup-market-talk-7ba86b3a?mod=rss_markets_main",
-      "published": "2026-11-27T18:22:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "0ed4ab9ef6697786",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Energy & Utilities Roundup: Market Talk",
-      "summary": "Find insight on oil futures, Serica Energy and more in the latest Market Talks covering energy and utilities.",
-      "link": "https://www.wsj.com/finance/investing/energy-utilities-roundup-market-talk-6ec085c9?mod=rss_markets_main",
-      "published": "2026-11-27T18:15:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "06259a338fe0c52a",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "Political novice turns kingmaker after New Zealand’s deadlocked election",
-      "summary": "A former consultant who answered a job advertisement to lead a political party has secured a powerful position in an extremely close election race.",
-      "link": "https://www.washingtonpost.com/world/2026/11/27/opportunity-qiulae-wong-turns-kingmaker-after-new-zealand-election/",
-      "published": "2026-11-27T18:15:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "a1272d789661a75e",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Stocks Rally at End of a Week of Wild Swings",
-      "summary": "Volatility has buffeted investors in an eventful but holiday-shortened series of trading sessions.",
-      "link": "https://www.nytimes.com/2026/11/27/business/stocks-tech-stocks-ai.html",
-      "published": "2026-11-27T18:13:54+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "d01120f5a7aafda4",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The War Room newsletter: The best armies in history",
-      "summary": "Richard Cockett, one of our senior editors, makes a short list of the best fighting forces in history",
-      "link": "https://www.economist.com/international/2026/11/27/the-war-room-newsletter-the-best-armies-in-history",
-      "published": "2026-11-27T18:05:16+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "d3427665f32bf16b",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Israeli Report on Soldiers Using Palestinians as Human Shields Ignites National Backlash",
-      "summary": "Public outcry over the TV investigation highlights nation’s struggle to come to terms with allegations over how it fought the war in Gaza.",
-      "link": "https://www.wsj.com/world/middle-east/israeli-report-on-soldiers-using-palestinians-as-human-shields-ignites-national-backlash-6a89f6ca?mod=rss_worldnews",
-      "published": "2026-11-27T18:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "6818624d4fb9b71e",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Spanish Police Find a Vast Marijuana Bunker Beneath a Backyard Playground",
-      "summary": "Five people were arrested in southern Spain after a large marijuana farm was found under a playhouse on artificial turf.",
-      "link": "https://www.nytimes.com/2026/11/27/world/europe/marijuana-farm-spain-playground.html",
-      "published": "2026-11-27T17:45:33+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "c397b374650d9da3",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Opinion | How to Narrow America’s Racial Wealth Gap",
-      "summary": "Putting $370 billion into investment accounts for black children would tap compounding’s benefits.",
-      "link": "https://www.wsj.com/opinion/how-to-narrow-americas-racial-wealth-gap-b42134c8?mod=rss_markets_main",
-      "published": "2026-11-27T17:38:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "f49c5ee07b76677f",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "The National Popular Vote and the End of the Electoral College as We Know It",
-      "summary": "A U.S. presidential election in which the winner is decided by who gets the most votes is almost a reality.",
-      "link": "https://www.nytimes.com/2026/11/23/opinion/national-popular-vote.html",
-      "published": "2026-11-27T17:38:00+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "61d657784e8779d2",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Opinion | A ‘Free-Speech Refugee’ From Britain",
-      "summary": "The Irish comedy writer fled to Arizona because the U.K. couldn’t tolerate his dissent on transgenderism.",
-      "link": "https://www.wsj.com/opinion/a-free-speech-refugee-from-britain-cc210e32?mod=rss_worldnews",
-      "published": "2026-11-27T17:37:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "84ed05755632cbb4",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "How much cardio exercise is too much?",
-      "summary": "Overdoing it can affect your heart, but doesn’t seem to kill you",
-      "link": "https://www.economist.com/science-and-technology/2026/11/27/how-much-cardio-exercise-is-too-much",
-      "published": "2026-11-27T17:34:31+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "6b150814a6736777",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Inside China’s $4 Billion Secondhand Luxury Boom",
-      "summary": "Watch WSJ’s Hannah Miao explore one of China’s biggest resale megastores to understand what’s behind the country’s shifting consumer habits.",
-      "link": "https://www.wsj.com/world/china/inside-chinas-4-billion-secondhand-luxury-boom-cfa3dc5c?mod=rss_worldnews",
-      "published": "2026-11-27T17:12:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "7e91ae105d67c931",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "Jared Kushner’s Strategic Pixie Dust",
-      "summary": "Deterrence is the by-product of the will and ability to fight—not a substitute for those qualities.",
-      "link": "https://www.theatlantic.com/ideas/2026/11/kushner-ukraine/689599/?utm_source=feed",
-      "published": "2026-11-27T16:47:00+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "f66753c2a42166a4",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "What to Do About the Epidemic of Bad Dogs",
-      "summary": "The status quo view of good and bad dog behavior is often deeply unfair to dogs.",
-      "link": "https://www.nytimes.com/2026/11/27/opinion/what-to-do-about-the-epidemic-of-bad-dogs.html",
-      "published": "2026-11-27T16:40:00+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "e20992ebefc9789d",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "The Republican Party’s 2028 Rubio Question",
-      "summary": "He should spend the next two years rebuilding the conservative movement.",
-      "link": "https://www.wsj.com/opinion/the-republican-partys-2028-rubio-question-986376f3?mod=rss_opinion",
-      "published": "2026-11-27T16:38:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "3499e96b45094eb6",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "Are We Out Of the Woods on Climate Change?",
-      "summary": "The old climate goals were built on hope rather than reality and experience.",
-      "link": "https://www.wsj.com/opinion/are-we-out-of-the-woods-on-climate-change-7680321b?mod=rss_opinion",
-      "published": "2026-11-27T16:37:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "07013c87f842f082",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "The Deep Grief of Saying Goodbye to Your Pet",
-      "summary": "After several years, my wife finally convinced me that it was time to adopt a new pet.",
-      "link": "https://www.wsj.com/opinion/the-deep-grief-of-saying-goodbye-to-your-pet-a29e5e8c?mod=rss_opinion",
-      "published": "2026-11-27T16:37:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "ec1fd0735cf78f86",
-      "source": "The Wall Street Journal",
-      "section": "Technology",
-      "title": "Opinion | AI Can Keep Americans Safer",
-      "summary": "We shouldn’t focus only on the dangers AI presents.",
-      "link": "https://www.wsj.com/opinion/ai-can-keep-americans-safer-67f03bcc?mod=rss_Technology",
-      "published": "2026-11-27T16:36:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
-    },
-    {
-      "id": "ea09797af59c7596",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "Jensen Huang’s Bad Lesson for Students",
-      "summary": "His reinstatement is bewildering.",
-      "link": "https://www.wsj.com/opinion/jensen-huangs-bad-lesson-for-students-0f168587?mod=rss_opinion",
-      "published": "2026-11-27T16:36:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "7b7915bf6ba569e8",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "Russian Orthodox patriarch calls on Christians to tame AI, warns of ‘Apocalypse’",
-      "summary": "Patriarch Kirill, head of the Russian Orthodox Church, urged followers to help prevent a scenario in which humans are relegated to the margins of existence.",
-      "link": "https://www.washingtonpost.com/world/2026/11/27/russian-orthodox-church-patriarch-kirill-calls-christians-tame-ai/",
-      "published": "2026-11-27T16:14:59+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "12e3ae11c270b3cf",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "In Democrats vs. Trump, the Loser May Be Federal Contractors",
-      "summary": "The incoming Democratic majorities have begun targeting businesses and other outsiders in their planned inquiries, but the president has threatened to fire them if they comply without his permission.",
-      "link": "https://www.nytimes.com/2026/11/27/us/politics/trump-congressional-investigations-contractors.html",
-      "published": "2026-11-27T15:47:57+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "0462644382913485",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The state of American conservatism",
-      "summary": "Our weekly podcast on America. This week, a conversation with conservative thinker Yuval Levin",
-      "link": "https://www.economist.com/podcasts/2026/11/27/the-state-of-american-conservatism",
-      "published": "2026-11-27T15:42:54+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "14a2fe6886d0bc97",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "The Good Old Days of American Spy Movies and TV",
-      "summary": "The heyday of pop-spy mania is well worth revisiting.",
-      "link": "https://www.theatlantic.com/newsletters/2026/11/old-new-spy-movies-tv/689594/?utm_source=feed",
-      "published": "2026-11-27T15:30:00+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "4882f3890af888ba",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Private-Equity Firms Have a Surprising New Source for Debt: the Nordic Bond Market",
-      "summary": "Fast closings and minimal paperwork make Scandinavian financing an unexpectedly attractive alternative to the U.S.",
-      "link": "https://www.wsj.com/finance/investing/private-equity-firms-have-a-surprising-new-source-for-debt-the-nordic-bond-market-24163a71?mod=rss_markets_main",
-      "published": "2026-11-27T15:30:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "30f4e29e2b5fa0b0",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Trump’s Thanksgiving message attacks adversaries, migrants and economic data",
-      "summary": "President Donald Trump took aim at the Commerce Department’s Bureau of Economic Analysis, baselessly accusing it of issuing “fake Economic Numbers.”",
-      "link": "https://www.washingtonpost.com/politics/2026/11/27/trumps-thanksgiving-message-attacks-adversaries-migrants-economic-data/",
-      "published": "2026-11-27T15:30:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "b4956b413b6e12ea",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Holiday Deals Are Tempting. Here’s How to Avoid Buyer’s Remorse.",
-      "summary": "Some deals are too good to be true. Experts suggest doing the math, making lists and avoiding using “buy now, pay later” platforms to make purchases.",
-      "link": "https://www.nytimes.com/2026/11/27/business/holiday-shopping-deals-spending.html",
-      "published": "2026-11-27T15:29:56+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "42787d33eece4f7e",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Black Friday Deals and Holiday Sales Are Big Money for Influencers",
-      "summary": "A growing part of a brand’s Black Friday and Cyber Monday marketing strategy rests on paying top dollar for social media influencers to post videos.",
-      "link": "https://www.nytimes.com/2026/11/27/business/influencers-black-friday-deals-holiday-shopping.html",
-      "published": "2026-11-27T15:29:06+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "aac0da8ce510e729",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
-      "summary": "Fatih Birol, head of the International Energy Agency, said that market forces, data centers and energy security are driving the clean transition anyway.",
-      "link": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
-      "published": "2026-11-27T15:18:58+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "d642d162081e99c0",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "BAE Systems Secures $6 Billion in Combat-Vehicle Contracts For Several European Nations",
-      "summary": "The arms maker secured contracts to supply hundreds of combat vehicles as European nations seek to buttress their armed forces amid high geopolitical tensions.",
-      "link": "https://www.wsj.com/business/bae-systems-secures-6-billion-in-combat-vehicle-contracts-for-several-european-nations-2205c760?mod=rss_worldnews",
-      "published": "2026-11-27T15:13:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "940d63c5900bc2d3",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Canada Posts Current-Account Surplus of C$4.48 Billion",
-      "summary": "Canada posted a third-quarter current-account surplus, marking the first time in about four years the country has recorded two consecutive quarterly surpluses, though it was smaller than expected.",
-      "link": "https://www.wsj.com/world/americas/canada-posts-current-account-surplus-of-c-4-48-billion-6d4451a7?mod=rss_worldnews",
-      "published": "2026-11-27T14:48:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "7ce82aaf328c3c6a",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Spain’s Far-Right Era Ended in 1975. Will This Man Change That?",
-      "summary": "If the polls are right, Santiago Abascal’s Vox party could become the first far-right group to join a Spanish government since the days of Franco.",
-      "link": "https://www.nytimes.com/2026/11/27/world/europe/santiago-abascal-vox-spain-far-right.html",
-      "published": "2026-11-27T14:45:21+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "0c09351819988ec0",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "The Society Page Reporter Who Outraged the Jet Set",
-      "summary": "Before there was Tom Wolfe, there was Charlotte Curtis, who turned Park Avenue into news.",
-      "link": "https://www.nytimes.com/2026/11/27/style/charlotte-curtis-black-panthers.html",
-      "published": "2026-11-27T14:35:36+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "70424a50612878af",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "South Korea is cracking down on AI cheating with metal detectors and body cameras",
-      "summary": "Students spend years preparing for one make-or-break test, and cheating scandals have raised fears that AI is undermining trust in the system.",
-      "link": "https://www.washingtonpost.com/world/2026/11/27/south-korea-is-cracking-down-ai-cheating-with-metal-detectors-body-cameras/",
-      "published": "2026-11-27T14:30:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "53a01590a65ba515",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Attacks on Science: A Tragedy in Many Acts",
-      "summary": "Readers respond to articles in the “Science Under Siege” series. Also: Israeli politics; reform youth sports; need and greed.",
-      "link": "https://www.nytimes.com/2026/11/27/opinion/us-science.html",
-      "published": "2026-11-27T14:00:07+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "98e33798096056c4",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Stock Futures Jump as AI Trade Set for Rebound",
-      "summary": "Nasdaq futures were 2% higher, while contracts tied to the S&P 500 and the Dow Jones Industrial Average also rose ahead of a shortened trading session Friday.",
-      "link": "https://www.wsj.com/finance/stocks/stock-futures-jump-as-ai-trade-set-for-rebound-98318fc0?mod=rss_markets_main",
-      "published": "2026-11-27T13:46:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "c8ac2a1c1f514af0",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "France Slips Into Recession as Exports Sag",
-      "summary": "The French economy tipped into a recession in the third quarter as summer heat waves slowed Airbus’s factories.",
-      "link": "https://www.wsj.com/world/europe/french-economy-slips-into-recession-as-exports-sag-47e934c5?mod=rss_worldnews",
-      "published": "2026-11-27T13:39:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "fdaef6f906fe7aba",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
-      "summary": "Puma Shen, who has been sanctioned by China for his efforts to prepare civilians for an invasion, could become Taiwan’s next political star if he wins.",
-      "link": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
-      "published": "2026-11-27T13:33:49+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "b846a096d71ef3bd",
-      "source": "The Washington Post",
-      "section": "Business",
-      "title": "You should have a sinking fund for holiday spending. Here’s how to start one.",
-      "summary": "Putting aside a set monthly amount now will make for a merrier time next holiday season.",
-      "link": "https://www.washingtonpost.com/business/2026/11/27/you-should-have-sinking-fund-holiday-spending-here-how-start-one/",
-      "published": "2026-11-27T13:30:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/business"
-    },
-    {
-      "id": "d8c617951df183e0",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Elder Care Is Unequally Shared. But Not Among Gen Z.",
-      "summary": "New data shows that young adults are increasingly caring for older relatives, and young men are just as likely as young women to take on these roles.",
-      "link": "https://www.nytimes.com/2026/11/25/upshot/gen-z-elder-care.html",
-      "published": "2026-11-27T13:25:14+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     }
   ]
 }
