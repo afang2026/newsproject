@@ -7461,9 +7461,9 @@
     "title": "Debate Over School Phone Bans"
   },
   "4300a08a-dfd9-8124-ab5d-f8d2acd5746f": {
-    "article_count": 2,
+    "article_count": 3,
     "category": "Business & Economy",
-    "last_updated": "2026-12-08T23:24:53.498188+00:00",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
     "summary": "Reporting probes what Nvidia's CEO knew about chip smuggling into China and when, bearing on chipmakers' responsibility for diverted export-controlled hardware.",
     "title": "Nvidia Chief and Chip Smuggling Questions"
   },
@@ -7559,9 +7559,9 @@
     "title": "Kevin Warsh and Political Pressure on the Fed"
   },
   "4300a08a-dfd9-8130-b826-fca9d9d386ab": {
-    "article_count": 3,
+    "article_count": 4,
     "category": "Business & Economy",
-    "last_updated": "2026-12-08T23:24:53.498188+00:00",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
     "summary": "SpaceX and Tesla called off talks on what would have been the largest merger in history, over valuation and terms.",
     "title": "SpaceX-Tesla Merger Talks Collapse"
   },
@@ -9041,5 +9041,572 @@
     "last_updated": "2026-12-08T01:44:14.861651+00:00",
     "summary": "A brief digest of analyst commentary on bitcoin and the 2026 housing market.",
     "title": "Financial Services Market Talk Roundup"
+  },
+  "4310a08a-dfd9-810a-bee5-de237984ace1": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Gold prices held roughly flat as investors awaited the Federal Reserve's guidance on the future path of interest rates.",
+    "title": "Gold Steady Ahead of Fed Guidance"
+  },
+  "4310a08a-dfd9-810b-9df2-eaf6a35d996e": {
+    "article_count": 2,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Reporting from Kyiv argues Russia is not preparing for a peace settlement, while European unity is framed as central to Ukraine's survival strategy.",
+    "title": "Kyiv Sees No Sign Putin Preparing for Peace"
+  },
+  "4310a08a-dfd9-810c-8b05-f43eca327f6a": {
+    "article_count": 4,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Commentary weighs whether Ocasio-Cortez running for Senate would remove a House-level foil for Republicans and reshape Democratic 2028 positioning.",
+    "title": "AOC's Possible Senate Run and GOP 2028 Odds"
+  },
+  "4310a08a-dfd9-810c-be7d-f383565e6f2a": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "A House member who lost his seat after breaking with Trump continues to challenge the administration on executive power before leaving Congress.",
+    "title": "Lame-Duck Rep. Fights Trump on Executive Power"
+  },
+  "4310a08a-dfd9-810d-b5b5-c7b758bc1558": {
+    "article_count": 2,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "A rare look at widespread destruction in southern Lebanon as the UN peacekeeping mission there nears its end, raising stakes in the Israel-Hezbollah conflict.",
+    "title": "Scorched Earth in Southern Lebanon Ahead of UNIFIL Exit"
+  },
+  "4310a08a-dfd9-810f-adba-f83cee86d716": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Western sanctions on Russian oil are being circumvented through third-country hubs, with India emerging as a key transit and refining point for Russian fuel.",
+    "title": "Russian Oil Routed Through India Despite Sanctions"
+  },
+  "4310a08a-dfd9-8118-8df1-fc3937a1837c": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Currency forecasts see the euro strengthening toward $1.090 depending on whether markets price two more Fed hikes in 2027.",
+    "title": "Euro Eyes Gains After Fed Rate Signal"
+  },
+  "4310a08a-dfd9-8119-87cc-d775b9250352": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Japan Airlines canceled more than 100 domestic flights over equipment problems while its earnings are hit by the Iran war's fuel-price spike.",
+    "title": "Japan Airlines Cancellations Amid Fuel Shock"
+  },
+  "4310a08a-dfd9-811b-83c0-f7baf879a7ee": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "The Justice Department asked to wipe Peter Navarro's convictions tied to his refusal of a Jan. 6 congressional subpoena, a notable reversal in a politically charged prosecution.",
+    "title": "DOJ Moves to Vacate Navarro Jan. 6 Conviction"
+  },
+  "4310a08a-dfd9-811f-b0ac-db1b74de8693": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "The New York Times is seeking interview participants who are considering retirement.",
+    "title": "Times Solicits Readers' Retirement Stories"
+  },
+  "4310a08a-dfd9-8121-9132-fd94ead43c42": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Democrats say they are close to a deal with the White House to restrict funding for the Iran war, tied to broader shutdown negotiations and congressional war-powers authority.",
+    "title": "Democrats Nearing Deal to Limit Iran War Funding"
+  },
+  "4310a08a-dfd9-8123-a4df-d6ee5f810666": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Reporting profiles journalist Samuel Braslow, who investigated the world and then his own cancer before his death at 33.",
+    "title": "Samuel Braslow's Journalism and Cancer Diagnosis"
+  },
+  "4310a08a-dfd9-8125-aa47-f9c092015f83": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Commentators argue AI-driven threats to power grids, water systems, and other critical infrastructure demand urgent government action, feeding the broader debate over AI safety regulation.",
+    "title": "Calls for Emergency Action on AI Infrastructure Risks"
+  },
+  "4310a08a-dfd9-8127-8ff8-e60c6fee5ae8": {
+    "article_count": 2,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Wall Street is recalibrating its political alliances as progressive figures like Ocasio-Cortez gain influence within the Democratic Party.",
+    "title": "Wall Street Courts Shifting Democratic Party Allies"
+  },
+  "4310a08a-dfd9-812a-90bf-f5039a7c2b74": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "US equities are gaining ahead of a Fed decision, with traders focused on the central bank's signal and Nvidia's performance.",
+    "title": "US Stocks Rise Ahead of Fed Decision"
+  },
+  "4310a08a-dfd9-812a-ad81-da81d08faf0a": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Nancy Pelosi is leaving the House after nearly 40 years, a transition marking the end of a long era in congressional leadership and shifting priorities.",
+    "title": "Pelosi Departs Congress After Four Decades"
+  },
+  "4310a08a-dfd9-812b-9a5d-faca91b6aa68": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "A retrospective on 1986 titles Watchmen, The Dark Knight Returns, and Maus that helped push comics toward serious literary status.",
+    "title": "1986's Comics Revolution: Watchmen, Dark Knight, Maus"
+  },
+  "4310a08a-dfd9-812b-a93e-fb793e40c096": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Debate over whether AI-assisted grading is fair and transparent, with questions about how it affects students' marks and feedback.",
+    "title": "AI Grading and Student Assessment Fairness"
+  },
+  "4310a08a-dfd9-812b-ad3c-c1131e9ca88c": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "An ICE officer shot a fleeing man in the back after grabbing the wrong weapon, with body camera off, sparking scrutiny of use-of-force and accountability practices.",
+    "title": "ICE Officer Shooting Raises Body Camera Questions"
+  },
+  "4310a08a-dfd9-812d-9661-cd7ac7e0101e": {
+    "article_count": 2,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Former President Obama offers guidance to incoming Democrats on using power, AI regulation guardrails, and the Senate filibuster.",
+    "title": "Obama Advises Incoming Democrats on Power"
+  },
+  "4310a08a-dfd9-8133-9d7c-fa538c7253c2": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Coverage of how the Kennedy Center Honors under Trump's influence are faring in terms of public engagement and cultural credibility.",
+    "title": "Trump's Influence on Kennedy Center Honors"
+  },
+  "4310a08a-dfd9-813a-840b-de8df6373654": {
+    "article_count": 2,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Markets and households are watching the Federal Reserve's December meeting for a possible rate hike and its signal on the policy path.",
+    "title": "Fed December Meeting and Possible Rate Hike"
+  },
+  "4310a08a-dfd9-813a-ba1d-e693f7e58d7d": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "U.S. Treasury yields are rising on uncertainty about the Fed's path after a widely expected rate hike, while Eurozone yields fall, showing markets pricing the two central banks differently.",
+    "title": "Treasury Yields Diverge From Eurozone After Fed Hike"
+  },
+  "4310a08a-dfd9-813f-b74e-e3c82a4e73b8": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Open-weight Chinese models like DeepSeek and Qwen are pressuring US frontier labs' pricing power and market share, feeding debates over API costs and export controls.",
+    "title": "Cheap Chinese AI Models Threaten US Labs"
+  },
+  "4310a08a-dfd9-8143-ade8-cdbcb9d1d2d8": {
+    "article_count": 2,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Analysis questions whether Trump's tariffs and immigration limits hinder economic growth and what that means for Vance's political future.",
+    "title": "Trump Policies and Vance's 2028 Prospects"
+  },
+  "4310a08a-dfd9-8148-877f-ee7ef684c4fc": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Prosecutors rescinded subpoenas to former FBI agents in a probe into alleged efforts against Trump, raising questions about the investigation's direction and strength.",
+    "title": "Prosecutors Withdraw Subpoenas in Trump Grand Conspiracy Probe"
+  },
+  "4310a08a-dfd9-8149-ad95-c820f2bc5caa": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "The Supreme Court is considering whether the government can deport migrants to third countries they have no ties to, raising due process concerns and questions about the scope of U.S. immigration enforcement.",
+    "title": "Supreme Court Weighs Third-Country Deportations"
+  },
+  "4310a08a-dfd9-8157-b6cc-f512ebb34d13": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Analysis of the tension between Gulf leaders' public statements and their private calculations amid regional upheaval.",
+    "title": "Gulf Leaders' Public Versus Private Positions"
+  },
+  "4310a08a-dfd9-815e-a90b-fe271252c083": {
+    "article_count": 2,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Steven Cheung, Trump's White House communications director, is leaving, signaling a shift in the administration's press operation.",
+    "title": "Trump Communications Director Steven Cheung Departs"
+  },
+  "4310a08a-dfd9-8163-90e9-c717224b831e": {
+    "article_count": 1,
+    "category": "Personal Finance",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Guidance on when a higher-premium health insurance plan makes financial sense versus a low-premium, high-deductible option.",
+    "title": "Choosing Between High- and Low-Premium Health Plans"
+  },
+  "4310a08a-dfd9-8163-badf-cdf4a6efe852": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Reporting identifies specific documents missing from the Epstein files, including FBI interviews, a tip involving Trump, and Bannon footage.",
+    "title": "Gaps Found in Epstein Files Release"
+  },
+  "4310a08a-dfd9-816f-8820-c4b16b34e684": {
+    "article_count": 1,
+    "category": "Personal Finance",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Practical guidance on selling appreciated investments in taxable accounts while minimizing federal capital gains tax through offsets and bracket planning.",
+    "title": "Tax-Efficient Stock Sales to Limit Capital Gains"
+  },
+  "4310a08a-dfd9-816f-9200-de1371262427": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Germany's manufacturing sector is working to turn its engineering base into a position in the AI boom, testing whether European industry can adapt.",
+    "title": "German Manufacturers Pursue AI Industrial Opportunity"
+  },
+  "4310a08a-dfd9-8171-a1f1-dcf2938fd71a": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Kenya's High Court struck down a health cooperation deal with the U.S., treating citizens' health data as a constitutional issue.",
+    "title": "Kenya Court Voids U.S. Health Data Deal"
+  },
+  "4310a08a-dfd9-8171-bd51-eee9c34a7e47": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "A cyberattack forced Australia's largest supermarket chain offline, raising questions about critical infrastructure security and the country's cybersecurity rules for big private firms.",
+    "title": "Australian Supermarket Cyberattack Takes Chain Offline"
+  },
+  "4310a08a-dfd9-8174-a0a3-db21eb29ed83": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "The WSJ Dollar Index rose slightly to 99.43, extending recent gains and signaling shifting expectations for rates and capital flows.",
+    "title": "WSJ Dollar Index Edges Higher"
+  },
+  "4310a08a-dfd9-8176-9230-d8a937617bbb": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Futures fell as a delayed Nvidia regulatory filing and the upcoming Fed decision weighed on AI-heavy tech stocks.",
+    "title": "Stock Futures Slide on Nvidia Filing, Fed Focus"
+  },
+  "4310a08a-dfd9-817c-89f0-e8a8b893045a": {
+    "article_count": 2,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "U.S. authorities accuse a Chinese executive of helping Megaspeed divert Nvidia chips to Chinese firms through intermediaries, the first case of its kind in this context.",
+    "title": "Chinese Executive Accused of Diverting Nvidia Chips"
+  },
+  "4310a08a-dfd9-817d-97f9-ee1ea4a53ade": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Informal, parent-founded networks are emerging to provide community and support for autistic adults after formal services end in childhood.",
+    "title": "Peer-Led Support Networks for Autistic Adults"
+  },
+  "4310a08a-dfd9-817e-821c-fece9a70d975": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Reporting argues Nvidia's auditor PwC holds practical power over CEO Jensen Huang's credibility, raising governance questions about oversight of a high-profile tech company.",
+    "title": "PwC's Influence Over Nvidia's Leadership Credibility"
+  },
+  "4310a08a-dfd9-8181-acb9-ee3f99ba20ba": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "European indexes climbed while AI-linked stocks sold off, suggesting investors are rotating away from tech toward industrials and other sectors.",
+    "title": "European Stocks Rise as AI Shares Fall"
+  },
+  "4310a08a-dfd9-8183-9731-d9f73be83ede": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "A US embassy assistant in Colombia is accused of leading a double life, prompting a scandal with diplomatic and security implications for US-Colombia relations.",
+    "title": "D.C. Embassy Aide's Alleged Double Life Probed"
+  },
+  "4310a08a-dfd9-8185-8d3d-fe824e65d708": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Novelist Kazuo Ishiguro reflects on whether a future with little work would erode identity and purpose, framing the AI-automation debate in human terms.",
+    "title": "Ishiguro on Work, Automation, and Human Dignity"
+  },
+  "4310a08a-dfd9-818a-8cb8-fc3e3dbebee8": {
+    "article_count": 1,
+    "category": "Personal Finance",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "A finalized Labor Department rule lets 401(k) plans offer private equity, crypto, and other alternatives, raising questions about fees, liquidity, and retirement risk.",
+    "title": "401(k) Access to Alternative Investments"
+  },
+  "4310a08a-dfd9-818e-ae42-d618f3aa6ece": {
+    "article_count": 1,
+    "category": "Personal Finance",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "A finalized Labor Department rule allows 401(k) plans to offer riskier investments like private equity, crypto, and private credit.",
+    "title": "Labor Department Opens 401(k)s to Riskier Assets"
+  },
+  "4310a08a-dfd9-818f-87c4-d25bfffb76a8": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Gold prices have climbed through a multi-session winning streak to around $3,771 an ounce, with the drivers still unclear.",
+    "title": "Gold Hits $3,771 on Five-Day Rally"
+  },
+  "4310a08a-dfd9-8190-a403-c878d21922bf": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Asian equity markets fell as investors awaited the Federal Reserve's rate decision and its guidance on the path of rates into next year.",
+    "title": "Asian Stocks Slip Ahead of Fed Decision"
+  },
+  "4310a08a-dfd9-8196-accf-d3fac2719d14": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "AI-generated imagery is becoming common in documentary filmmaking, sparking debate over audience trust and nonfiction standards.",
+    "title": "AI Imagery Spreads Through Documentaries"
+  },
+  "4310a08a-dfd9-819a-87bf-d52a4ce62736": {
+    "article_count": 2,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Trump wrote directly to Federal Reserve officials pushing for lower interest rates, testing the central bank's independence.",
+    "title": "Trump Lobbies Fed Officials Directly on Rates"
+  },
+  "4310a08a-dfd9-81a4-850b-d6da55348ad5": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Standoffs over war funding for Ukraine and Iran-related conflicts are being tied to government shutdown threats, drawing criticism that the tactic helps adversaries.",
+    "title": "Shutdown Leverage and Ukraine-Iran War Funding"
+  },
+  "4310a08a-dfd9-81a5-bc15-ff3ca68711b1": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Clearlake Capital is reported to be acquiring Troon Golf, a course-management company, in a nearly $2 billion deal flipping from TPG and Leonard Green.",
+    "title": "Clearlake Buys Troon Golf for $2 Billion"
+  },
+  "4310a08a-dfd9-81a8-9ceb-c20c1de368c8": {
+    "article_count": 2,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Incoming House and Senate Democrats are pressing for changes to how Congress operates, challenging seniority-based committee power and leadership norms.",
+    "title": "Incoming Democrats Push Congressional Changes"
+  },
+  "4310a08a-dfd9-81a9-95c1-ec80ce0dc857": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Analysis of why European founders relocate to the US, focusing on capital depth, valuations, and regulatory and talent differences.",
+    "title": "Why Europe Keeps Losing Startups to America"
+  },
+  "4310a08a-dfd9-81ac-a7ab-c885ded98960": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Deaths on boat routes from West Africa to Spain's Canary Islands are rising even as crossings grow, testing EU migration and deterrence policy.",
+    "title": "Deadly Atlantic Migration Routes to Spain"
+  },
+  "4310a08a-dfd9-81ad-9209-cdfc31450ae4": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "U.S. prosecutors have charged an executive accused of helping Megaspeed divert Nvidia AI chips to China through intermediaries, testing how export controls apply to advanced GPUs.",
+    "title": "Megaspeed Executive Charged in Nvidia Chip Diversion"
+  },
+  "4310a08a-dfd9-81b0-8673-edff022cbeb7": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Benny Eisenkot is moving to set a parliamentary vote on a new Israeli government that could remove Netanyahu, hinging on a coalition deal with an ultra-Orthodox party.",
+    "title": "Eisenkot Pushes Vote to Oust Netanyahu"
+  },
+  "4310a08a-dfd9-81b2-a0be-ccbeb4a2789c": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Coverage of the death of comics creator Frank Miller, whose work reshaped Batman and influenced Sin City and 300.",
+    "title": "Frank Miller's Death and Comics Legacy"
+  },
+  "4310a08a-dfd9-81b6-8331-cef45285dede": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "The Supreme Court is weighing Arizona laws requiring documentary proof of citizenship and purging suspected noncitizens, with implications for how voters are registered before 2028.",
+    "title": "Supreme Court Weighs Arizona Voter Citizenship Laws"
+  },
+  "4310a08a-dfd9-81b7-a5c3-c40a993862b8": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Seasonal color analysis and capsule-wardrobe approaches are being tested for whether they reduce closet clutter and decision fatigue.",
+    "title": "Personal Color Analysis for Wardrobe Streamlining"
+  },
+  "4310a08a-dfd9-81b9-9858-cb696f2800b0": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "The far-right AfD's electoral gains are testing Germany's postwar commitment to isolating extremist parties and raising wider concerns about the stability of European politics.",
+    "title": "AfD Rise Tests Germany's Political Firewall"
+  },
+  "4310a08a-dfd9-81bb-96da-e505dbb71ae5": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "A recent Trump pardon connected to Billie Holiday's 1947 narcotics conviction highlights the contrast between clemency and continuing punitive drug enforcement.",
+    "title": "Billie Holiday Pardon and Drug-War Irony"
+  },
+  "4310a08a-dfd9-81c1-8789-dcc46ca8145c": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Congress declined to adopt Trump's Pentagon rebrand as 'Department of War' in its defense policy bill, leaving the statutory name unchanged.",
+    "title": "Congress Rejects 'Department of War' Rebrand"
+  },
+  "4310a08a-dfd9-81c2-bf08-e7acd2c13c01": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Potential 2028 Republican contenders, including JD Vance, are diverging over an Nvidia controversy, revealing tensions between free-market China hawkishness and Trump's transactional tech stance.",
+    "title": "2028 GOP Hopefuls Split Over Nvidia Scandal"
+  },
+  "4310a08a-dfd9-81c6-9862-c319614e78b2": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "After a deadly attack on a Brooklyn chef, NYPD is deploying 100 more officers and National Guard troops to subway patrols, raising questions about whether this is a temporary surge or lasting policy.",
+    "title": "NYPD Adds 100 Officers to Subway Patrols"
+  },
+  "4310a08a-dfd9-81c7-899e-e836f47fb3c3": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Equity markets are wavering ahead of a Federal Reserve decision, with individual names like SpaceX and AutoZone also moving.",
+    "title": "Stocks Wobble Before Fed Decision"
+  },
+  "4310a08a-dfd9-81ca-a5ed-c1e215f34bb6": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "A seven-year-old girl received Britain's George Cross for bravery during the 2024 Southport attack that killed three children.",
+    "title": "Child Receives UK Bravery Honor After Southport Attack"
+  },
+  "4310a08a-dfd9-81cf-a0c6-efede84a3d86": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Private-equity firm Advent has made an $11.44 billion takeover offer for aerospace and defense company Melrose Industries, whose shares jumped 22% on the news.",
+    "title": "Advent's $11.4B Bid for Melrose Industries"
+  },
+  "4310a08a-dfd9-81d0-b2dd-d88cab800d02": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Gulf allies are frustrated with both Trump and Democrats, prompting hedging against US commitments in the Middle East.",
+    "title": "Gulf States Hedge Against US Unreliability"
+  },
+  "4310a08a-dfd9-81d1-9140-c3f7f0e37878": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "A farm bill push during the lame-duck session has stalled amid bargaining over subsidies and add-ons, illustrating how end-of-session deals grow bloated.",
+    "title": "Lame-Duck Farm Bill Fight in Congress"
+  },
+  "4310a08a-dfd9-81d1-92d2-ca9a3d9a74c0": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Morgan Stanley lowered oil price forecasts, betting that a supply surplus will re-emerge by 2027 despite Middle East tensions.",
+    "title": "Morgan Stanley Trims Oil Forecasts on Expected Glut"
+  },
+  "4310a08a-dfd9-81d9-b2fb-c21958688c73": {
+    "article_count": 2,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Commentary frames a potential Ocasio-Cortez Senate run as part of a younger, more leftward challenge to Democratic establishment figures after Schumer's departure.",
+    "title": "AOC's Senate Bid and Democratic Generational Shift"
+  },
+  "4310a08a-dfd9-81da-ada8-d44db34cd282": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Debate over Xfinity's Wi-Fi kill switch feature for families and whether companies or parents should manage children's screen time.",
+    "title": "Xfinity's Wi-Fi Kill Switch and Screen Time"
+  },
+  "4310a08a-dfd9-81de-9270-f3422e5a0ecd": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "A subway attack in New York has renewed fear of violence among Asian Americans, linking pandemic-era anti-Asian hate to current debates over transit safety and policing.",
+    "title": "Subway Violence Revives Asian American Safety Fears"
+  },
+  "4310a08a-dfd9-81e9-8e8b-f67adaffac35": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "A man who impersonated a pilot to take 245 free flights was sentenced to six months in prison, exposing gaps in airline employee identity verification.",
+    "title": "Man Posed as Pilot for 245 Free Flights"
+  },
+  "4310a08a-dfd9-81f1-95d6-fcc59ce4de41": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Six memes posted by Trump and his aides are examined as a window into how he presents his political persona.",
+    "title": "Memes Reveal Trump's Political Self-Image"
+  },
+  "4310a08a-dfd9-81f3-b6ff-da76c74caf23": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Analysis suggests losses across AI-linked stocks run deeper than headline market indexes reveal, complicating read-throughs on overall market health.",
+    "title": "AI Stock Losses Deeper Than Indexes Show"
+  },
+  "4310a08a-dfd9-81f7-9f86-c4ec1409ae08": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "An Australian national was arrested on suspicion of collecting information on Hong Kong activists and diaspora communities for China.",
+    "title": "Australian Arrested for Spying for China"
+  },
+  "4310a08a-dfd9-81f8-89b8-f6e9ec7b6217": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "A veteran surgeon confronts life after medicine, illustrating the identity challenge facing high-achieving professionals at retirement.",
+    "title": "Surgeon's Retirement After 5,000 Operations"
+  },
+  "4310a08a-dfd9-81ff-92fd-c53201dc8102": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "China has unveiled autonomous ground robots and satellite capabilities, adding to US-China military competition and arms-race concerns.",
+    "title": "China Advances Robot Soldiers and Military Satellites"
+  },
+  "4310a08a-dfd9-81ff-a84b-f29c2cd9b840": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Thousands of festival Christmas lights have gone missing, with squirrels suspected of taking them for nesting material.",
+    "title": "Christmas Light Theft Blamed on Squirrels"
+  },
+  "4310a08a-dfd9-81ff-bcfc-c0685628a815": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-09T10:49:05.393810+00:00",
+    "summary": "Commentary argues that Trump's Supreme Court appointments require reshaping the Court through expansion or term limits.",
+    "title": "Debate Over Supreme Court Expansion Reform"
   }
 }
