@@ -366,6 +366,60 @@ def ask_claude_for_executive_summary(processed):
     return ask_claude(prompt, max_tokens=max_tokens, label="executive summary")
 
 
+EXEC_SUMMARY_STRUCTURED_BASE_TOKENS = 600
+EXEC_SUMMARY_STRUCTURED_TOKENS_PER_ITEM = 45  # JSON + a note per article costs more than prose per item
+EXEC_SUMMARY_STRUCTURED_MAX_TOKENS_CEILING = 6000
+
+
+def ask_claude_for_executive_summary_structured(processed, storyline_titles):
+    """Like ask_claude_for_executive_summary, but asks for themed JSON instead
+    of prose so build_structured_summary_blocks can render real headings and
+    link each bullet straight to its article (and storyline, if any) instead
+    of a wall of unclickable text. Returns a list of theme dicts, or None if
+    the model's output couldn't be parsed - callers should fall back to the
+    plain prose summary in that case, not silently omit a summary."""
+    article_lines = []
+    for i, (it, take, _) in enumerate(processed):
+        line = f"{i}. [{it.get('source', '')}] {it.get('title', '')}: {take}"
+        storyline_title = storyline_titles[i] if i < len(storyline_titles) else None
+        if storyline_title:
+            line += f" (continues storyline: {storyline_title})"
+        article_lines.append(line)
+    prompt = (
+        "You are producing an engaging, skimmable executive summary for a personal "
+        "news-reading dashboard. It will be rendered as real headings and bullet "
+        "points, not prose, so write for that format. Below are this scan's "
+        "articles (index, source, title, one-line take, and whether it continues "
+        "a tracked storyline).\n\n"
+        "Group them into 2-6 coherent themes (by topic/story, not by source). For "
+        "each theme return: a short punchy heading (3-6 words, no trailing "
+        "period), one emoji that fits the theme, a 1-2 sentence synthesizing "
+        "blurb written for someone deciding what to read first (specific, not "
+        "generic - reference actual developments), whether this theme is a "
+        "PRIORITY to read today (true for at most 2 themes - the most "
+        "consequential or time-sensitive ones), and the list of article indices "
+        "that belong to it (each article belongs to exactly one theme; every "
+        "article index must appear exactly once across all themes).\n\n"
+        "Respond with ONLY a JSON object, no markdown fences, no commentary, in "
+        "exactly this shape:\n"
+        '{"themes": [{"heading": "...", "emoji": "📈", "blurb": "...", '
+        '"priority": true, "articles": [0, 3, 5]}]}\n\n'
+        "ARTICLES:\n" + "\n".join(article_lines)
+    )
+    max_tokens = min(
+        EXEC_SUMMARY_STRUCTURED_MAX_TOKENS_CEILING,
+        EXEC_SUMMARY_STRUCTURED_BASE_TOKENS + EXEC_SUMMARY_STRUCTURED_TOKENS_PER_ITEM * len(processed),
+    )
+    text = ask_claude(prompt, max_tokens=max_tokens, label="executive summary (structured)")
+    if not text:
+        return None
+    parsed = _extract_json_object(text)
+    if not isinstance(parsed, dict) or not isinstance(parsed.get("themes"), list) or not parsed["themes"]:
+        print(f"WARN: executive summary response wasn't the expected JSON shape: {text[:300]!r}")
+        return None
+    return parsed["themes"]
+
+
 STORYLINE_BASE_TOKENS = 400
 STORYLINE_TOKENS_PER_ITEM = 90  # each assignment is a small JSON object plus a 1-2 sentence note
 STORYLINE_MAX_TOKENS_CEILING = 8000
@@ -479,8 +533,19 @@ def create_scan_page(title):
     return data["id"]
 
 
-def append_summary_blocks(page_id, summary_text):
-    children = [
+def append_blocks(page_id, children):
+    http_json(
+        f"https://api.notion.com/v1/blocks/{page_id}/children",
+        method="PATCH",
+        headers=notion_headers(),
+        payload={"children": children},
+    )
+
+
+def build_prose_summary_blocks(summary_text):
+    """Fallback layout: a single plain-text callout. Used only when the
+    structured (themed, linked) summary below couldn't be produced."""
+    return [
         {
             "object": "block",
             "type": "callout",
@@ -491,12 +556,87 @@ def append_summary_blocks(page_id, summary_text):
         },
         {"object": "block", "type": "divider", "divider": {}},
     ]
-    http_json(
-        f"https://api.notion.com/v1/blocks/{page_id}/children",
-        method="PATCH",
-        headers=notion_headers(),
-        payload={"children": children},
-    )
+
+
+def notion_page_url(page_id):
+    return f"https://www.notion.so/{page_id.replace('-', '')}"
+
+
+def build_structured_summary_blocks(themes, processed, storyline_titles, storyline_page_ids):
+    """Turns the themed JSON from ask_claude_for_executive_summary_structured
+    into real Notion blocks: a heading + blurb per theme, then one bulleted
+    item per article whose title links straight to the source article (and,
+    if it's part of a tracked storyline, a second link straight to that
+    storyline's Notion page) - so reading the summary never requires manually
+    hunting through the Articles/Storylines databases afterward."""
+    # Priority themes first; Python's sort is stable so relative order within
+    # each group (priority / non-priority) matches what Claude returned.
+    ordered = sorted(themes, key=lambda t: not t.get("priority"))
+    blocks = []
+    for theme in ordered:
+        heading = (theme.get("heading") or "").strip() or "Untitled"
+        emoji = (theme.get("emoji") or "").strip() or "📰"
+        blurb = (theme.get("blurb") or "").strip()
+        heading_text = f"{emoji} {heading}"
+        if theme.get("priority"):
+            heading_text += " ⭐"
+        blocks.append(
+            {
+                "object": "block",
+                "type": "heading_3",
+                "heading_3": {"rich_text": [{"type": "text", "text": {"content": heading_text[:2000]}}]},
+            }
+        )
+        if blurb:
+            blocks.append(
+                {
+                    "object": "block",
+                    "type": "paragraph",
+                    "paragraph": {
+                        "rich_text": [
+                            {
+                                "type": "text",
+                                "text": {"content": blurb[:2000]},
+                                "annotations": {"italic": True, "color": "gray"},
+                            }
+                        ]
+                    },
+                }
+            )
+        for raw_idx in theme.get("articles") or []:
+            try:
+                idx = int(raw_idx)
+                item, ai_take, display_title = processed[idx]
+            except (TypeError, ValueError, IndexError):
+                continue
+            title_run = {
+                "type": "text",
+                "text": {"content": display_title or item.get("title") or "(untitled)"},
+                "annotations": {"bold": True},
+            }
+            if item.get("link"):
+                title_run["text"]["link"] = {"url": item["link"]}
+            rich_text = [title_run]
+            if ai_take:
+                rich_text.append({"type": "text", "text": {"content": f" — {ai_take}"}})
+            storyline_title = storyline_titles[idx] if idx < len(storyline_titles) else None
+            storyline_page_id = storyline_page_ids[idx] if idx < len(storyline_page_ids) else None
+            if storyline_title and storyline_page_id:
+                rich_text.append(
+                    {
+                        "type": "text",
+                        "text": {
+                            "content": f" (storyline: {storyline_title})",
+                            "link": {"url": notion_page_url(storyline_page_id)},
+                        },
+                        "annotations": {"color": "blue"},
+                    }
+                )
+            blocks.append(
+                {"object": "block", "type": "bulleted_list_item", "bulleted_list_item": {"rich_text": rich_text}}
+            )
+    blocks.append({"object": "block", "type": "divider", "divider": {}})
+    return blocks
 
 
 def create_storyline_page(title, summary, now_iso, category=None):
@@ -687,12 +827,6 @@ def main():
         save_state(state)
         return 0
 
-    try:
-        exec_summary = ask_claude_for_executive_summary([(it, take) for it, take, _ in processed])
-    except urllib.error.URLError as e:
-        print(f"WARN: executive summary failed, continuing without one: {describe_error(e)}")
-        exec_summary = ""
-
     storylines_state = prune_storylines_state(load_storylines_state(), now)
     now_iso = now.isoformat()
     # Most-recently-updated first; newly-created storylines get inserted at
@@ -700,6 +834,7 @@ def main():
     active_storylines = sorted(storylines_state.items(), key=lambda kv: kv[1]["last_updated"], reverse=True)
 
     storyline_titles = [None] * len(processed)  # aligned with `processed`, filled in below
+    storyline_page_ids = [None] * len(processed)  # aligned with `processed`, filled in below
     for batch_start in range(0, len(processed), STORYLINE_BATCH_SIZE):
         batch = processed[batch_start : batch_start + STORYLINE_BATCH_SIZE]
         # Capped fresh each batch (not just once up front) since
@@ -738,6 +873,7 @@ def main():
                     continue
                 storylines_state[page_id] = info
                 storyline_titles[idx] = info.get("title")
+                storyline_page_ids[idx] = page_id
             elif assignment.get("match") == "new":
                 new_title = (assignment.get("title") or "").strip()
                 new_summary = (assignment.get("summary") or "").strip()
@@ -762,14 +898,34 @@ def main():
                 }
                 storylines_state[page_id] = info
                 storyline_titles[idx] = new_title
+                storyline_page_ids[idx] = page_id
                 active_storylines.insert(0, (page_id, info))
 
     save_storylines_state(storylines_state)
 
+    # Prefer the themed, linked summary; a prompt that returns no text or
+    # unparseable JSON falls back to the older plain-prose summary rather
+    # than shipping a scan page with no summary at all.
+    summary_blocks = None
+    try:
+        themes = ask_claude_for_executive_summary_structured(processed, storyline_titles)
+        if themes:
+            summary_blocks = build_structured_summary_blocks(themes, processed, storyline_titles, storyline_page_ids)
+    except urllib.error.URLError as e:
+        print(f"WARN: structured executive summary failed, falling back to prose: {describe_error(e)}")
+
+    if summary_blocks is None:
+        try:
+            exec_summary = ask_claude_for_executive_summary([(it, take) for it, take, _ in processed])
+        except urllib.error.URLError as e:
+            print(f"WARN: executive summary failed, continuing without one: {describe_error(e)}")
+            exec_summary = ""
+        summary_blocks = build_prose_summary_blocks(exec_summary)
+
     scan_title = chicago_scan_title(now)
     try:
         scan_page_id = create_scan_page(scan_title)
-        append_summary_blocks(scan_page_id, exec_summary)
+        append_blocks(scan_page_id, summary_blocks)
         data_source_id = create_scan_database(scan_page_id)
     except urllib.error.URLError as e:
         fatal(f"could not create scan page/database in Notion: {describe_error(e)}")
