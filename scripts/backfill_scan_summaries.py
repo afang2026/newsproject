@@ -77,7 +77,14 @@ def query_all_pages(data_source_id):
             payload=payload,
         )
         for page in data.get("results", []):
-            title_prop = next(iter(page.get("properties", {}).values()), None)
+            # Find the title-type property by its type, not by name or dict
+            # iteration order - the properties dict's key order isn't
+            # guaranteed to put the title property first, and different
+            # databases name it differently ("Name" vs "Title").
+            title_prop = next(
+                (p for p in page.get("properties", {}).values() if isinstance(p, dict) and p.get("type") == "title"),
+                None,
+            )
             title = plain_text(title_prop) if title_prop else ""
             pages.append((page["id"], title))
         if not data.get("has_more"):
@@ -171,13 +178,26 @@ def build_storyline_lookup():
     return lookup
 
 
+NOTION_MAX_CHILDREN_PER_REQUEST = 100
+
+
 def insert_blocks_after(parent_id, after_block_id, children):
-    http_json(
-        f"{NOTION_API}/blocks/{parent_id}/children",
-        method="PATCH",
-        headers=notion_headers(),
-        payload={"children": children, "after": after_block_id},
-    )
+    """Notion rejects more than 100 children per children-append call, and
+    scan pages with 100+ articles easily produce more than 100 blocks. Insert
+    in batches, each chained after the previous batch's last block, so
+    ordering is preserved even though it takes several requests."""
+    cursor = after_block_id
+    for start in range(0, len(children), NOTION_MAX_CHILDREN_PER_REQUEST):
+        batch = children[start : start + NOTION_MAX_CHILDREN_PER_REQUEST]
+        data = http_json(
+            f"{NOTION_API}/blocks/{parent_id}/children",
+            method="PATCH",
+            headers=notion_headers(),
+            payload={"children": batch, "after": cursor},
+        )
+        results = data.get("results") or []
+        if results:
+            cursor = results[-1]["id"]
 
 
 def archive_block(block_id):
