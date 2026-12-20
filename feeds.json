@@ -1,6 +1,346 @@
 {
-  "generatedAt": "2026-12-19T16:50:32.428814+00:00",
+  "generatedAt": "2026-12-20T04:32:12.026199+00:00",
   "items": [
+    {
+      "id": "3463ddac081ce0a7",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+      "summary": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
+      "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+      "published": "2026-12-20T04:07:34+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "236ba6d2178555ff",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+      "summary": "Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.",
+      "link": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+      "published": "2026-12-20T02:11:34+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "c10c30e629be4cf6",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
+      "summary": "U.S. peace envoys floated to the Kremlin a plan to rethink the continent’s security. Allies asked: Is America still on our side?",
+      "link": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=rss_worldnews",
+      "published": "2026-12-20T02:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "aa99430ba1c1f701",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
+      "summary": "The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.",
+      "link": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+      "published": "2026-12-20T01:07:41+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "f8c79b9a71f77008",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+      "summary": "At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
+      "link": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+      "published": "2026-12-20T00:59:35+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "b3226ce5b640dae3",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+      "summary": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
+      "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
+      "published": "2026-12-20T00:45:50+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "00bdca5e3342ca1a",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
+      "summary": "An artificial-intelligence team managed my portfolio for weeks. Many of the trades were busts.",
+      "link": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
+      "published": "2026-12-20T00:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "1f3b7d49d2123297",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+      "summary": "She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”",
+      "link": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+      "published": "2026-12-19T23:59:51+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "a05bada5d3d7a11c",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "France deploys 70,000 police to stanch protests over high costs",
+      "summary": "An estimated 73,000 protestors participated nationwide and about 650 people were arrested, but no major incidents of violence were reported.",
+      "link": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/",
+      "published": "2026-12-19T21:45:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "672fcec76a2d8770",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
+      "summary": "Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.",
+      "link": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
+      "published": "2026-12-19T21:40:28+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "0b3924c5f455ec7e",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+      "summary": "The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
+      "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+      "published": "2026-12-19T21:38:35+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "fffd1f01700fa690",
+      "source": "The Washington Post",
+      "section": "Business",
+      "title": "N.Y. governor to veto nation’s strictest ban on algorithmic pricing",
+      "summary": "The bill aimed to ban companies from charging users different prices based on their shopping history or personal characteristics.",
+      "link": "https://www.washingtonpost.com/business/2026/12/19/ny-governor-veto-nations-strictest-ban-algorithmic-pricing/",
+      "published": "2026-12-19T21:32:35+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/business"
+    },
+    {
+      "id": "815c91246e59bd3a",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Vance defiant as hecklers try to overtake Turning Point speech",
+      "summary": "The vice president is seeking to build his own following as President Donald Trump tests MAGA's loyalty.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/19/vance-defiant-hecklers-try-overtake-turning-point-speech/",
+      "published": "2026-12-19T21:28:57+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "4db4720a0d09957b",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama",
+      "summary": "“Dune: Part Three” was to premiere in China next week. Its costume designer said one ensemble had been inspired by the Tibetan spiritual leader whom China views as a separatist.",
+      "link": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html",
+      "published": "2026-12-19T21:26:29+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "6edcdea899540454",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Oklahoma becomes first state to sue DOJ for records under new Epstein files law",
+      "summary": "Attorney General Gentner Drummond said his office has a duty to investigate any allegations of crimes against Oklahoma women that are mentioned in the documents.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/19/oklahoma-becomes-first-state-sue-doj-records-under-new-epstein-files-law/",
+      "published": "2026-12-19T21:15:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "d6e90a8925ba561d",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "What the new Epstein files law does",
+      "summary": "The Epstein Files Transparency Act II gives states and victims a new way to obtain documents related to the investigation of the late Jeffrey Epstein’s crimes.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/19/what-know-about-epstein-files-transparency-act-ii/",
+      "published": "2026-12-19T21:14:47+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "21b91119710cb227",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Jeffries says Trump’s $6 billion arms sale to Israel is ‘unacceptable’",
+      "summary": "The House Democrats said the agreement was not approved by Congress and violates guardrails meant to protect Palestinian civilians amid the war in the Middle East.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/19/jeffries-says-trumps-6-billion-arms-sale-israel-is-unacceptable/",
+      "published": "2026-12-19T20:54:32+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "4f93bbe0827f621d",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Netanyahu rallies protesters against Israel’s new government",
+      "summary": "In a video statement to the crowd in Tel Aviv, former prime minister Benjamin Netanyahu railed against Gadi Eisenkot’s coalition and urged continued protests.",
+      "link": "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/",
+      "published": "2026-12-19T20:30:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "642429d158878639",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "published": "2026-12-19T20:04:12+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "658025b0ba6abd14",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Relationships, Investing and Stripping",
+      "summary": "For Julie financial stability comes with a complex set of pressures.",
+      "link": "https://www.nytimes.com/2026/12/19/opinion/gen-z-economy-stripper.html",
+      "published": "2026-12-19T20:00:05+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "c33e9d48bd54a22d",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "No Angel",
+      "summary": "For Julie, 24, financial stability comes with a complex set of pressures.",
+      "link": "https://www.nytimes.com/video/opinion/100000011332815/no-angel.html",
+      "published": "2026-12-19T20:00:04+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "126e774c6e113650",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Senate passes resolution honoring WNBA champs after objections from Ted Cruz",
+      "summary": "The Texas Republican tried to block the resolution honoring the Golden State Valkyries on Thursday, saying it was “advancing DEI.” Friday it passed unanimously.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/19/senate-passes-resolution-honoring-wnba-champs-after-objections-ted-cruz/",
+      "published": "2026-12-19T19:30:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "f3bdfa281ebe1e6f",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+      "published": "2026-12-19T19:21:34+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "2e4882eaece7612c",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Holiday Catalogs Don’t Have Prices. Why?",
+      "summary": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
+      "link": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+      "published": "2026-12-19T19:20:42+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "5bb3df9ec0f206ed",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Three People Rescued After U.S. Strike on Suspected Drug Boat",
+      "summary": "The survivors, who are being taken to Colombia, could offer rare firsthand accounts of Trump’s deadly boat strike campaign.",
+      "link": "https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=rss_worldnews",
+      "published": "2026-12-19T19:19:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "44c35c0887fd3cf3",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
+      "summary": "A mining firm alleges the Trump administration is favoring a company linked to a U.A.E. royal in a dispute over a site with potentially more than $100 billion of gold.",
+      "link": "https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews",
+      "published": "2026-12-19T18:43:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "b95f23462daca1f7",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Doomscroll, Interrupted",
+      "summary": "I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.",
+      "link": "https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html",
+      "published": "2026-12-19T18:27:01+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "30f7927c11b32dd3",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+      "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "published": "2026-12-19T18:17:53+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "8bdf46b2cdafcdbe",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "The Dangers of the Anti-Aging Obsession",
+      "summary": "Cosmetic procedures are yet another marker of our societal aversion to getting older.",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/anti-aging-obsession-america/689881/?utm_source=feed",
+      "published": "2026-12-19T17:43:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "fc25c76e0265bd42",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Trump’s Way of Doing Things Is Over",
+      "summary": "American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.",
+      "link": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html",
+      "published": "2026-12-19T17:11:27+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "c616a45a71faaee4",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Nicholas Kristof and David French on Jesus, Faith and Christmas",
+      "summary": "A conversation with my fellow columnist David French about his Christian faith.",
+      "link": "https://www.nytimes.com/2026/12/19/opinion/jesus-christmas-faith.html",
+      "published": "2026-12-19T17:10:50+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "93da48846d3458fe",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "The Republicans Breaking From Trump",
+      "summary": "Panelists on Washington Week With The Atlantic joined to discuss how the president may be facing a major rebuke from members of his own party.",
+      "link": "https://www.theatlantic.com/national/2026/12/republicans-breaking-with-trump-washington-week/689880/?utm_source=feed",
+      "published": "2026-12-19T16:58:48+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "9c2ffd30b6d2a45d",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
+      "summary": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. The carnival will not reopen for the rest of its winter season.",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
+      "published": "2026-12-19T16:53:49+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "b4f6a58a1a9d5fcb",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "A Distant Cluster of Galaxies",
+      "summary": "Day 19 of the 2026 Space Telescope Advent Calendar",
+      "link": "https://www.theatlantic.com/photography/2026/12/day-19-2026-space-telescope-advent-calendar-distant-cluster-galaxies/689742/?utm_source=feed",
+      "published": "2026-12-19T16:50:21+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
     {
       "id": "e140f319add034ff",
       "source": "The New York Times",
@@ -60,16 +400,6 @@
       "link": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
       "published": "2026-12-19T15:34:18+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "2e4882eaece7612c",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Holiday Catalogs Don’t Have Prices. Why?",
-      "summary": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
-      "link": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
-      "published": "2026-12-19T15:23:08+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
     },
     {
       "id": "fbf9c004efdc4497",
@@ -142,16 +472,6 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
-      "id": "f3bdfa281ebe1e6f",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
-      "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-      "published": "2026-12-19T14:13:35+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
       "id": "30fb19b6aabec3e0",
       "source": "The Washington Post",
       "section": "Politics",
@@ -180,16 +500,6 @@
       "link": "https://www.nytimes.com/2026/12/17/opinion/climate-change-politics-democrats.html",
       "published": "2026-12-19T13:32:13+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "3463ddac081ce0a7",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-      "summary": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
-      "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-      "published": "2026-12-19T13:31:33+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
       "id": "e5566846bad2e23c",
@@ -252,16 +562,6 @@
       "source_url": "https://www.theatlantic.com/feed/all/"
     },
     {
-      "id": "fc25c76e0265bd42",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "A Lame-Duck Trump Faces a Changing World",
-      "summary": "American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.",
-      "link": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html",
-      "published": "2026-12-19T12:00:27+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
       "id": "451c43747febe0f7",
       "source": "The New York Times",
       "section": "Opinion",
@@ -272,16 +572,6 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
-      "id": "c616a45a71faaee4",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "A Conversation About Jesus, Faith and Christmas",
-      "summary": "A conversation with my fellow columnist David French about his Christian faith.",
-      "link": "https://www.nytimes.com/2026/12/19/opinion/jesus-christmas-faith.html",
-      "published": "2026-12-19T12:00:20+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
       "id": "96e8a17708ffdac3",
       "source": "The New York Times",
       "section": "Home Page",
@@ -289,16 +579,6 @@
       "summary": "The president doesn’t have a ghost of a chance with Democrats coming into power.",
       "link": "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html",
       "published": "2026-12-19T12:00:19+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "b95f23462daca1f7",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "My Year of Doomscrolling",
-      "summary": "I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.",
-      "link": "https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html",
-      "published": "2026-12-19T12:00:10+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
@@ -340,16 +620,6 @@
       "link": "https://www.theatlantic.com/international/2026/12/chagos-islands-trump-britain/689843/?utm_source=feed",
       "published": "2026-12-19T12:00:00+00:00",
       "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "44c35c0887fd3cf3",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
-      "summary": "A mining firm alleges the Trump administration is favoring a company linked to a U.A.E. royal in a dispute over a site with potentially more than $100 billion of gold.",
-      "link": "https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews",
-      "published": "2026-12-19T12:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
       "id": "d955d082d4240339",
@@ -550,16 +820,6 @@
       "link": "https://www.economist.com/podcasts/2026/12/19/a-christmas-dispatch-from-a-new-england-family-farm",
       "published": "2026-12-19T09:31:50+00:00",
       "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "9c2ffd30b6d2a45d",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
-      "summary": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
-      "published": "2026-12-19T08:25:08+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "9f26a669a1b00bf3",
@@ -1222,6 +1482,16 @@
       "source_url": "https://www.economist.com/latest/rss.xml"
     },
     {
+      "id": "119ed14f7b905b31",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.",
+      "summary": "A fresh lawsuit challenges the president’s plans to remake sites around the capital, including the lesser-known Eisenhower Executive Office Building.",
+      "link": "https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html",
+      "published": "2026-12-18T19:46:19+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
       "id": "894f59e4d680c6d9",
       "source": "The Wall Street Journal",
       "section": "Opinion",
@@ -1460,16 +1730,6 @@
       "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
       "published": "2026-12-18T17:49:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "672fcec76a2d8770",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
-      "summary": "Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.",
-      "link": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
-      "published": "2026-12-18T17:42:22+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
     },
     {
       "id": "bddd245d76075738",
@@ -11680,366 +11940,6 @@
       "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
       "published": "2026-12-13T07:05:42+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "0f282541a7db7ae4",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Midterms End With Republican Victories in Louisiana House Runoffs",
-      "summary": "Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.",
-      "link": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
-      "published": "2026-12-13T04:07:31+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "495446fe0908519c",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting",
-      "summary": "In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.",
-      "link": "https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html",
-      "published": "2026-12-13T03:05:41+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "766972b7cb5d9126",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy",
-      "summary": "Investigators looking into the city’s former party chief have questioned AI company executives.",
-      "link": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?mod=rss_worldnews",
-      "published": "2026-12-13T03:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "b26d86676cf6cd2b",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire",
-      "summary": "His company is facing a mammoth debt payment in May and rival groups of bondholders are gearing up for a battle.",
-      "link": "https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=rss_markets_main",
-      "published": "2026-12-13T02:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "f7a9734a66319e0f",
-      "source": "The Wall Street Journal",
-      "section": "Technology",
-      "title": "The World’s Hardest Math Class Has a Brutal New Problem—and AI Can’t Solve It",
-      "summary": "A notoriously difficult class at Harvard has never been more popular. Now its students are left confronting the ‘mathocalypse.’",
-      "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?mod=rss_Technology",
-      "published": "2026-12-13T02:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
-    },
-    {
-      "id": "93fdb378b4829f4d",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "The Lavish Company Holiday Party Is Back. $20,000 Tuna Anyone?",
-      "summary": "Larger and more expensive parties fit into a wider spending trend.",
-      "link": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
-      "published": "2026-12-13T01:22:05+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "05c99a1d474c19ea",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "New Yorkers Gather, With Candles and Song, for Liang Jiecai’s Vigil",
-      "summary": "The gathering was one of several across the country organized to memorialize Mr. Liang and to combat anti-Asian hate.",
-      "link": "https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html",
-      "published": "2026-12-13T01:16:06+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "7f33458c15be2023",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street",
-      "summary": "Big fund managers are helping defend bitcoin from the threat of artificial intelligence, but the firms’ priorities might not always align with crypto developers.",
-      "link": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main",
-      "published": "2026-12-13T01:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "081a3ec01a4f57a2",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "These Two Women Are Driving Europe’s Rightward Shift",
-      "summary": "Giorgia Meloni and Marine Le Pen have long had a tense relationship. A rapprochement between the two could shape Europe’s political future.",
-      "link": "https://www.wsj.com/world/europe/these-two-women-are-driving-europes-rightward-shift-da052af5?mod=rss_worldnews",
-      "published": "2026-12-13T00:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "bf55946fe8a41adb",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
-      "summary": "As the artificial-intelligence trade unravels, investors are piling into old-economy stalwarts.",
-      "link": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
-      "published": "2026-12-13T00:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "f83ba20fb020d4c6",
-      "source": "The New York Times",
-      "section": "Technology",
-      "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
-      "summary": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.",
-      "link": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
-      "published": "2026-12-12T23:53:22+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
-    },
-    {
-      "id": "70f94ecdf7957cd4",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Canada and India Reach Sweeping Trade Deal",
-      "summary": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
-      "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-      "published": "2026-12-12T23:22:39+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "c76002175139b076",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "Zelensky addresses relationship with Trump amid tensions over war with Russia",
-      "summary": "Ukraine's president disputed a claim that he was “ungrateful” for U.S. aid in the war and urged President Donald Trump to visit his country.",
-      "link": "https://www.washingtonpost.com/world/2026/12/12/zelensky-addresses-relationship-with-trump-amid-russia-war-tensions/",
-      "published": "2026-12-12T23:15:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "8e6012c1b5651441",
-      "source": "The Washington Post",
-      "section": "Business",
-      "title": "Should you max out your 401(k)?",
-      "summary": "Contributing enough to max out your 401(k) match is important, but beyond that it’s more complicated.",
-      "link": "https://www.washingtonpost.com/business/2026/12/12/should-you-max-out-your-401k/",
-      "published": "2026-12-12T22:45:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/business"
-    },
-    {
-      "id": "a0f04d5aa60daa2a",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
-      "summary": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
-      "published": "2026-12-12T22:37:02+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "c854ff9e30b5d5fe",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "Blast at explosives factory in Serbia kills at least 11, injures more than 1,700",
-      "summary": "The cause of the blast is under investigation, but authorities said nothing was being ruled out, including sabotage.",
-      "link": "https://www.washingtonpost.com/world/2026/12/12/blast-explosives-factory-serbia-kills-11-injures-1600/",
-      "published": "2026-12-12T22:16:07+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "5c96a0ea7aa2b05a",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Democrats split over decision to pass spending bill without limits on Iran war",
-      "summary": "Some Democrats who opposed the deal called the bill a failure to capitalize on their sweeping victory in November’s midterm elections.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/12/democrats-split-over-decision-pass-spending-bill-without-limits-iran-war/",
-      "published": "2026-12-12T22:15:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "c23f58be78d5a6ca",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "Rallies worldwide honor Jacky Liang, Chinese chef who was killed on N.Y. subway",
-      "summary": "The protests and marches on what has been declared “National Jacky Liang Day” spanned from coast to coast, as well as in Europe and Asia.",
-      "link": "https://www.washingtonpost.com/world/2026/12/12/rallies-worldwide-honor-jacky-liang-chinese-chef-who-was-killed-ny-subway/",
-      "published": "2026-12-12T21:45:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "4de51fe1754201b8",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "The Electrical Grid That Couldn’t Stay Current",
-      "summary": "Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result? Surging prices.",
-      "link": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
-      "published": "2026-12-12T21:22:23+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "ee6d9295b055f401",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Opinion | Trump’s Big Move in Central Asia",
-      "summary": "At the G-20 meeting, the president will unveil a plan to promote peace and commerce while diminishing Russian and Chinese influence.",
-      "link": "https://www.wsj.com/opinion/trumps-big-move-in-central-asia-386a8389?mod=rss_worldnews",
-      "published": "2026-12-12T21:10:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "c63e1a598c77aab9",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "Israelis take to streets after election of Eisenkot in support and protest",
-      "summary": "In Tel Aviv, a rally organized by families of victims of the Oct. 7 attack supported the new prime minister while a smaller crowd nearby protested him.",
-      "link": "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/",
-      "published": "2026-12-12T21:00:01+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "ce59f6a48272b47b",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Fears Loom Among American Muslims After Mosque Shooting in Milwaukee",
-      "summary": "A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.",
-      "link": "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html",
-      "published": "2026-12-12T20:33:34+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "3a6e8553d07a6d78",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "New Israeli leader picks a new ambassador to Washington",
-      "summary": "Ron Prosor, currently Israel’s envoy to Germany, replaces Yechiel Leiter, who resigned after Benjamin Netanyahu was ousted.",
-      "link": "https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/",
-      "published": "2026-12-12T20:15:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "4d1ebddc4054fea2",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
-      "summary": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.",
-      "link": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
-      "published": "2026-12-12T20:09:35+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "7bb1a77a8eaaecbb",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "What We Know About Liang Jiecai’s Fatal Subway Attack",
-      "summary": "The fatal beating of a 42-year-old Chinese American man riding the subway home from work has sent shock waves far beyond New York City.",
-      "link": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html",
-      "published": "2026-12-12T19:49:44+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "161660ef1c11d08e",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
-      "summary": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-      "published": "2026-12-12T19:41:31+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "fc94ded70287db11",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Trump set to arrive in Florida for visit that will extend into the new year",
-      "summary": "President Donald Trump will host the Group of 20 summit Monday and Tuesday at his Doral resort near Miami.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/12/trump-set-arrive-florida-visit-that-will-extend-into-new-year/",
-      "published": "2026-12-12T19:30:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "f0ba1648ea3e5442",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Vance doubles down on populist agenda as Republicans try to chart path forward",
-      "summary": "Vice President JD Vance has been highlighting some of the same issues that Democrats successfully seized on for their historic midterm sweep.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/12/vance-doubles-down-populist-agenda-republicans-try-chart-path-forward/",
-      "published": "2026-12-12T18:45:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "69509adeac0cdf58",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Here’s the latest.",
-      "summary": "",
-      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
-      "published": "2026-12-12T18:34:48+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "5e0ec14cf0bc1e95",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "Car bomb kills Ukrainian military officers in Kyiv",
-      "summary": "The killing of Brig. Gen. Serhiy Sirchenko, of Ukraine’s northern operational command, if confirmed, would be a rare assassination in Kyiv.",
-      "link": "https://www.washingtonpost.com/world/2026/12/12/car-bomb-kills-ukrainian-military-officers-kyiv/",
-      "published": "2026-12-12T18:31:04+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "4ca8281b9f994d12",
-      "source": "The Washington Post",
-      "section": "Business",
-      "title": "Congress averted a shutdown during the holiday season, punting the bigger fights",
-      "summary": "The White House confirmed that President Donald Trump signed the government funding bill into law. The 11th-hour compromise reflected a desire from Trump, outgoing GOP leaders and Democrats to avoid an immediate, high-stakes confrontation.",
-      "link": "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/",
-      "published": "2026-12-12T18:30:14+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/business"
-    },
-    {
-      "id": "13472a41a35d6be3",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "ICE Claims Authority to Investigate Its Own Shootings",
-      "summary": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.",
-      "link": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
-      "published": "2026-12-12T18:21:12+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "7a6737e281d97d00",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
-      "summary": "Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.",
-      "link": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html",
-      "published": "2026-12-12T17:59:34+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "7081c3f50cea985c",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
-      "summary": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
-      "published": "2026-12-12T17:38:54+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "d6f09af141fa8d55",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Calling Mangione a ‘terrorist,’ prosecutors urge judge to sentence him to life",
-      "summary": "In a court memo, prosecutors argued that Luigi Mangione’s apology for killing UnitedHealthcare CEO Brian Thompson was “belated, half-hearted and insincere.”",
-      "link": "https://www.washingtonpost.com/national-security/2026/12/12/prosecutors-urge-life-sentence-luigi-mangione-calling-him-terrorist/",
-      "published": "2026-12-12T17:09:29+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "3980868f328899c9",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "The Black Eye Galaxy",
-      "summary": "Day 12 of the 2026 Space Telescope Advent Calendar",
-      "link": "https://www.theatlantic.com/photography/2026/12/day-12-2026-space-telescope-advent-calendar-black-eye-galaxy/689635/?utm_source=feed",
-      "published": "2026-12-12T16:53:24+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
     }
   ]
 }
