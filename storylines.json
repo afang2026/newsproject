@@ -22082,5 +22082,936 @@
     "last_updated": "2026-12-22T19:01:29.852783+00:00",
     "summary": "Rising U.S.-China competition is testing the Antarctic Treaty's bans on military activity and frozen territorial claims through station-building.",
     "title": "Great-Power Rivalry Reaches Antarctica"
+  },
+  "43f0a08a-dfd9-8101-ac2f-f64f37d46988": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Profile of a congressional upset winner who was once homeless after a medical crisis, examining how housing insecurity and health costs shape who runs for office.",
+    "title": "Congressional Upset Winner's Homelessness Story"
+  },
+  "43f0a08a-dfd9-8102-b926-cd0d1b6d9367": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "The Economist's data team summarizes the year's major trends through a set of striking charts.",
+    "title": "Economist Data Charts Year in Review"
+  },
+  "43f0a08a-dfd9-8103-bafc-e7fb5a94fdce": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "David Ellison's $111 billion merger would reshape control of major news, film and streaming, feeding into debates over media consolidation and antitrust review.",
+    "title": "Ellison's $111B Media Merger Consolidation"
+  },
+  "43f0a08a-dfd9-8103-bb0b-d850a3470f2c": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Fraudsters ordering high-value Google smartphones received empty packages, exposing weak points in shipping and fulfillment security.",
+    "title": "Empty-Box Theft of Google Phones"
+  },
+  "43f0a08a-dfd9-8106-8565-c42bca8837b1": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Holiday retail sales rose 5 percent despite economic anxiety, testing whether consumer spending is holding up better than gloomy headlines suggest.",
+    "title": "Holiday Shopping Resilience Amid Economic Worries"
+  },
+  "43f0a08a-dfd9-8107-9a1a-db81d2693154": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Israeli domestic politics are being examined through the lens of whether Netanyahu is deliberately using street unrest against his coalition government as a strategic bet.",
+    "title": "Netanyahu's Street Unrest Gamble"
+  },
+  "43f0a08a-dfd9-8107-9ecd-e32e06b11e22": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "The White House has named an energy adviser as communications director, a move tied to Pence's former network and the administration's messaging priorities.",
+    "title": "White House Communications Director Appointment"
+  },
+  "43f0a08a-dfd9-8108-b66a-d2a62d6ae8ab": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Doubts over whether AI companies can keep raising huge capital, with a pending chip-sales law potentially squeezing supply.",
+    "title": "AI Funding Uncertainty Amid Chip Law"
+  },
+  "43f0a08a-dfd9-810a-8f54-f501bf6446b3": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Debate over whether lawmakers understand the technical details of the export controls they legislate, and what that means for agency delegation and tech policy.",
+    "title": "Congress Writing Export-Control Tech Rules"
+  },
+  "43f0a08a-dfd9-810b-9d48-ef3ffb398440": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Debate over whether China's openly shared AI research gives it an advantage over the secretive closed-model strategy of Western labs.",
+    "title": "China's Open-Source Edge in AI"
+  },
+  "43f0a08a-dfd9-810c-b08a-d70831b45e21": {
+    "article_count": 3,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Debate over whether Britain's defence budget is tied to a real strategy and whether the country is prepared for a major conflict, including questions about NATO commitments and the Army.",
+    "title": "Britain's Defence Spending and War Readiness"
+  },
+  "43f0a08a-dfd9-810c-bd8d-e79dba438018": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "An Economist piece examines how Puccini's 1926 opera shapes Western stereotypes of China and how that compares with China's self-image.",
+    "title": "Puccini's Turandot and Western China Stereotypes"
+  },
+  "43f0a08a-dfd9-810f-951c-f40ed974d300": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A personal essay connects the ancient method of loci memory palace technique to reclaiming attention from compulsive phone use.",
+    "title": "Memory Palace Technique Against Doomscrolling"
+  },
+  "43f0a08a-dfd9-8111-a1ba-df3837610515": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Colorado Republican Lauren Boebert has resigned from the House mid-term, further narrowing the chamber's already thin majority.",
+    "title": "Boebert Resigns, Shifting House Majority"
+  },
+  "43f0a08a-dfd9-8114-89cd-f97d7ba12dec": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "S&P lowered Nvidia's credit rating, raising questions about governance and the stability of the AI chip supplier at the center of the AI boom.",
+    "title": "S&P Downgrades Nvidia's Credit Rating"
+  },
+  "43f0a08a-dfd9-8115-83f1-ef3d05b917cd": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "The legal boundaries of First Amendment protection for retired military personnel who speak publicly, including the Hegseth\u2013Kelly retaliation dispute.",
+    "title": "Free Speech Limits for Retired Veterans"
+  },
+  "43f0a08a-dfd9-8115-a5f9-d4e37c60f362": {
+    "article_count": 1,
+    "category": "Sports",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A profile of how the famous football coach's personal life unraveled and how he is attempting to rebuild after public failure.",
+    "title": "Bill Belichick's Personal Unraveling and Rebuilding"
+  },
+  "43f0a08a-dfd9-8116-b0d5-db8dc228fbb2": {
+    "article_count": 1,
+    "category": "Personal Finance",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Retailers' return policies and fine-print restrictions can quietly cost shoppers money on holiday gifts.",
+    "title": "Holiday Gift Return Policy Traps"
+  },
+  "43f0a08a-dfd9-8118-bec2-f65c5eae9706": {
+    "article_count": 1,
+    "category": "Science & Health",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "AI screening tools such as cough-analysis apps and portable X-rays are being deployed in low-resource settings to catch tuberculosis.",
+    "title": "AI Tools Target Tuberculosis Screening"
+  },
+  "43f0a08a-dfd9-8119-9fd4-f895200fcb95": {
+    "article_count": 3,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Deportees overpowered guards and jumped from a stalled plane, exposing the force and logistical strain of mass deportation operations.",
+    "title": "Deportation Flight Breakdown on Tarmac"
+  },
+  "43f0a08a-dfd9-811b-907e-cb1099a685e2": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Comcast's Brian Roberts is selling his stake in Versant, the owner of CNBC and MS NOW, to sports-media investor Len Blavatnik, potentially reshaping control of cable news and sports media.",
+    "title": "Brian Roberts Sells Versant Stake to Blavatnik"
+  },
+  "43f0a08a-dfd9-811c-8f0c-c6cf630bf794": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "The death of U2's longtime manager Paul McGuinness prompts reflection on his artist-friendly contracts that built the band into a global business.",
+    "title": "Paul McGuinness and U2's Management Legacy"
+  },
+  "43f0a08a-dfd9-811c-9c2c-ef0d3570f1fe": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Commentators debate whether AI poses existential risk, with optimists arguing that labor and social disruption can be managed while upside is pursued.",
+    "title": "AI Doomerism Versus Optimism Debate"
+  },
+  "43f0a08a-dfd9-8125-9a68-f23a243eaaaa": {
+    "article_count": 2,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "U.S. AI chips reportedly reached Iranian drones used against American forces, exposing gaps in export-control enforcement.",
+    "title": "American Chips in Iranian Drones"
+  },
+  "43f0a08a-dfd9-8127-9c23-eebc96274f13": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "The death of neo-fascist Franco Freda, long tied to the 1969 Piazza Fontana bombing and the wider strategy of tension in Italy.",
+    "title": "Franco Freda and Italy's Years of Lead"
+  },
+  "43f0a08a-dfd9-812d-b671-c0a45907f107": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Essay arguing that algorithmic social feeds distort self-perception, drawing on a fifth-century monk's ideas about self-knowledge and attention.",
+    "title": "Ancient Monk's Warning on Social Media"
+  },
+  "43f0a08a-dfd9-8130-8367-f26289863960": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Analysts expect a 2027 oil oversupply, but some argue the glut may not materialize as predicted.",
+    "title": "Analysts Question 2027 Oil Glut Forecast"
+  },
+  "43f0a08a-dfd9-8133-ad4c-e1a0c058cdd3": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A judge has issued arrest warrants over the 2020 Beirut port explosion, a potential breakthrough in an investigation long stalled by political obstruction.",
+    "title": "Arrest Warrants in Beirut Port Blast Probe"
+  },
+  "43f0a08a-dfd9-8138-87b9-da8d35e326f4": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A billionaire shipping magnate's vessels are reportedly moving weapons and technology between Iran and Russia, exposing how sanctions evasion works in practice.",
+    "title": "Shipping Magnate Linked to Russia-Iran Arms Trade"
+  },
+  "43f0a08a-dfd9-813c-860c-d4724b063048": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "European governments warn that Russia's hybrid campaign of sabotage and proxy recruitment will intensify into 2027 as it shifts toward more capable agents.",
+    "title": "Russian Proxy Threats to Europe Escalate"
+  },
+  "43f0a08a-dfd9-813c-8d3c-f7588a8543c7": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Debate over Maryland Governor Wes Moore's elite private-school background alongside his opposition to voucher-style school choice programs.",
+    "title": "Wes Moore's School Choice Contradictions"
+  },
+  "43f0a08a-dfd9-813c-9287-f96ddbce192a": {
+    "article_count": 1,
+    "category": "Science & Health",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Public-health guidance on how long leftovers stay safe and how bacteria grow as food cools after holiday meals.",
+    "title": "Food Safety Risks of Holiday Leftovers"
+  },
+  "43f0a08a-dfd9-813d-b756-faaa5ce79771": {
+    "article_count": 2,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Short company-specific market notes on UnitedHealth, AbbVie and AstraZeneca reflecting current health care sector moves.",
+    "title": "Health Care Sector Market Signals"
+  },
+  "43f0a08a-dfd9-813f-89a7-fe24fb4b9c68": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "An opinion piece argues that the Ukraine war directly bears on American interests and makes the case for continued U.S. engagement, entering the debate over military aid.",
+    "title": "American Stakes in the Ukraine War"
+  },
+  "43f0a08a-dfd9-8141-b9a2-f8c9e46e247a": {
+    "article_count": 1,
+    "category": "Climate & Environment",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Snow and rain storms are threatening to disrupt Christmas travel on the East Coast and in the Pacific Northwest.",
+    "title": "Storm Threatens Holiday Travel"
+  },
+  "43f0a08a-dfd9-8143-9e8e-d77d7efdeb58": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Smaller, quirky streaming services are growing faster than major players like Netflix, challenging the assumption that mass-audience content wins.",
+    "title": "Niche Streamers Outpacing Netflix Growth"
+  },
+  "43f0a08a-dfd9-8143-bdf0-ce22fcffe4d1": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Iran will formally license female motorcyclists after women had already been riding despite a ban.",
+    "title": "Iran Licenses Female Motorcyclists"
+  },
+  "43f0a08a-dfd9-8146-a138-e92c14f4ad8c": {
+    "article_count": 2,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Debate over whether U.S. alliances like NATO and democratic partnerships can recover from shifting presidential policy or have suffered lasting structural damage.",
+    "title": "America's Role in Free World Alliances"
+  },
+  "43f0a08a-dfd9-8147-9686-fbbebb46234e": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Analysis of how Clint Eastwood's Westerns, from spaghetti films to Unforgiven, reshaped the heroic cowboy legend John Wayne built.",
+    "title": "Eastwood's Dismantling of the Cowboy Myth"
+  },
+  "43f0a08a-dfd9-8149-ac7b-ea1234c5c27d": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Recommendations and features highlighting Japanese literature beyond the famous novelists, centered on Kenji Miyazawa's work.",
+    "title": "Japanese Children's Book Recommendation"
+  },
+  "43f0a08a-dfd9-814c-b136-f65f024b616c": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Brief analyst notes on space-tech and Indian auto stocks, tracking how these names are priced.",
+    "title": "Market Notes: MDA Space and Hyundai India"
+  },
+  "43f0a08a-dfd9-814d-9ca8-c72d9dec2f9f": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A Minnesota prosecutor is pursuing murder charges against an ICE-linked figure in the death of Alex Pretti, testing whether federal agents can be shielded from state prosecution.",
+    "title": "Minnesota Charges Over Alex Pretti Killing"
+  },
+  "43f0a08a-dfd9-814e-9cff-f40ccda3e622": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "An ideologically mismatched coalition of many parties has formed after an election with 36 contesting parties, ending Netanyahu's hold on power.",
+    "title": "Israel's Fragmented Coalition Unseats Netanyahu"
+  },
+  "43f0a08a-dfd9-8156-9441-f8f8fc75bb05": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Brief market notes on crypto and European banks, offering a quick read on current moves in both areas.",
+    "title": "Crypto and European Banking Market Notes"
+  },
+  "43f0a08a-dfd9-8156-b334-d9020bcf99ab": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "The Commerce Department has delayed acting on a panel's recommendation to blacklist dozens of firms, including Megaspeed, over national-security concerns.",
+    "title": "Commerce Stalls Blacklisting of Tech Firms"
+  },
+  "43f0a08a-dfd9-8158-b7b9-d1657fd2b38c": {
+    "article_count": 1,
+    "category": "Personal Finance",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Elon Musk and SpaceX pledged $20 billion in SpaceX shares to government-linked Trump accounts for children, raising questions about valuation and structure.",
+    "title": "Musk's $20B SpaceX Gift to Trump Accounts"
+  },
+  "43f0a08a-dfd9-8159-a430-f50f0c64455b": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Investors are increasingly worried that AI-driven cyberattacks could become a major risk by 2027, following recent breaches that have pushed cybersecurity into stock valuations.",
+    "title": "AI-Powered Cyberattacks Fuel 2027 Investor Fears"
+  },
+  "43f0a08a-dfd9-8160-af50-db78364d5cd2": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Personal essays on how people raised outside Christmas observance embrace it secularly, separating ritual from belief.",
+    "title": "Secular Christmas Among Former Believers"
+  },
+  "43f0a08a-dfd9-8161-920f-ecd8199800c6": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "China's record export boom has not offset a property slump and falling investment, leaving broader economic troubles.",
+    "title": "China's Record Exports Mask Domestic Slump"
+  },
+  "43f0a08a-dfd9-8162-869e-f2eebdfc2b48": {
+    "article_count": 2,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Rising risks to Middle East shipping lanes, including the Strait of Hormuz, are pushing oil prices higher and feeding global inflation concerns.",
+    "title": "Oil Prices Climb on Middle East Shipping Risks"
+  },
+  "43f0a08a-dfd9-8163-a427-ebf710292de6": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Recap coverage of the biggest news events of 2026, offering a retrospective on the year's defining moments.",
+    "title": "Year in Review: Major Events of 2026"
+  },
+  "43f0a08a-dfd9-8168-a4c6-d16fd1cb94ab": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "An Argentine court sentenced the medical team around Diego Maradona for negligence leading to his death, testing professional accountability in high-profile home healthcare.",
+    "title": "Maradona Doctor Sentenced in Star's Death"
+  },
+  "43f0a08a-dfd9-8168-a5f5-cd2938fc8e71": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Debate over U.S. policy toward Cuba, including calls for regime change and sanctions aimed at Havana's leadership.",
+    "title": "U.S. Pressure on Cuba's D\u00edaz-Canel Regime"
+  },
+  "43f0a08a-dfd9-8169-866b-c5436ab0a817": {
+    "article_count": 1,
+    "category": "Science & Health",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Flu, Covid, and RSV are co-circulating this winter, straining hospitals and raising questions about CDC guidance on testing and treatment.",
+    "title": "Winter Tripledemic of Flu, Covid, RSV"
+  },
+  "43f0a08a-dfd9-8173-8976-c839aa52cbfa": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A look at how a New York Times reporter pursued the Alex Pretti story over the course of a year.",
+    "title": "NYT Reporting on Alex Pretti Case"
+  },
+  "43f0a08a-dfd9-8174-9ed5-c878604fda92": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A 19th-century landmark on Roosevelt Island remains decaying fifty years after designation, raising questions about enforcing historic protection.",
+    "title": "Roosevelt Island Smallpox Hospital Preservation"
+  },
+  "43f0a08a-dfd9-8174-b734-e7a8aa28873e": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Opinion pieces examine how 2025 USAID funding cuts have translated into health and humanitarian harm in South Sudan, feeding debates over foreign aid effectiveness.",
+    "title": "USAID Cuts and South Sudan Health Harm"
+  },
+  "43f0a08a-dfd9-817b-a7da-f01306832484": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Trump says there is no immediate Iran plan after meeting a new Israeli premier, suggesting possible shifts in US-Israel dynamics on Iran and Gaza.",
+    "title": "Trump and New Israeli Premier on Iran"
+  },
+  "43f0a08a-dfd9-817f-bd3c-dcd08790c13b": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Trump is backing off a reported $25 million arrangement involving the Red Cross as Democrats call for investigations into possible self-dealing.",
+    "title": "Trump Retreats on Red Cross Funding Plan"
+  },
+  "43f0a08a-dfd9-8188-bbea-dc81188b6c15": {
+    "article_count": 2,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "China, Russia, Iran and others are building trade and payment systems that bypass dollar dependence and U.S. sanctions.",
+    "title": "Adversaries Build Economy Beyond U.S. Reach"
+  },
+  "43f0a08a-dfd9-8189-98d0-d4d9fefabbfe": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Debate over middle-ground approaches to children's screen time, weighing limits against outright bans and unrestricted access in parenting and education policy.",
+    "title": "Balancing Children's Screen Time Limits"
+  },
+  "43f0a08a-dfd9-818b-9f8f-fe49e571fef6": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "The Federal Reserve badly missed its 2026 inflation forecast after the Iran war and AI-driven demand raised prices, calling into question its projection that inflation will cool in 2027.",
+    "title": "Fed's Inflation Forecast Track Record in Question"
+  },
+  "43f0a08a-dfd9-818c-a86b-c30b86f19aee": {
+    "article_count": 1,
+    "category": "Climate & Environment",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A governor's veto of a plug-in solar bill is stalling small-scale rooftop and balcony solar, feeding debates over distributed energy rules.",
+    "title": "State Veto Blocks Plug-In Solar Bill"
+  },
+  "43f0a08a-dfd9-818d-b2af-f6d24e999171": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Congress has passed new chip export controls restricting semiconductor sales to Chinese firms, alongside warnings about grid outages tied to AI data center energy demand.",
+    "title": "Congress Passes Chip Export Controls, Grid Warnings"
+  },
+  "43f0a08a-dfd9-818f-8460-e24c6eb7dd5c": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A critical examination of what went wrong in the administration's approach abroad and how presidential decision-making shaped it.",
+    "title": "Critical Look at Administration Foreign Policy Breakdown"
+  },
+  "43f0a08a-dfd9-818f-8dc6-c23f61cf3d30": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Shoppers returning to malls this holiday season tests whether in-person retail is truly rebounding after the pandemic.",
+    "title": "Holiday Mall Shopping Trends"
+  },
+  "43f0a08a-dfd9-818f-9873-d682f238397f": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A reflection on how Piglet's timidity in children's literature models fear treated with warmth rather than shame.",
+    "title": "Piglet and Fear in Children's Stories"
+  },
+  "43f0a08a-dfd9-8193-8636-eddcdd25f7ae": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Russian economic warfare has forced the first shutdown of major steelworks in Kryvyi Rih since the 1940s, threatening thousands of jobs in Zelensky's hometown.",
+    "title": "Russia's Pressure Shuts Ukrainian Steelworks"
+  },
+  "43f0a08a-dfd9-8195-98fc-e97e3fac4a2d": {
+    "article_count": 1,
+    "category": "Personal Finance",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Drivers who cut mileage can ask insurers to rate premiums on reduced driving.",
+    "title": "Cutting Mileage for Lower Car Insurance"
+  },
+  "43f0a08a-dfd9-8195-bb5b-f8bbad1d7cba": {
+    "article_count": 3,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Nvidia's CEO says he is back and commits to preventing smuggling of advanced GPUs to China, following export-control and security concerns.",
+    "title": "Nvidia Pledges to Curb Chip Smuggling"
+  },
+  "43f0a08a-dfd9-8198-986a-efdcf59ea690": {
+    "article_count": 1,
+    "category": "Science & Health",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Dense gas and dust knots sculpted by nearby stellar radiation into comet-like shapes illustrate how star formation can carve and trigger new stars.",
+    "title": "Cometary Globule Star Formation Imaging"
+  },
+  "43f0a08a-dfd9-8198-9a13-fae8eb6c34fb": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Attacks by Iran-backed militias and Iranian missile fire are spreading across Iraq, Kuwait, and the wider Persian Gulf.",
+    "title": "Iran-Backed Militia Conflict Widens Across Gulf"
+  },
+  "43f0a08a-dfd9-8198-a164-c0a45d59c5ed": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Debate over how China's dominance of rare earth processing gives Beijing leverage in trade talks and links to chip export controls.",
+    "title": "China's Rare Earth Leverage Over US"
+  },
+  "43f0a08a-dfd9-819b-868d-f7ffe997e267": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Natural gas futures track weather forecasts, supply expectations, and winter demand in U.S. energy markets.",
+    "title": "US Natural Gas Futures Price Swings"
+  },
+  "43f0a08a-dfd9-819b-beef-c9c9cb53fbd7": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Western Ukrainian border cities are absorbing displacement and offering relative normalcy far from the front lines.",
+    "title": "Displacement and Daily Life in Western Ukraine"
+  },
+  "43f0a08a-dfd9-819c-9922-d7a2c7a76bbb": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Grammarly and authors settled a lawsuit over an AI tool that used writers' names, raising questions about licensing human-authored work for AI features.",
+    "title": "Grammarly Settles AI Authorship Lawsuit"
+  },
+  "43f0a08a-dfd9-819c-a803-f1eaf457e7b0": {
+    "article_count": 1,
+    "category": "Personal Finance",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "The full retirement age for Social Security reaches 67 under the 1983 phased reforms, as rising life expectancy fuels debate over the program's long-term solvency.",
+    "title": "Social Security Full Retirement Age Reaches 67"
+  },
+  "43f0a08a-dfd9-819e-9f86-f5e3faef36a4": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Drones reportedly ignited a deadly fire at a Serbian arms plant, which Western intelligence links to Russian orders as part of a suspected sabotage campaign in Europe.",
+    "title": "Drone Attack on Serbian Arms Plant Linked to Russia"
+  },
+  "43f0a08a-dfd9-81a0-bcea-f6c9283a0785": {
+    "article_count": 2,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Prosecutors argue a vampire novel inspired a killing and arrested its author, raising free-speech questions about fiction as legal cause.",
+    "title": "Novel Cited as Cause of Murder"
+  },
+  "43f0a08a-dfd9-81a0-be8f-dce5f4b4b3af": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Modern solstice rituals at Stonehenge, with drums, druids and bikers, show how ancient sites are reinterpreted as living cultural ritual.",
+    "title": "Stonehenge Midwinter Solstice Gatherings"
+  },
+  "43f0a08a-dfd9-81a1-885e-ced85dc38239": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "New Indian rules bar foreigners from protest, speech and strike activity deemed against the state's interests, following youth-led protests against the ruling party.",
+    "title": "India Restricts Foreign Participation in Protests"
+  },
+  "43f0a08a-dfd9-81a1-a943-ff8ffe2c71bb": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Cambridge asks its ceremonial chancellor to step back as a misconduct investigation proceeds.",
+    "title": "Cambridge Chancellor Misconduct Investigation"
+  },
+  "43f0a08a-dfd9-81a5-849b-ec35f6fca89a": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "The U.S. is ramping up planning for possible strikes on Cuba, including surveillance flights and Guant\u00e1namo moves.",
+    "title": "U.S. Military Planning for Possible Cuba Strikes"
+  },
+  "43f0a08a-dfd9-81ab-819d-fb121fe467ab": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "An opinion piece opposes regulatory moves to shut down event contracts, part of a dispute over whether the CFTC can police prediction markets on elections and economic data.",
+    "title": "CFTC Authority Over Event Contracts Fight"
+  },
+  "43f0a08a-dfd9-81ab-9f8d-ebfc5bc73325": {
+    "article_count": 1,
+    "category": "Science & Health",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "China has reported three MERS cases with no camel contact, raising questions about unrecognized exposure routes and surveillance gaps for this zoonotic virus.",
+    "title": "China Reports First MERS Cases in Decade"
+  },
+  "43f0a08a-dfd9-81ac-96e2-d5f71ebf3436": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Decommissioned nuclear submarines await disposal and tie up dock space and funds as the Navy pushes for replacements.",
+    "title": "Retired Nuclear Submarine Disposal Costs"
+  },
+  "43f0a08a-dfd9-81ad-b7c6-f78cd36991ea": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Essay on why people cling to tidy, internally consistent falsehoods over messy truths, drawing on Simone Weil to explain authoritarian appeal.",
+    "title": "The Appeal of Coherent Lies"
+  },
+  "43f0a08a-dfd9-81ae-9c16-f6ea51bff959": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Debate over whether AI-text detectors like Pangram are trusted more than their reliability warrants, with comparisons to the polygraph.",
+    "title": "Reliability of AI Text Detectors"
+  },
+  "43f0a08a-dfd9-81af-98d9-c6f1fb6804b9": {
+    "article_count": 2,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Nvidia's downgrade and new chip-trade restrictions are weighing on tech stocks, showing how export controls translate into equity price risk.",
+    "title": "Nvidia Downgrade Amid Chip Trade Restrictions"
+  },
+  "43f0a08a-dfd9-81af-bafa-c2a5feb9258f": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Hong Kong media founder Jimmy Lai is jailed in failing health, and his release may depend on U.S. leverage with Beijing through a possible Trump-Xi channel.",
+    "title": "Jimmy Lai's Health and US-China Diplomacy"
+  },
+  "43f0a08a-dfd9-81b1-a9db-d699a2cad32a": {
+    "article_count": 1,
+    "category": "Personal Finance",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Proposals to fund the federal Trump Accounts children's savings program with Berkshire Hathaway shares as part of charitable giving.",
+    "title": "Berkshire Shares Seed Trump Accounts"
+  },
+  "43f0a08a-dfd9-81b5-9d77-fbc3f13be9e6": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A profile of a bespoke tailor who rose from East London to dress famous clients, touching on craft business and personal branding.",
+    "title": "Leonard Logsdail's Bespoke Tailoring Rise"
+  },
+  "43f0a08a-dfd9-81b6-8e01-eefe7d60c3f4": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A first-person essay argues younger workers are cast as either a generational problem or savior, adding to debates over generational labels and workplace stereotypes.",
+    "title": "Gen Z Stereotypes in Workplace Debate"
+  },
+  "43f0a08a-dfd9-81b6-a19f-e8d176a70358": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A dispute over whether New York's charter schools save or cost taxpayers money, pitting WSJ fiscal analysis against Mayor Mamdani's position.",
+    "title": "New York Charter School Fiscal Debate"
+  },
+  "43f0a08a-dfd9-81b6-a63a-d92e56a7c2c2": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Charts linking falling real wages, record corporate profits, and an AI-fueled wave of mega-IPOs into a single economic picture for 2026.",
+    "title": "Falling Wages and AI-Driven Mega-IPOs in 2026"
+  },
+  "43f0a08a-dfd9-81b7-9deb-d0b49f94b22f": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Columnists and readers debate whether governments should act now on AI risk before harms become unmanageable.",
+    "title": "Public Debate on Urgent AI Regulation"
+  },
+  "43f0a08a-dfd9-81b7-b9cc-f121251f041b": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A columnist evaluates which of Trump's public claims hold up and whether his deal-making record matches his stated approach.",
+    "title": "Trump's Public Claims Versus Record"
+  },
+  "43f0a08a-dfd9-81b8-b767-e30a4703acba": {
+    "article_count": 3,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Congress has passed new export restrictions on advanced AI chips bound for China, tightening the semiconductor supply chain fight between Washington and Beijing.",
+    "title": "Congress Restricts US AI Chip Sales to China"
+  },
+  "43f0a08a-dfd9-81bb-b0a3-e041b7462652": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "The booing of J.D. Vance highlights disputes over whether openly racist and anti-Semitic voices are gaining influence in the Republican Party.",
+    "title": "Intraparty Fight Over GOP's 2028 Direction"
+  },
+  "43f0a08a-dfd9-81bd-961e-d35c45c1c0d3": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A personal reflection on mourning a late father and the meaning of an inherited gift.",
+    "title": "Personal Essay on Grief and Inheritance"
+  },
+  "43f0a08a-dfd9-81c3-aefa-e8ffee9113e2": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "An analysis of how Spotify Wrapped turns personal listening data into shared social currency that builds community among fans.",
+    "title": "Spotify Wrapped as Social Connection"
+  },
+  "43f0a08a-dfd9-81c4-926d-eaae0fd48803": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Oracle says its AI data center buildout is fully funded, but its spending depends on OpenAI's ability to pay for cloud capacity.",
+    "title": "Oracle's AI Data Center Funding Hinges on OpenAI"
+  },
+  "43f0a08a-dfd9-81c9-9112-d291a490fcac": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Trump announced a $25 million deal to sell the Red Cross headquarters to his presidential library, raising questions under the federal charter.",
+    "title": "Trump Red Cross Headquarters Sale Dispute"
+  },
+  "43f0a08a-dfd9-81ca-95b8-c6f490d5e33f": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Growing public concern about hacking and data breaches prompts debate over whether caution is rational or excessive.",
+    "title": "Rising Anxiety Over Digital Security Risks"
+  },
+  "43f0a08a-dfd9-81cd-91f7-dd5bfdffda9e": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "The death of neo-fascist Franco Freda, long tied to the 1969 Piazza Fontana bombing and the wider strategy of tension in Italy.",
+    "title": "Franco Freda and Italy's Years of Lead"
+  },
+  "43f0a08a-dfd9-81d0-9147-eb6c0333c249": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A federal judge ordered the release of a woman arrested by ICE after a struggle at a Seattle airport.",
+    "title": "Seattle Airport ICE Arrest Court Case"
+  },
+  "43f0a08a-dfd9-81d0-9b88-f795f53c03e8": {
+    "article_count": 1,
+    "category": "Climate & Environment",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Polar bears drifting to Iceland on sea ice are being killed by police, highlighting conservation versus public safety tensions as Arctic ice shrinks.",
+    "title": "Polar Bears Reaching Iceland Culled"
+  },
+  "43f0a08a-dfd9-81d5-84bd-d31068e01d7f": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Philip Young received a life sentence for drugging and raping his wife with other men, a case paralleling France's Pelicot trial.",
+    "title": "Philip Young Sentenced in Drugging Case"
+  },
+  "43f0a08a-dfd9-81d5-b70b-c0a55f714351": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Hollywood icon Clint Eastwood, known for Westerns and Oscar-winning films, has died at 96.",
+    "title": "Clint Eastwood Dies at 96"
+  },
+  "43f0a08a-dfd9-81d6-9c78-c15e8adae0d8": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "South Korea's open-access approach to AI is positioned against American strategy and China's rising reach in a contest over global influence.",
+    "title": "South Korea's Open AI Strategy Versus America"
+  },
+  "43f0a08a-dfd9-81d9-bb00-dfd2afb9d308": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "AI infrastructure developers are shifting data-center buildout toward Canada as U.S. local opposition and power constraints grow.",
+    "title": "AI Data Centers Shift to Canada"
+  },
+  "43f0a08a-dfd9-81db-9e58-f16780605aae": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Stocks rose after Trump cast uncertainty over a chip bill, while a PCE inflation reading above forecasts added to market attention on Fed policy.",
+    "title": "Markets Weigh Chip Bill Uncertainty and Inflation"
+  },
+  "43f0a08a-dfd9-81db-b98d-d492a0d660b6": {
+    "article_count": 1,
+    "category": "Climate & Environment",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Deadly floods in Nepal have orphaned children, highlighting the human toll and long-term child welfare needs after the disaster.",
+    "title": "Nepal Floods Leave Orphaned Children"
+  },
+  "43f0a08a-dfd9-81db-bb1d-cba1c3a195b0": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Debate over restricting cheap, advanced Chinese connected cars, with the argument that a ban could leave US buyers with pricier and less capable vehicles.",
+    "title": "Chinese EV Ban Could Raise US Car Costs"
+  },
+  "43f0a08a-dfd9-81dc-8194-ffd855f34ddb": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Sture Bergwall confessed to 39 murders after suggestive therapy; the case examines how false confessions are manufactured and whether they were true.",
+    "title": "Sture Bergwall's Disputed Confessions"
+  },
+  "43f0a08a-dfd9-81dc-87d9-dd0261b2f818": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Access Industries is buying Brian Roberts's stake in Versant Media, giving it a third of voting power and shifting control of a major media company.",
+    "title": "Access Industries Gains Versant Media Control Stake"
+  },
+  "43f0a08a-dfd9-81dd-ae86-ccea542845c9": {
+    "article_count": 2,
+    "category": "Personal Finance",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Analysis of how expensive Christmas is this year, placing holiday spending within the broader story of creeping prices and consumer budget pressure.",
+    "title": "Christmas Costs and Inflation Trends"
+  },
+  "43f0a08a-dfd9-81de-b781-d93606884e9e": {
+    "article_count": 1,
+    "category": "Science & Health",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "An op-ed argues Medicare drug-price negotiation and payment rules are effectively setting physician pay, raising concerns that cost controls squeeze clinicians and the research behind new cures.",
+    "title": "Medicare Drug Negotiation Squeezes Physicians"
+  },
+  "43f0a08a-dfd9-81e1-901a-dac64f853487": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Ukraine's former army chief and ambassador to the U.K. resigns, exposing the political rivalry with President Zelensky during the war.",
+    "title": "Zaluzhny Resigns as Ukraine's U.K. Ambassador"
+  },
+  "43f0a08a-dfd9-81e4-a4c7-fc08f48237bf": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Roxane Gay defends The Rumpus after accusations it used AI, raising concerns that AI detection tools misfire against writers of color.",
+    "title": "AI Detection Tools and Writers of Color"
+  },
+  "43f0a08a-dfd9-81eb-bcf7-e32d49d94ad9": {
+    "article_count": 3,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Reporting suggests restricted Nvidia AI chips are reaching Chinese tech firms like Alibaba despite U.S. export bans.",
+    "title": "Banned Nvidia Chips Found in China"
+  },
+  "43f0a08a-dfd9-81ed-b2d3-f159c1feb910": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A New York City levy on Amazon is contested over whether its burden falls mainly on working-class residents and how local tax policy is framed.",
+    "title": "NYC Amazon Tax Incidence Debate"
+  },
+  "43f0a08a-dfd9-81ee-99d1-cba720638803": {
+    "article_count": 1,
+    "category": "Technology & AI",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Company leaders and venture investors are making large bets on AI, with startup valuations and capital flows signaling how much money is chasing the sector.",
+    "title": "Executives Confront a Pivotal AI Year"
+  },
+  "43f0a08a-dfd9-81f2-a182-c80353595a0b": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A sharp dollar rally is shaping import prices, emerging-market debt burdens and multinational earnings worldwide.",
+    "title": "Dollar Heads for Best Year Since 2015"
+  },
+  "43f0a08a-dfd9-81f2-a51d-f13308bda499": {
+    "article_count": 1,
+    "category": "World & Conflict",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Debate over whether mainstream German parties' policy choices, not just voter anger, have fueled the Alternative f\u00fcr Deutschland's rise.",
+    "title": "Germany's AfD Rise and Mainstream Response"
+  },
+  "43f0a08a-dfd9-81f2-ab73-e5d4c4ecb40b": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Democratic legal teams are using AI-powered document review to prepare for midterm voting litigation.",
+    "title": "Democrats Deploy AI for Election Protection"
+  },
+  "43f0a08a-dfd9-81f4-a5e4-f4826fa6785e": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "The shrinking pool of 18-year-olds following the 2008 birth-rate drop is forcing even prestigious colleges to compete harder for students.",
+    "title": "Demographic Decline Squeezes College Admissions"
+  },
+  "43f0a08a-dfd9-81f5-9a1f-f18bda03e29d": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Thousands of lawful immigrants are losing Medicare and Medicaid coverage under eligibility changes in the 2025 budget reconciliation law, drawing scrutiny to how immigration status shapes federal health access.",
+    "title": "Legal Immigrants Lose Medicare and Medicaid"
+  },
+  "43f0a08a-dfd9-81f5-9f75-e422f5998833": {
+    "article_count": 1,
+    "category": "Society & Opinion",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Historians debate whether Christians borrowed December 25 from Roman solar festivals or chose it for other reasons.",
+    "title": "Origins of Christmas Date Debated"
+  },
+  "43f0a08a-dfd9-81f8-b416-d04fc166f7e1": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "The Economist's curated reading list offering hope amid current troubles.",
+    "title": "Books to Give Hope"
+  },
+  "43f0a08a-dfd9-81fc-b4ae-cc92ca32ae94": {
+    "article_count": 1,
+    "category": "Culture & Media",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A director's account of staging a Holocaust play and how its questions about memory and trauma resonate in the present, feeding wider debates about dramatizing historical atrocity for contemporary audiences.",
+    "title": "Holocaust Play Stirs Memory and Art Debate"
+  },
+  "43f0a08a-dfd9-81fd-9016-db937f606280": {
+    "article_count": 1,
+    "category": "Business & Economy",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "Routine daily fluctuations in a basket of major currencies measured against the U.S. dollar.",
+    "title": "Dollar Index Daily Movements"
+  },
+  "43f0a08a-dfd9-81fd-b383-fff3f0b9f02e": {
+    "article_count": 1,
+    "category": "Politics & Government",
+    "last_updated": "2026-12-23T18:53:09.396138+00:00",
+    "summary": "A leadership contest at the FTC could reverse the aggressive merger and Big Tech enforcement Lina Khan pursued.",
+    "title": "FTC Leadership Fight and Antitrust Direction"
   }
 }
