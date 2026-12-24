@@ -1,6 +1,1036 @@
 {
-  "generatedAt": "2026-12-24T05:41:16.865259+00:00",
+  "generatedAt": "2026-12-24T18:34:14.090695+00:00",
   "items": [
+    {
+      "id": "7c0c3924080c2015",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Comex Gold Ends the Week 0.77% Lower at $3631.10",
+      "summary": "Comex gold settled 0.8% higher and silver rose 2.3%, with both metals up for two consecutive sessions.",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
+      "published": "2026-12-24T18:33:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "17714c7ee0596d5a",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
+      "summary": "High winds briefly halted flights at airports in the New York City area on Thursday.",
+      "link": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
+      "published": "2026-12-24T18:30:23+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "882b9deed86d3e98",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Aging, Cranky, and Grateful at Christmas",
+      "summary": "Perspective is both harder and easier to hold on to as you age.",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/aging-cranky-and-grateful-at-christmas/689978/?utm_source=feed",
+      "published": "2026-12-24T18:29:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "b6b73b6c7ccf85d8",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+      "summary": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.",
+      "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+      "published": "2026-12-24T18:28:12+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "99789dc574390f52",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Trade Truce Helps Extend Stock Rally",
+      "summary": "Plus, Anthropic gains and yields stay high",
+      "link": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
+      "published": "2026-12-24T18:21:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "ab229f3a46433531",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+      "summary": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+      "published": "2026-12-24T18:10:23+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "4a52ce2ef52ae0d8",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Eastwood’s Life and Legacy Beyond the Movie Myths",
+      "summary": "Readers share their appreciation of the life and career of Clint Eastwood, who died on Tuesday. Also: Migrants and the Santa Claus spirit.",
+      "link": "https://www.nytimes.com/2026/12/24/opinion/eastwood-legacy.html",
+      "published": "2026-12-24T18:04:07+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "4720828426d9e2fd",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Why Dunesday Didn’t Feel Like Barbenheimer",
+      "summary": "This year’s blockbuster duel isn’t quite the cultural phenomenon it could have been.",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/avengers-doomsday-dune-part-three-box-office-video-village/689972/?utm_source=feed",
+      "published": "2026-12-24T17:48:02+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "4dc485688db6ad2d",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+      "summary": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
+      "link": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+      "published": "2026-12-24T17:44:40+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "bdd4bd1a37a595f4",
+      "source": "The New York Times",
+      "section": "Technology",
+      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+      "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+      "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "published": "2026-12-24T17:40:31+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+    },
+    {
+      "id": "2edc1c211b2e3cb4",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "More Storms Set to Bring Rain and Snow to Washington, Oregon and California",
+      "summary": "Simultaneous king tides could cause coastal flooding.",
+      "link": "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html",
+      "published": "2026-12-24T17:37:11+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "a64bb18deb24793b",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Price Increases Kept Pressure on U.S. Consumers in November",
+      "summary": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
+      "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+      "published": "2026-12-24T17:34:55+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "0ca777185867c6db",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Basic Materials Roundup: Market Talk",
+      "summary": "Find insight on gold futures and more in the latest Market Talks covering Basic Materials.",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main",
+      "published": "2026-12-24T17:32:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "2fb6ffda82b8f425",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "The Big Climate Stories You May Have Missed",
+      "summary": "Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.",
+      "link": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
+      "published": "2026-12-24T17:27:06+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "878a42c377871d34",
+      "source": "The Wall Street Journal",
+      "section": "Technology",
+      "title": "How 2026 Became the Year of AI Discomfort",
+      "summary": "Watch WSJ’s Bob McMillan sit down with reporter Angel Au-Yeung and deputy tech editor Sam Schechner to unpack the year’s biggest tech moments.",
+      "link": "https://www.wsj.com/tech/ai/how-2026-became-the-year-of-ai-discomfort-0baa6634?mod=rss_Technology",
+      "published": "2026-12-24T17:26:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
+    },
+    {
+      "id": "93c0d69a135e047e",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Don’t Use Your Phone Speakers in Public",
+      "summary": "Americans once banded together to attack secondhand smoke. Now we must do the same to those who blast noise from their phones without headphones.",
+      "link": "https://www.nytimes.com/2026/12/23/opinion/phone-speaker-tiktok-loud-headphones.html",
+      "published": "2026-12-24T17:06:24+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "8ebe99f1d801c39b",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Another Money Talks Christmas quiz",
+      "summary": "Our podcast on markets, the economy and business. This week, are you smarter than the “Money Talks” hosts?",
+      "link": "https://www.economist.com/podcasts/2026/12/24/another-money-talks-christmas-quiz",
+      "published": "2026-12-24T17:00:00+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "0a0c8280ec1d3b8a",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "Washington’s Crossing Saved the Revolution",
+      "summary": "Historian Craig Bruce Smith tells how, exactly 250 years ago, the Battle of Trenton turned the tables on the British.",
+      "link": "https://www.wsj.com/opinion/washingtons-crossing-saved-the-revolution-2da67b66?mod=rss_opinion",
+      "published": "2026-12-24T16:55:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "d9b262e519c60e5c",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "The Quiet Majesty of His Coming",
+      "summary": "Christmas serves as a reminder that it is through humility that we recognize the divine.",
+      "link": "https://www.wsj.com/opinion/the-quiet-majesty-of-his-coming-d0bbfae1?mod=rss_opinion",
+      "published": "2026-12-24T16:51:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "37ac796e13682a3a",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Europe Races to Guard Its Energy Grid From Attack",
+      "summary": "After Russia’s strikes on Ukraine, NATO and the EU are aiming to ensure cyberattacks or sabotage don’t cripple the bloc’s militaries or economy.",
+      "link": "https://www.wsj.com/world/europe/europe-races-to-guard-its-energy-grid-from-attack-a090d2c3?mod=rss_worldnews",
+      "published": "2026-12-24T16:50:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "bb22a5dc6b5c9b5d",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
+      "summary": "A recap on my 2026 predictions, where I missed and where I was right on the money.",
+      "link": "https://www.wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_worldnews",
+      "published": "2026-12-24T16:50:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "21c777d349add5a9",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Singapore to Bring Criminal Charges Against Megaspeed",
+      "summary": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
+      "link": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+      "published": "2026-12-24T16:45:13+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "a60331f21ea8ba17",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Grand Theft Auto: A New Holiday Tradition for the Family",
+      "summary": "A video game prompts players to do more than just steal cars.",
+      "link": "https://www.nytimes.com/2026/12/24/opinion/grand-theft-auto-christmas-family.html",
+      "published": "2026-12-24T16:40:37+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "3d547d740795e87e",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "The Cat’s Paw Nebula",
+      "summary": "Day 24 of the 2026 Space Telescope Advent Calendar",
+      "link": "https://www.theatlantic.com/photography/2026/12/day-24-of-the-2026-space-telescope-advent-calendar-the-cats-paw-nebula/689747/?utm_source=feed",
+      "published": "2026-12-24T16:29:32+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "80800a440e48424e",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "In south Lebanon, Santa arrives in a tank",
+      "summary": "The Christian communities of south Lebanon are celebrating Christmas with the U.N. peacekeepers who have become a lifeline for towns isolated by war. But with the U.N. mandate set to expire, it may be the last time.",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
+      "published": "2026-12-24T16:26:43+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "e3360ac85723bc0f",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "South Korea Sends America a Warning About A.I.",
+      "summary": "South Korea’s push to make A.I. freely available exposes how America’s approach to the technology risks ceding global influence to China.",
+      "link": "https://www.nytimes.com/2026/12/23/opinion/south-korea-artificial-intelligence-us-china.html",
+      "published": "2026-12-24T16:14:18+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "53fb0252abf23c91",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story",
+      "summary": "The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.",
+      "link": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
+      "published": "2026-12-24T16:07:20+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "65f6633ffc8e93bc",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "This Is the Only Christmas Playlist I Need",
+      "summary": "For me, Christmas is defined by the music I heard growing up, working in my grandfather’s record store.",
+      "link": "https://www.nytimes.com/2026/12/24/opinion/christmas-playlist-music-record-store-family.html",
+      "published": "2026-12-24T16:00:05+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "e7ecb17d78b374d7",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
+      "summary": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
+      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
+      "published": "2026-12-24T15:47:46+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "d271868433061beb",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "U.S. and Brazil end diplomatic standoff with deal on ambassador visas",
+      "summary": "The agreement ends a lingering dispute that had strained relations between the hemisphere’s two largest countries.",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/",
+      "published": "2026-12-24T15:47:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "7690bf8ba0950138",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Stocks Rise After U.S., China Extend Trade Truce",
+      "summary": "U.S. stocks rose in a shortened Christmas Eve trading session after the U.S. and China agreed to extend their trade truce into the summer.",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
+      "published": "2026-12-24T15:34:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "8a3bc723d0e71f96",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Pentagon Seeks Bigger Role for Industry in Military Cyber Operations",
+      "summary": "A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.",
+      "link": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html",
+      "published": "2026-12-24T15:31:18+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "78250d7a14c52e9e",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "Holiday Traditions",
+      "summary": "WSJ Opinion writers share their holiday traditions.",
+      "link": "https://www.wsj.com/video/holiday-traditions/13285FAA-D3A2-4DBD-81D0-4D8491EC1D60?mod=rss_opinion",
+      "published": "2026-12-24T15:15:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "126301d4603a8301",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Oil Futures Extend Decline in Light Pre-Holiday Trade",
+      "summary": "Oil futures added to the previous session’s losses amid easing market concerns about a near-term escalation in the Middle East.",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
+      "published": "2026-12-24T15:04:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "4520d80fa61a9969",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "At Least We’re Not Fighting About Starbucks Cups Anymore",
+      "summary": "The Christmas wars are back and better than ever.",
+      "link": "https://www.theatlantic.com/ideas/2026/12/christmas-wars-james-talarico/689961/?utm_source=feed",
+      "published": "2026-12-24T15:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "d353990aa5f41d27",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Hours into holiday ceasefire, Ukraine and Russia allege violations",
+      "summary": "As a Christmas pause took hold, fighting diminished and Russia appeared to refrain from missile attacks, but each side accused the other of numerous violations.",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/",
+      "published": "2026-12-24T15:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "98547f5de3c3dfb2",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Ukraine, Russia Begin Fragile Christmas Truce",
+      "summary": "The two-day pause comes after a day of heavy Russian bombardment of Ukrainian cities.",
+      "link": "https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews",
+      "published": "2026-12-24T14:58:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "e2681e2ac4975ece",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+      "summary": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
+      "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+      "published": "2026-12-24T14:43:45+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "f8a3c7336c0f8cd2",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "What ‘Mr. Irrelevant’ Reveals About David Ellison, Hollywood’s New King",
+      "summary": "“Mr. Irrelevant” reveals a different side of David Ellison, the blockbuster-loving owner of Warner Bros. and Paramount.",
+      "link": "https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html",
+      "published": "2026-12-24T14:42:03+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "6524d5361d84dd14",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Italian authorities say U.S. farm bill allows food identity theft",
+      "summary": "Italy’s largest agricultural body blasted the law, which allows U.S. producers to label their food as mortadella, parmesan and other regional names in Europe.",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/italian-authorities-say-us-farm-bill-allows-food-identity-theft/",
+      "published": "2026-12-24T14:15:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "a5fe918dd73bc5e7",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games",
+      "summary": "These blocky puzzle games look like pure fun — but they show off the remarkable mix of new cognitive skills that artificial intelligence gained this year.",
+      "link": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
+      "published": "2026-12-24T14:02:37+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "ca0d8c0a62c4ad66",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "U.S. Natural Gas Futures Lower on Weather Outlook",
+      "summary": "U.S. natural gas futures fell as the outlook for weather-driven demand remained subdued and inventories are comfortably above the five-year average for the time of year.",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7?mod=rss_markets_main",
+      "published": "2026-12-24T13:50:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "501e178e3dbc05dd",
+      "source": "The Wall Street Journal",
+      "section": "Technology",
+      "title": "This Coming Year in AI, Cash Will Be King",
+      "summary": "Plus, more trends shaping enterprise tech in 2027",
+      "link": "https://www.wsj.com/cio-journal/this-coming-year-in-ai-cash-will-be-king-afe245e1?mod=rss_Technology",
+      "published": "2026-12-24T13:37:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
+    },
+    {
+      "id": "539237fea495270e",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+      "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.",
+      "link": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+      "published": "2026-12-24T13:11:49+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "84efd6bfc28229d6",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "China has an anaconda strategy for unifying with Taiwan",
+      "summary": "It is sending its coastguard around the island to tighten the squeeze",
+      "link": "https://www.economist.com/china/2026/12/24/china-has-an-anaconda-strategy-for-unifying-with-taiwan",
+      "published": "2026-12-24T13:10:53+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "7c7f10eb60e4dc93",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Trump’s Time Tax",
+      "summary": "The president’s deal to buy the D.C. headquarters of the American Red Cross comes at a high price.",
+      "link": "https://www.theatlantic.com/ideas/2026/12/red-cross-building-deal/689962/?utm_source=feed",
+      "published": "2026-12-24T13:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "f4444944d2e697ad",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Seriously, Buy a Road Atlas",
+      "summary": "Hear me out.",
+      "link": "https://www.theatlantic.com/technology/2026/12/road-atlas-return/689960/?utm_source=feed",
+      "published": "2026-12-24T13:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "2f5b487fe7232372",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "The Hallmark Christmas Juggernaut",
+      "summary": "A fan attempts to convert a skeptic.",
+      "link": "https://www.theatlantic.com/podcasts/2026/12/hallmark-christmas-juggernaut/689932/?utm_source=feed",
+      "published": "2026-12-24T13:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "69315259255c1f8d",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "summary": "The tech industry seems convinced that a “handover” is coming.",
+      "link": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/?utm_source=feed",
+      "published": "2026-12-24T13:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "0f43e8a7a1e4269a",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months",
+      "summary": "Plus: Bodyguard sues American Express CEO, claims he made racist remarks, and China chip body urges ‘forceful’ response to U.S. bill.",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-u-s-and-china-renew-trade-pause-for-six-months-8874101a?mod=rss_worldnews",
+      "published": "2026-12-24T12:43:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "964158abf400c72f",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Cartoon: Silent night?",
+      "summary": "A lighter take on the news",
+      "link": "https://www.economist.com/the-world-this-week/2026/12/24/cartoon-silent-night",
+      "published": "2026-12-24T12:38:59+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "ffd1636ec97db23f",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "The Real Scandal of AI in Literary Fiction",
+      "summary": "If robot slop seems to have made it undetected into nearly 100 journals, does that not suggest that slop was already the standard?",
+      "link": "https://www.theatlantic.com/culture/2026/12/literary-fiction-ai-slop/689967/?utm_source=feed",
+      "published": "2026-12-24T12:35:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "009ad596f9ff2a14",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+      "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "published": "2026-12-24T12:27:24+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "924f7d379a765211",
+      "source": "The Washington Post",
+      "section": "Business",
+      "title": "SpaceX denied medical leave for employee working 80-hour weeks, lawsuit claims",
+      "summary": "The mother of Elijah Barclay, who died in July, accused the firm of failing to accommodate his disability, which caused chronic back pain that left him unable to walk.",
+      "link": "https://www.washingtonpost.com/business/2026/12/24/spacex-denied-medical-leave-employee-working-80-hour-weeks-lawsuit-claims/",
+      "published": "2026-12-24T12:12:10+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/business"
+    },
+    {
+      "id": "42a39339d09f3e95",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Christianity Is Becoming a Minority Religion",
+      "summary": "That’s not necessarily a bad thing for the faith.",
+      "link": "https://www.theatlantic.com/ideas/2026/12/christianity-minority-religion/689896/?utm_source=feed",
+      "published": "2026-12-24T12:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "29972d65d9487316",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Trusting God Through the Fire",
+      "summary": "How our Christian faith saved my family in a trying year",
+      "link": "https://www.theatlantic.com/ideas/2026/12/house-fire-faith-lessons/689888/?utm_source=feed",
+      "published": "2026-12-24T12:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "a21dfb11858afffb",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "The 18 Best Podcasts of 2026",
+      "summary": "Masterful storytelling, no camera required",
+      "link": "https://www.theatlantic.com/culture/2026/12/the-best-podcasts-of-2026-onlyfantasy-paper-trail/689461/?utm_source=feed",
+      "published": "2026-12-24T12:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "3d76393b18aa2fc2",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "U.K. expands list of military sites designated as no-drone zones",
+      "summary": "At 155 military facilities across Britain, military officials will have the authority to shoot down drones that enter restricted airspace.",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/uk-expands-list-military-sites-designated-no-drone-zones/",
+      "published": "2026-12-24T12:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "7d6ddf29bc771d73",
+      "source": "The Washington Post",
+      "section": "Business",
+      "title": "Stop counting other people’s money in the new year",
+      "summary": "Quiet pocket-watching can breed resentment among friends.",
+      "link": "https://www.washingtonpost.com/business/2026/12/24/stop-counting-other-peoples-money-new-year/",
+      "published": "2026-12-24T12:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/business"
+    },
+    {
+      "id": "6211e5107469cd18",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "U.S., China Extend Trade Truce to July",
+      "summary": "Plus, smartphone thefts are sending companies hunting for a cause, and the Fed’s preferred inflation measure hit a three-year high.",
+      "link": "https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=rss_worldnews",
+      "published": "2026-12-24T11:56:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "ccd3fa4fdf1f0ca2",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Stormy Weather",
+      "summary": "We look at the forecast for the holidays.",
+      "link": "https://www.nytimes.com/2026/12/24/briefing/holiday-weather-travel.html",
+      "published": "2026-12-24T11:28:34+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "ad6c01c12fc27897",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ",
+      "summary": "The dollar rose to 161.98 yen. The Japanese currency fell to a one-week low against the dollar as investors digested comments BOJ Govrnor’s comments and bet on further Fed tightening.",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+      "published": "2026-12-24T11:22:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "276ab511b1698ee9",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Four Charts That Defined Investing This Year",
+      "summary": "Plus, trade truce with China gets extended",
+      "link": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3?mod=rss_markets_main",
+      "published": "2026-12-24T11:21:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "facf366043693301",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
+      "summary": "The company of Alice Huang, Jensen Huang’s former paramour, is also under investigation in the U.S.",
+      "link": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews",
+      "published": "2026-12-24T11:19:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "4c22eac2309bef28",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "FTSE 100 Set for Sixth Straight Year of Gains",
+      "summary": "The FTSE 100 index is set for a sixth straight year of gains, a feat achieved just once before, according to Wealth Club.",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main",
+      "published": "2026-12-24T11:15:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "996a271e562526fe",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
+      "summary": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
+      "link": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+      "published": "2026-12-24T11:09:16+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "b24d659e1587c137",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks",
+      "summary": "Plus, the WSJ Sports staff shares the moments that defined the year, and our columnist hits the town for a night out with Gen Z.",
+      "link": "https://www.wsj.com/world/trump-weighs-military-force-in-cuba-as-top-advisers-warn-of-risks-bda5339d?mod=rss_worldnews",
+      "published": "2026-12-24T11:01:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "c62344ba432e090d",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf",
+      "summary": "What a columnist learned on a recent trip to the region.",
+      "link": "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html",
+      "published": "2026-12-24T11:00:12+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "df8aad613cdfb998",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Poverty. Simplicity. Plain Speech. Big Tech Could Learn From This Saint.",
+      "summary": "The attributes of St. Francis of Assisi make him the perfect counterpoint to the age of A.I.",
+      "link": "https://www.nytimes.com/2026/12/24/opinion/ai-st-francis-tech-silicon-valley.html",
+      "published": "2026-12-24T11:00:05+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "d4cefc45fea6d149",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "‘Earthrise,’ the unplanned snapshot that changed how we see ourselves",
+      "summary": "Captured from the Apollo 8 spacecraft on Christmas Eve 1968, the image revealed our planet as a fragile ball in the dark vastness of space.",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/earthrise-unplanned-snapshot-that-changed-how-we-see-ourselves/",
+      "published": "2026-12-24T11:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "74a78ac9cb0bfbb6",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Why D.C.’s top lawyer is suing to stop Trump’s construction projects",
+      "summary": "D.C. Attorney General Brian Schwalb has quickly become an obstacle in the president’s efforts to remake the nation’s capital.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/24/why-dcs-top-lawyer-is-suing-stop-trumps-construction-projects/",
+      "published": "2026-12-24T11:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "824d0a4ddea63a57",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+      "summary": "Shares rose 5% after the U.K. company said it was prepared to recommend Altria and Japan Tobacco’s latest proposal—should a formal offer be made.",
+      "link": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
+      "published": "2026-12-24T10:44:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "36a9484e192983a4",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Quizmas cheer: our annual showdown returns",
+      "summary": "A competitive episode of the daily podcast to determine who has most closely followed current events in 2026",
+      "link": "https://www.economist.com/podcasts/2026/12/24/quizmas-cheer-our-annual-showdown-returns",
+      "published": "2026-12-24T10:30:00+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "033b9de277fcacd0",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "A Year of Historic IPOs Masks a Shrinking Pool of Public Companies",
+      "summary": "The number of public companies continues to shrink as the biggest crowd out everyone else.",
+      "link": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main",
+      "published": "2026-12-24T10:30:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "3fe1fcddbc42c048",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
+      "summary": "Rich travelers have handed rare pricing power to the lesser-known owners of American hotels.",
+      "link": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9?mod=rss_markets_main",
+      "published": "2026-12-24T10:30:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "e6d9fb8c5d0433ab",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "A Rare ‘Moby-Dick’ Emerges Nearly a Century After a Library Heist",
+      "summary": "A Long Island couple stumbled upon a long-lost first edition of the Melville classic. The New York Public Library wants it back.",
+      "link": "https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-library-heist.html",
+      "published": "2026-12-24T10:04:21+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "722f6b3561908363",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "summary": "As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test — a remarkable convergence that had gone unnoticed for nearly 60 years.",
+      "link": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "published": "2026-12-24T10:03:38+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "bdd0590182a2f524",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Mario Lanza Institute and Museum Closes in Philadelphia",
+      "summary": "A museum dedicated to the singer Mario Lanza, beloved for his Christmas music, has closed permanently, a casualty of time and a bakery expansion. But its devoted members will always have Mario.",
+      "link": "https://www.nytimes.com/2026/12/24/nyregion/mario-lanza-museum-philadelphia-opera.html",
+      "published": "2026-12-24T10:03:25+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "6bfca8841386acb4",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught",
+      "summary": "The ancient artwork, depicting a garden of paradise, adorned the school in northern Greece where Aristotle is said to have tutored the boy who became Alexander the Great.",
+      "link": "https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html",
+      "published": "2026-12-24T10:03:23+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "0860ba52471364b1",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Tom Friedman Names the Real Losers of the Iran War",
+      "summary": "The Opinion columnist Thomas L. Friedman doesn’t know who will win the Iran war, but he knows who will lose. Recently returned from the Persian Gulf, he explains why the region is gripped by “shock and dread,” why Trump will be eating crow and why Democrats shouldn’t defund the war.",
+      "link": "https://www.nytimes.com/video/opinion/100000011359082/tom-friedman-names-the-real-losers-of-the-iran-war.html",
+      "published": "2026-12-24T10:03:14+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "a665fed10d82cd93",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "250 Years Ago, Washington Crossed the Delaware — With a Lot of Help",
+      "summary": "As America’s 250th birthday year draws to a close, the annual re-enactment of the crossing is highlighting the full range of people who helped win independence.",
+      "link": "https://www.nytimes.com/2026/12/24/arts/washington-crossing-delaware-250-semiquincentennial.html",
+      "published": "2026-12-24T10:02:53+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "c2f2ba667f970e81",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Have You Found These Features in Your Phone’s Web Browser?",
+      "summary": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
+      "link": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
+      "published": "2026-12-24T10:02:22+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "1237246028a9bd4c",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi",
+      "summary": "Black voting surged in Mississippi last month, and so did the number of provisional ballots. More than a quarter of those ballots were never counted.",
+      "link": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html",
+      "published": "2026-12-24T10:00:58+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "67d765785676e299",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "summary": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
+      "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "published": "2026-12-24T10:00:51+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "5bc0f3ce1cd7fb68",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer",
+      "summary": "Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.",
+      "link": "https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html",
+      "published": "2026-12-24T10:00:21+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "7b7fb332d345bd7a",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "In 2027, Record Your Customer Service Calls to Avoid Travel Hiccups",
+      "summary": "This year, readers complained about conversations with cruise lines, hotels, airlines and more, but had no proof of what anyone said. Let’s try something new.",
+      "link": "https://www.nytimes.com/2026/12/24/travel/customer-service-call-tips-charges.html",
+      "published": "2026-12-24T10:00:14+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "d4f16607e8f11cee",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "The Chilean Mining Town Swallowed Up by Its Own Success",
+      "summary": "Chuquicamata was once a thriving town in the Atacama Desert. Now, half of it lies buried beneath a mountain of rocks extracted from a giant copper mine next door.",
+      "link": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
+      "published": "2026-12-24T10:00:12+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "fa6237d75bb48b70",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Documenting West Bank violence, a Post photojournalist became a target",
+      "summary": "Throughout 2026, photojournalist Heidi Levine was an eyewitness to violence and land seizures by Israeli settlers in the West Bank. She was attacked on assignment.",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
+      "published": "2026-12-24T10:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "d87d4b0e1d2975fc",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Built around an energy plant, this Ukrainian town faces winter without heat",
+      "summary": "Ukrainka had been largely spared from the outages suffered in other parts of the country until a dramatic escalation in Russian energy attacks.",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/built-around-an-energy-plant-this-ukrainian-town-faces-winter-without-heat/",
+      "published": "2026-12-24T10:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "b6bbc8647c4e232b",
+      "source": "The Washington Post",
+      "section": "Business",
+      "title": "You could get thousands in medical bills forgiven. Here’s how.",
+      "summary": "Having health insurance doesn’t necessarily disqualify you from getting your hospital bills reduced or even eliminated, even if you earn a decent income.",
+      "link": "https://www.washingtonpost.com/business/2026/12/24/how-get-medical-bill-forgiven/",
+      "published": "2026-12-24T10:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/business"
+    },
+    {
+      "id": "31f5149c1b72e039",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "College Republicans at Missouri boost focus on Christian nationalism",
+      "summary": "The changes by the University of Missouri chapter became a lightning rod in a broader debate about elections and who should feel welcome in the United States and in the GOP.",
+      "link": "https://www.washingtonpost.com/education/2026/12/24/college-republicans-mizzou-boost-focus-christian-nationalism/",
+      "published": "2026-12-24T10:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "755fc11cde6ad5fb",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "White House opens back channel with Democrats as Trump faces new reality",
+      "summary": "Health care, drug prices and credit card fees could all be areas for compromise, aides say. Democrats are wary.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/24/white-house-staff-open-back-channel-democrats-possible-deals/",
+      "published": "2026-12-24T10:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "187cd65cf0b9d009",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Why China loves “Turandot”, an opera that paints it as barbaric",
+      "summary": "It’s pointless being woke about “None shall sleep”",
+      "link": "https://www.economist.com/culture/2026/12/24/why-china-loves-turandot-an-opera-that-paints-it-as-barbaric",
+      "published": "2026-12-24T09:56:49+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "0919d45adf94f0f7",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Trump May Have to Eat Crow on Iran",
+      "summary": "What the columnist Thomas L. Friedman learned on a recent trip to the Gulf.",
+      "link": "https://www.nytimes.com/video/opinion/100000011344083/trump-may-have-to-eat-crow-on-iran.html",
+      "published": "2026-12-24T09:55:00+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "93553100f1f2e608",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Harry Potter and the economist's nightmare",
+      "summary": "The wizarding world must battle worse evils than Voldemort",
+      "link": "https://www.economist.com/britain/2026/12/24/harry-potter-and-the-economists-nightmare",
+      "published": "2026-12-24T09:44:34+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "28558a27ee5226cb",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Why Britons pull Christmas crackers",
+      "summary": "A handpicked article read aloud from the latest issue of The Economist",
+      "link": "https://www.economist.com/podcasts/2026/12/24/why-britons-pull-christmas-crackers",
+      "published": "2026-12-24T09:30:00+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "bd97279dc170825c",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+      "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+      "published": "2026-12-24T08:58:13+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "4c7d247534709354",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues",
+      "summary": "The company said the suspension would be extended for 15 business days, and it would assess the impact on copper production and costs in due course.",
+      "link": "https://www.wsj.com/business/anglo-american-extends-chile-copper-mine-suspension-as-work-on-spills-continues-456e419d?mod=rss_worldnews",
+      "published": "2026-12-24T08:15:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "ac769e7141ba6bb6",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Israel’s Gadi Eisenkot Has a Democracy Problem",
+      "summary": "From the founding of the state of Israel, several basic tenets of democracy were delayed.",
+      "link": "https://www.nytimes.com/2026/12/24/opinion/israel-eisenkot-democracy.html",
+      "published": "2026-12-24T07:51:40+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "015f77277c79067a",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "U.S. Extends Trade Truce With China to July",
+      "summary": "The six-month extension comes as President Trump considers whether to sign or veto legislation aimed at restricting microchips to China.",
+      "link": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews",
+      "published": "2026-12-24T07:08:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "98c40e02143a8550",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "My Investigation Into This Strange British Christmas Sandwich",
+      "summary": "While we may play with what goes in the middle, we remain committed to tradition: Our innovation must exist within the boundaries of bread.",
+      "link": "https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html",
+      "published": "2026-12-24T06:48:29+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "2447d7740d784fda",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "10 Historic Days",
+      "summary": "Historians and scholars debated which days of the past 175 years changed the world. These made the cut.",
+      "link": "https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html",
+      "published": "2026-12-24T06:42:04+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "d7b4d4d1d6475c87",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "U.S. and China Extend Trade Truce to July",
+      "summary": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
+      "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+      "published": "2026-12-24T06:37:53+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
     {
       "id": "8588b2a52abee1b9",
       "source": "The Wall Street Journal",
@@ -28,7 +1058,7 @@
       "title": "Season’s Greetings! With an Assist From A.I.",
       "summary": "This year, many people turned to chatbots for help with an annual holiday ritual.",
       "link": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
-      "published": "2026-12-24T04:48:43+00:00",
+      "published": "2026-12-24T04:48:44+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
     },
     {
@@ -92,16 +1122,6 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
-      "id": "7c0c3924080c2015",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Gold Falls; Prices May Remain Weighed by Elevated Yields",
-      "summary": "Gold edged lower in thin pre-holiday trading. Tighter monetary policy across major economies could keep global yields elevated and continue to favor interest-bearing assets over gold, Kudo.com said.",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
-      "published": "2026-12-24T02:29:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
       "id": "1d3bb15e78b2b54a",
       "source": "The New York Times",
       "section": "World",
@@ -110,16 +1130,6 @@
       "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
       "published": "2026-12-24T02:24:32+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "126301d4603a8301",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
-      "summary": "Oil prices were mixed in holiday-thinned trade. Prices have been easing after President Trump signaled that the U.S. doesn’t intend to escalate the conflict with Iran, XS.com said.",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
-      "published": "2026-12-24T01:58:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
     },
     {
       "id": "8065dece99e304e3",
@@ -162,16 +1172,6 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
-      "id": "ad6c01c12fc27897",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
-      "summary": "Asian currencies consolidated against the dollar but may be weighed by prospects for Fed rate hikes that typically enhance the appeal of U.S. fixed-income assets.",
-      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
-      "published": "2026-12-24T01:07:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
       "id": "44f8ca8ae9445f52",
       "source": "The Wall Street Journal",
       "section": "World News",
@@ -200,16 +1200,6 @@
       "link": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?mod=rss_Technology",
       "published": "2026-12-24T01:00:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
-    },
-    {
-      "id": "4c22eac2309bef28",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Nikkei Rises 1.1%, Led by Chip-Related Stocks",
-      "summary": "Japanese stocks were higher thanks to eased concerns about energy prices and following overnight gains in U.S. technology shares.",
-      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main",
-      "published": "2026-12-24T00:58:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
     },
     {
       "id": "78c1cd3d4c74b1c2",
@@ -250,16 +1240,6 @@
       "link": "https://www.washingtonpost.com/politics/2026/12/23/trump-signs-farm-bill-adds-his-own-policy-aimed-rooting-out-fraud/",
       "published": "2026-12-23T23:33:26+00:00",
       "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "015f77277c79067a",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "U.S. Extends Trade Truce With China to July",
-      "summary": "The six-month extension comes as President Trump considers whether to sign or veto legislation aimed at restricting microchips to China.",
-      "link": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews",
-      "published": "2026-12-23T23:23:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
       "id": "06cdbbb159bcbaf5",
@@ -320,16 +1300,6 @@
       "link": "https://www.wsj.com/opinion/tariffs-aim-at-canada-hit-an-american-small-business-5fa96530?mod=rss_opinion",
       "published": "2026-12-23T22:43:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "d7b4d4d1d6475c87",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "U.S. and China Extend Trade Truce to July",
-      "summary": "The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips.",
-      "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-      "published": "2026-12-23T22:40:21+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
       "id": "0dd7673a7d6d6616",
@@ -412,24 +1382,14 @@
       "source_url": "https://feeds.washingtonpost.com/rss/politics"
     },
     {
-      "id": "996a271e562526fe",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
-      "summary": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
-      "link": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
-      "published": "2026-12-23T22:02:22+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
       "id": "7ea397b739b7c10c",
       "source": "The New York Times",
-      "section": "Home Page",
+      "section": "Opinion",
       "title": "‘Education Is Better Than Eating’",
       "summary": "American kids may complain about school, but the value of learning is appreciated by children who have no chance to go.",
       "link": "https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html",
-      "published": "2026-12-23T22:00:04+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+      "published": "2026-12-23T22:00:05+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
       "id": "b83f1bb937ec57f1",
@@ -532,16 +1492,6 @@
       "source_url": "https://feeds.washingtonpost.com/rss/politics"
     },
     {
-      "id": "17714c7ee0596d5a",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
-      "summary": "It will probably be a damp holiday for many, especially on the East Coast, forecasters said.",
-      "link": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
-      "published": "2026-12-23T20:55:39+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
       "id": "15941ca2e4045813",
       "source": "The New York Times",
       "section": "Opinion",
@@ -572,16 +1522,6 @@
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
-      "id": "2447d7740d784fda",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "10 Historic Days",
-      "summary": "Historians and scholars debated which days of the past 175 years changed the world. These made the cut.",
-      "link": "https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html",
-      "published": "2026-12-23T20:43:07+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
       "id": "d6b99f3e5000f35b",
       "source": "The Wall Street Journal",
       "section": "Markets",
@@ -592,14 +1532,14 @@
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
     },
     {
-      "id": "a64bb18deb24793b",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Price Increases Kept Pressure on U.S. Consumers in November",
-      "summary": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
-      "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-      "published": "2026-12-23T20:34:13+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+      "id": "a249d2441518cc4f",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "Potomac Watch’s Winners and Losers of 2026",
+      "summary": "Paul Gigot, Allysia Finley, Kate Odell, and Kim Strassel review the biggest stories of the year and pick the political winners and losers of 2026.",
+      "link": "https://www.wsj.com/podcasts/opinion-potomac-watch/potomac-watchs-winners-and-losers-of-2026/5BE3EB1E-36CE-422D-9016-B7DAE6DA4AB1?mod=rss_opinion",
+      "published": "2026-12-23T20:32:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
     },
     {
       "id": "439853e59c1c8476",
@@ -729,16 +1669,6 @@
       "summary": "After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.",
       "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html",
       "published": "2026-12-23T19:05:01+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "bd97279dc170825c",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-      "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-      "published": "2026-12-23T18:59:06+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
@@ -914,12 +1844,12 @@
     {
       "id": "a349de02f12691d2",
       "source": "The New York Times",
-      "section": "Home Page",
+      "section": "Business",
       "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
       "summary": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
       "link": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
-      "published": "2026-12-23T17:22:47+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+      "published": "2026-12-23T17:22:48+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
     },
     {
       "id": "dc4a56472051d767",
@@ -1018,18 +1948,8 @@
       "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
       "summary": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.",
       "link": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
-      "published": "2026-12-23T16:35:57+00:00",
+      "published": "2026-12-23T16:35:58+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "93c0d69a135e047e",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Don’t Use Your Phone Speakers in Public",
-      "summary": "Americans once banded together to attack secondhand smoke. Now, we must do the same to those who blast noise from their phones without headphones.",
-      "link": "https://www.nytimes.com/2026/12/23/opinion/phone-speaker-tiktok-loud-headphones.html",
-      "published": "2026-12-23T16:34:44+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
       "id": "6f944818b0bd00e0",
@@ -1084,12 +2004,12 @@
     {
       "id": "71f4c6b7426e86a2",
       "source": "The New York Times",
-      "section": "Home Page",
+      "section": "Opinion",
       "title": "I Saw the Financial Crisis Coming. Here’s What I Make of This Moment.",
       "summary": "The 2008 financial crisis reveals a lot about the risks of artificial intelligence and also shows how to lessen them.",
       "link": "https://www.nytimes.com/2026/12/23/opinion/ai-safety-financial-crisis.html",
-      "published": "2026-12-23T16:07:31+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+      "published": "2026-12-23T16:07:32+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
       "id": "42cf038236088ad8",
@@ -1284,12 +2204,12 @@
     {
       "id": "344cc37ae9017c5d",
       "source": "The New York Times",
-      "section": "Home Page",
+      "section": "World",
       "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
       "summary": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
       "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-      "published": "2026-12-23T14:32:15+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+      "published": "2026-12-23T14:32:16+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "048fc9039ade1d57",
@@ -1688,18 +2608,18 @@
       "title": "Are We Starting to Talk Like Chatbots?",
       "summary": "We’re saturated in A.I.-generated language. Research suggests that it may be planting words in our heads.",
       "link": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
-      "published": "2026-12-23T10:02:16+00:00",
+      "published": "2026-12-23T10:02:17+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
     },
     {
-      "id": "bdd4bd1a37a595f4",
+      "id": "e3264c6740bb5e34",
       "source": "The New York Times",
-      "section": "Technology",
-      "title": "Have We Reached the End of Normal?",
-      "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
-      "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-      "published": "2026-12-23T10:01:49+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+      "section": "Home Page",
+      "title": "Artists We Lost in 2026, in Their Words",
+      "summary": "Yayoi Kusama, Michael Caine and Annie Dillard are among the cultural luminaries who died this year.",
+      "link": "https://www.nytimes.com/2026/12/23/arts/artists-who-died-in-2026.html",
+      "published": "2026-12-23T10:01:30+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
       "id": "0db1e7f768de989a",
@@ -1800,16 +2720,6 @@
       "link": "https://www.washingtonpost.com/world/2026/12/23/danger-posed-by-russia-will-intensify-2027-european-governments-say/",
       "published": "2026-12-23T09:00:00+00:00",
       "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "e3360ac85723bc0f",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "South Korea Sends America a Warning About A.I.",
-      "summary": "South Korea’s push to make A.I. freely available exposes how America’s approach to the technology risks ceding global influence to China.",
-      "link": "https://www.nytimes.com/2026/12/23/opinion/south-korea-artificial-intelligence-us-china.html",
-      "published": "2026-12-23T07:36:45+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
       "id": "cd37d29e5c1a191b",
@@ -3278,7 +4188,7 @@
       "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
       "summary": "Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.",
       "link": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
-      "published": "2026-12-22T10:01:41+00:00",
+      "published": "2026-12-22T10:01:42+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
@@ -9420,1606 +10330,6 @@
       "link": "https://www.wsj.com/opinion/jd-vance-wants-to-europeanize-the-gop-81660a73?mod=rss_worldnews",
       "published": "2026-12-17T18:36:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "819fecd7bb236d38",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Democrats question DOJ’s use of antitrust lawyers on immigration cases",
-      "summary": "As investigations loom, the Justice Department is asking its employees to let the agency’s leadership know if anyone from Congress contacts them.",
-      "link": "https://www.washingtonpost.com/national-security/2026/12/17/democrats-question-dojs-use-antitrust-lawyers-immigration-cases/",
-      "published": "2026-12-17T18:31:36+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "b698db134d9e2c3c",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Harris warns Democrats against complacency after Republican rout",
-      "summary": "The former vice president said she’s undecided on a 2028 White House bid.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/17/harris-warns-democrats-against-complacency-after-republican-rout/",
-      "published": "2026-12-17T18:26:02+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "46511358248c2d90",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Errant Strike Inflames Debate Over Israel’s Controversial Presence in Syria",
-      "summary": "The strategic value of the buffer zone, established after the Assad regime fell, is questioned even inside Israel after an errant artillery strike killed four United Nations peacekeepers.",
-      "link": "https://www.wsj.com/world/middle-east/israel-debates-its-position-in-syria-after-errant-strike-kills-u-n-troops-a85934ff?mod=rss_worldnews",
-      "published": "2026-12-17T18:13:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "9050e4f13c8786c0",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "The First Lady Has Done Something Remarkable",
-      "summary": "Melania Trump is quietly transforming the parameters of the first lady’s role.",
-      "link": "https://www.nytimes.com/2026/12/17/opinion/melania-trump-first-lady-ukraine.html",
-      "published": "2026-12-17T18:11:59+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "6ff089ed7b10c35f",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
-      "summary": "The planned legislation would be one of the biggest shake-ups of British democracy in centuries.",
-      "link": "https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=rss_worldnews",
-      "published": "2026-12-17T18:08:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "2496f74416bcf518",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "How to Fly Safely With Lithium-Ion Batteries",
-      "summary": "The batteries power all kinds of devices and can become a significant danger if they catch fire in flight. Know the rules to keep everyone safe.",
-      "link": "https://www.nytimes.com/2026/12/17/travel/lithium-ion-batteries-airplane-flights-travel.html",
-      "published": "2026-12-17T17:54:36+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "8330ae606303da70",
-      "source": "The Atlantic",
-      "section": "Best of The Atlantic",
-      "title": "The Last Normal Year",
-      "summary": "A report envisions AI catastrophe in 2027. How bad will it actually get?",
-      "link": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?utm_source=feed",
-      "published": "2026-12-17T17:37:24+00:00",
-      "source_url": "https://www.theatlantic.com/feed/best-of/"
-    },
-    {
-      "id": "f1c44e83b0a1f00a",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
-      "summary": "The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.",
-      "link": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
-      "published": "2026-12-17T17:34:05+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "2de8319b38ece4d2",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
-      "summary": "The company is inviting scientists to explore these “conjectures” proposed by its Claude model — and potentially prove them, through research and experimentation.",
-      "link": "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html",
-      "published": "2026-12-17T17:33:47+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "79d38ca24254040a",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
-      "summary": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
-      "link": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
-      "published": "2026-12-17T17:33:46+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "35cf1b2774bacbd1",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "U.K.’s Burnham seeks to replace 700-year-old House of Lords with elected senate",
-      "summary": "Reform of the legislative body of some 800 unelected lifetime appointees has long been a Labour Party goal. But the proposal to eliminate it caught many by surprise.",
-      "link": "https://www.washingtonpost.com/world/2026/12/17/uks-burnham-seeks-replace-700-year-old-house-lords-with-elected-senate/",
-      "published": "2026-12-17T17:33:39+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "7ef0d4a596796cf4",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials",
-      "summary": "The military intelligence officers, who are accused of running secret prisons under Nicolás Maduro, still hold senior positions in the government of Delcy Rodríguez.",
-      "link": "https://www.wsj.com/world/americas/international-criminal-court-unseals-arrest-warrants-for-two-venezuelan-officials-23436d04?mod=rss_worldnews",
-      "published": "2026-12-17T17:26:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "28b4fa3d0779f7da",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Talarico meets Pope Leo following controversial comments about Jesus and ICE",
-      "summary": "The newly elected senator from Texas sparked pushback recently when he said U.S. immigration agents would have detained Jesus and his parents.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/17/talarico-meets-pope-leo-following-controversial-comments-about-jesus-ice/",
-      "published": "2026-12-17T17:25:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "f95b81bca7fdcdb2",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
-      "summary": "During a Senate hearing, the commerce department secretary said that the Justice Department would soon indict the woman at the center of a scandal embroiling Nvidia as well as her associate.",
-      "link": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
-      "published": "2026-12-17T17:20:07+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "9b7dee6506fe1406",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
-      "summary": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
-      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-      "published": "2026-12-17T17:17:26+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "4bebaeac22a490a9",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "The Rest of the Best Movies of the Year",
-      "summary": "These films didn’t make my top 10 list, but they’re still worth a watch.",
-      "link": "https://www.theatlantic.com/newsletters/2026/12/best-movies-2026-honorable-mentions-fatherland-resident-evil/689812/?utm_source=feed",
-      "published": "2026-12-17T17:16:30+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "c2f7d672f764324e",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "How Nvidia’s Chips Transformed A.I. Technology",
-      "summary": "Cade Metz, a technology reporter for The New York Times, explains how Nvidia chips originally built to render graphics in video games have become critical to the artificial intelligence revolution.",
-      "link": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html",
-      "published": "2026-12-17T17:13:49+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "dcba0d836f3b9a0e",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Immigration in Outright Decline, for First Time Since 1930s",
-      "summary": "More people left the country than arrived in the last year, according to the U.S. Census Bureau.",
-      "link": "https://www.nytimes.com/2026/12/17/us/census-us-population.html",
-      "published": "2026-12-17T17:12:00+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "a194603dc6efe08c",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Why 2026 didn’t crush the global economy",
-      "summary": "Our podcast on markets, the economy and business. This week, the economy is doing surprisingly well",
-      "link": "https://www.economist.com/podcasts/2026/12/17/why-2026-didnt-crush-the-global-economy",
-      "published": "2026-12-17T17:09:05+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "83fb953def1aadb1",
-      "source": "The Wall Street Journal",
-      "section": "Technology",
-      "title": "Grok’s Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.",
-      "summary": "The first known wrongful-death lawsuit involving SpaceX’s Grok alleges the AI chatbot fueled a man’s sports-betting addiction.",
-      "link": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?mod=rss_Technology",
-      "published": "2026-12-17T17:04:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
-    },
-    {
-      "id": "f0e741142f71384d",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Witnessing a Russia-Ukraine Prisoner Swap",
-      "summary": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,702 soldiers.",
-      "link": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-      "published": "2026-12-17T17:02:13+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "48e89079a5ae413d",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
-      "summary": "Post-9/11 security tools were designed to detect transactions to terrorists and blacklisted governments. But the program is not built to track gold.",
-      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
-      "published": "2026-12-17T17:01:47+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "4023d58adef9fc30",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Resy Says It Has Resolved Outage That Left Restaurants and Diners in Limbo",
-      "summary": "Resy said its platform went offline Wednesday after it detected “suspicious activity.” The company said on Thursday morning that service had been restored.",
-      "link": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-      "published": "2026-12-17T16:59:15+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "8b07231c2d7cfe52",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Canada’s Bank Regulator Maintains Capital Buffer for Country’s Big Banks",
-      "summary": "Canada’s banking regulator won’t require the country’s largest banks to set aside more capital, arguing they still maintain ample capacity to absorb losses and to continue lending during times of stress.",
-      "link": "https://www.wsj.com/finance/banking/canadas-bank-regulator-maintains-capital-buffer-for-countrys-big-banks-7804ca48?mod=rss_markets_main",
-      "published": "2026-12-17T16:53:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "af77d43c1310bbdc",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "When the Nazis Stole Our Photo Trove",
-      "summary": "Germany looted the images for propaganda purposes. The Monuments Men brought them back. Mysteries remain.",
-      "link": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
-      "published": "2026-12-17T16:52:55+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "1621ef9a742e2f0d",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "An mRNA Vaccine Shows Promise for Bladder Cancer",
-      "summary": "Merck and Moderna said they were so encouraged by an early analysis of a clinical trial that they would expand their research into more cancer types.",
-      "link": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html",
-      "published": "2026-12-17T16:41:05+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "88c8a56bcae651b2",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "Trump’s Epstein Tantrum",
-      "summary": "The president seems frustrated by his own diminished influence.",
-      "link": "https://www.theatlantic.com/newsletters/2026/12/trump-epstein-veto/689810/?utm_source=feed",
-      "published": "2026-12-17T16:38:00+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "0e321f4f14e0de22",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "How the Ebola Response Collapsed in This Congolese Town",
-      "summary": "Declan Walsh, our chief Africa correspondent, visited the Congolese town of Bafwasende where the ebola response effectively collapsed after a nurse was killed and the new treatment center firebombed. With aid workers and medical staff gone and suspected patients being turned away, officials warn the outbreak could spread towards the town of Kinshasa. An earlier version of this video included a gra…",
-      "link": "https://www.nytimes.com/video/world/africa/100000011263367/how-the-ebola-response-collapsed-in-this-congolese-town.html",
-      "published": "2026-12-17T16:35:25+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "36b2c7cd48b476fe",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "What to watch this week",
-      "summary": "Our recommendations for when you’re feeling festive—and when you’re not",
-      "link": "https://www.economist.com/culture/2026/12/17/what-to-watch-this-week",
-      "published": "2026-12-17T16:10:59+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "d5a8ddf2c83c8cb2",
-      "source": "The Washington Post",
-      "section": "Business",
-      "title": "Newsweek files class-action suit against OpenAI over scraping of its journalism",
-      "summary": "The news outlet said it is a “first-in-the-nation copyright class action” against the ChatGPT maker.",
-      "link": "https://www.washingtonpost.com/business/2026/12/17/chatgpt-maker-openai-faces-new-class-action-lawsuit-filed-by-newsweek/",
-      "published": "2026-12-17T16:10:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/business"
-    },
-    {
-      "id": "75c5a1ef40a9c946",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
-      "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
-      "link": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-      "published": "2026-12-17T16:08:49+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "d5e057dc17d9d99f",
-      "source": "The New York Times",
-      "section": "Technology",
-      "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
-      "summary": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
-      "published": "2026-12-17T16:02:21+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
-    },
-    {
-      "id": "19ece0edcba6cd53",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Most do not support right to own AR-15-style rifles, Post-Ipsos poll finds",
-      "summary": "The survey comes as the Supreme Court weighs a major case on whether state and local bans on semiautomatic rifles are constitutional.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/17/most-do-not-support-right-own-ar-15-style-rifles-post-ipsos-poll-finds/",
-      "published": "2026-12-17T15:59:15+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "c72438daf4966895",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "An obscure Postal Service proposal is scaring survey researchers",
-      "summary": "Plus: New polling on corruption, government-run health care and 2028",
-      "link": "https://www.washingtonpost.com/politics/2026/12/17/an-obscure-postal-service-proposal-is-scaring-survey-researchers/",
-      "published": "2026-12-17T15:55:04+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "465dd9255cfddbcc",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "A Swirling Star-Forming Region",
-      "summary": "Day 17 of the 2026 Space Telescope Advent Calendar",
-      "link": "https://www.theatlantic.com/photography/2026/12/day-17-2026-space-telescope-advent-calendar-swirling-star-forming-region/689740/?utm_source=feed",
-      "published": "2026-12-17T15:50:33+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "1a351fceffacbbd4",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
-      "summary": "The European Union said that the social media company had neglected the “harmful impact” of its app, especially on young people.",
-      "link": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
-      "published": "2026-12-17T15:48:55+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "dcc3d963b50b1310",
-      "source": "The Washington Post",
-      "section": "Business",
-      "title": "Is a climate-friendly lifestyle worth the up-front cost?",
-      "summary": "Climate economist’s version of “Buy nice or buy twice.”",
-      "link": "https://www.washingtonpost.com/business/2026/12/17/is-climate-friendly-lifestyle-worth-up-front-cost/",
-      "published": "2026-12-17T15:47:23+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/business"
-    },
-    {
-      "id": "c0280ae54e4fb496",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-      "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
-      "link": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-      "published": "2026-12-17T15:46:57+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "55c050e3cb463cc7",
-      "source": "The New York Times",
-      "section": "Technology",
-      "title": "Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device",
-      "summary": "The $300 Muse Charm offers a direct line to asking an A.I. agent for help with buying movie tickets and researching activities. But it’s no better than a phone at anything.",
-      "link": "https://www.nytimes.com/2026/12/17/technology/personaltech/meta-muse-charm-ai.html",
-      "published": "2026-12-17T15:33:38+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
-    },
-    {
-      "id": "58f27d48e4382cfa",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "Netanyahu calls for new rally against government after days of violent protests",
-      "summary": "The former prime minister also condemned violence by his supporters, saying it could undermine “the just struggle to topple the government of fraud and surrender.”",
-      "link": "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
-      "published": "2026-12-17T15:25:46+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "71cd1fbcd1843f2a",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The biggest chunk of life on the planet—and the least understood",
-      "summary": "Welcome to the twilight zone",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/the-oceans-twilight-zone",
-      "published": "2026-12-17T15:23:21+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "7b068afc01d08cce",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "A Memory Palace Saved Me From Doomscrolling",
-      "summary": "The author Mary Harrington explains how an ancient memory technique can help us escape from the prison of the internet.",
-      "link": "https://www.nytimes.com/video/opinion/100000011349172/a-memory-palace-saved-me-from-doomscrolling.html",
-      "published": "2026-12-17T15:08:15+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "6a3efd3bd982d5f7",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Why Women at the Top of Europe’s Central Bank Are a Rare Sight",
-      "summary": "As Christine Lagarde prepares to exit the European Central Bank, the pioneer in breaking barriers will leave an institution with an entrenched gender imbalance in its leadership council.",
-      "link": "https://www.nytimes.com/2026/12/17/business/christine-lagarde-ecb-gender-women.html",
-      "published": "2026-12-17T15:06:04+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "d9ec41300944aaf3",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-      "summary": "Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.",
-      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-      "published": "2026-12-17T15:03:20+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "7f1bdc3b66a6501f",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Andrew Ramage hunted for the coiner of the world’s first money",
-      "summary": "The archaeologist who devoted his life to Lydia died on November 2nd, aged 87",
-      "link": "https://www.economist.com/obituary/2026/12/17/andrew-ramage-hunted-for-the-coiner-of-the-worlds-first-money",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "f586df38fdad8fa4",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Economic data, commodities and markets",
-      "summary": "",
-      "link": "https://www.economist.com/economic-and-financial-indicators/2026/12/17/economic-data-commodities-and-markets",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "9101699120982645",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The ultimate team-bonding disaster",
-      "summary": "An independent report into a series of unfortunate incidents",
-      "link": "https://www.economist.com/business/2026/12/17/the-ultimate-team-bonding-disaster",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "d927b12c451e6e78",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Lindt needs a new boss and a new board",
-      "summary": "At the Swiss chocolatier, Christmas cheer is in short supply",
-      "link": "https://www.economist.com/business/2026/12/17/lindt-needs-a-new-boss-and-a-new-board",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "d2c26d3a3596ca8b",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "What baseball reveals about Japan, South Korea and Taiwan",
-      "summary": "The Economist’s grand tour of Asian ballparks",
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/what-baseball-reveals-about-japan-south-korea-and-taiwan",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "525d089c5ee181c2",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Forget the legions. It was concrete that made the Roman empire",
-      "summary": "The ancient formula on which a mighty civilisation was built",
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/forget-the-legions-it-was-concrete-that-made-the-roman-empire",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "2c9926c085d0a851",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "How 100 years of flying has changed the world",
-      "summary": "Charles Lindbergh’s epic flight opened the door to mass mobility",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/how-100-years-of-flying-has-changed-the-world",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "81cb3eda1cb16f71",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "A pair of famous off-gridders lived 150 years apart",
-      "summary": "But their experiences are more similar than you might think",
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/a-pair-of-famous-off-gridders-lived-150-years-apart",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "5fd2208e908091e1",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "As the history of Hong Kong shows, free trade has never been easy",
-      "summary": "Still, Hong Kong has impressed Communists and free-market economists alike",
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/as-the-history-of-hong-kong-shows-free-trade-has-never-been-easy",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "7afbe6b4fc46086b",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "What professional and amateur astronomers can learn from the night sky",
-      "summary": "And how people are fighting to keep it dark",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/what-professional-and-amateur-astronomers-can-learn-from-the-night-sky",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "40ed44d3220fffce",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "How ordinary Chinese seek refuge in the past",
-      "summary": "The risks of remembering in a country where the Communist Party controls history",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/how-ordinary-chinese-seek-refuge-in-the-past",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "fe7428d25ae7beca",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Am AI the Asshole?",
-      "summary": "People are turning to AI for personal advice. Possibly inadvisably",
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/am-ai-the-asshole",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "852ad6dc9ce3c29a",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Reading Kafka in Kabul",
-      "summary": "Afghanistan’s rulers hate it when women think. So they meet online to discuss Orwell",
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/reading-kafka-in-kabul",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "4079fcf8274d12ef",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "A tech multimillionaire’s audacious plan to save a tropical African island",
-      "summary": "Mark Shuttleworth is paying the people of Príncipe to preserve their island",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/a-tech-multimillionaire-audacious-plan-to-save-a-tropical-african-island",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "27c93fe7c00039cf",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The sweaty business of saunas is booming",
-      "summary": "People are seeking wellness, company—a little mysticism",
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/the-sweaty-business-of-saunas-is-booming",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "e2c275ae03793ef8",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The significance of 19th-century postal scams",
-      "summary": "And how they unite The Economist and Christmas cards",
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/the-significance-of-19th-century-postal-scams",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "e352c7e566f0a07d",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The world’s largest wine cellar is not where you’d expect",
-      "summary": "Meet the plucky grape-growers Putin couldn’t crush",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/the-worlds-largest-wine-cellar-is-not-where-you-expect",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "c37680a06dcde171",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "What the changing world of porn reveals about shame",
-      "summary": "Technology has eroded the taboo around sex work, but not eliminated it",
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/what-the-changing-world-of-porn-reveals-about-shame",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "16eb5ccb721822c9",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The little Amish town where pop stars get their acts together",
-      "summary": "The heart of the global concert industry is hidden in rural Pennsylvania",
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/the-little-amish-town-where-pop-stars-get-their-acts-together",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "22ca08451c4f1b5d",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The rocky geopolitics of Himalayan pink salt",
-      "summary": "Mined in Pakistan, marketed by India, taking over the world",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/the-rocky-geopolitics-of-himalayan-pink-salt",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "3adad7c943848a92",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Why there are so many miraculous comebacks in basketball",
-      "summary": "A Michael-Jordan-sized mystery explained",
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/why-there-are-so-many-miraculous-comebacks-in-basketball",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "49a0c9e5d0c4231e",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Everyone’s a star in China’s Hollywood",
-      "summary": "AI is turning a film-making town into a mecca for microdrama",
-      "link": "https://www.economist.com/china/2026/12/17/everyones-a-star-in-chinas-hollywood",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "a5d72efc8d7f8390",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Will Sheikh Hasina return to Bangladesh?",
-      "summary": "The exiled dictator is part of a high-wire three-way negotiation",
-      "link": "https://www.economist.com/asia/2026/12/17/will-sheikh-hasina-return-to-bangladesh",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "0fe0a8cef39979b4",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Japan’s prime minister produces a feeble defence budget",
-      "summary": "Donald Trump will not be impressed",
-      "link": "https://www.economist.com/asia/2026/12/17/japans-prime-minister-produces-a-feeble-defence-budget",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "998a1fd4c7c9fe00",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Nigeria’s election preparation is a shambles",
-      "summary": "The vote will be hampered by admin chaos, tech troubles and violence",
-      "link": "https://www.economist.com/middle-east-and-africa/2026/12/17/nigerias-election-preparation-is-a-shambles",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "229555f792fe0125",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Does Johannesburg’s new mayor have a plan for the city?",
-      "summary": "Even if he doesn’t, his conservative instincts play well with South African voters",
-      "link": "https://www.economist.com/middle-east-and-africa/2026/12/17/does-johannesburgs-new-mayor-have-a-plan-for-the-city",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "ec0deb52b7398ca5",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "What newcomers to Congress can learn from their predecessors",
-      "summary": "Farewell speeches being given on Capitol Hill contain clues to what matters, in the end, to Congressmen",
-      "link": "https://www.economist.com/united-states/2026/12/17/what-newcomers-to-congress-can-learn-from-their-predecessors",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "c9664e1588e72620",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Why some Democrats don’t want Donald Trump’s education money",
-      "summary": "Governors mull whether to join what could become America’s biggest school-choice programme",
-      "link": "https://www.economist.com/united-states/2026/12/17/why-some-democrats-dont-want-donald-trumps-education-money",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "c9770372f8d5ed4e",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Europe dreams of forcing China to compromise on trade",
-      "summary": "But the China-EU deal on hybrid-car imports is probably a one-off",
-      "link": "https://www.economist.com/europe/2026/12/17/europe-dreams-of-forcing-china-to-compromise-on-trade",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "296a13d8e4033906",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "A French dessert is a study of innovation—done the European way",
-      "summary": "How “café gourmand” hit the sweet spot",
-      "link": "https://www.economist.com/europe/2026/12/17/a-french-dessert-is-a-study-of-innovation-done-the-european-way",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "92868ea75dd99dc8",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The EU risks creating a protectionist bureaucratic monster",
-      "summary": "How not to halt Europe’s industrial decline",
-      "link": "https://www.economist.com/europe/2026/12/17/the-eu-risks-creating-a-protectionist-bureaucratic-monster",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "dee450452231ec40",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The great British butcher bifurcation",
-      "summary": "Want a thriving butcher? Visit a posh street or a poor Muslim one",
-      "link": "https://www.economist.com/britain/2026/12/17/the-great-british-butcher-bifurcation",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "e88ab90dc2781686",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Will there be blackouts in Britain this winter?",
-      "summary": "Probably not, but the electricity grid is becoming increasingly dysfunctional",
-      "link": "https://www.economist.com/britain/2026/12/17/will-there-be-blackouts-in-britain-this-winter",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "cb88dd18ff328ab9",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "How Italian panettone became a British Christmas staple",
-      "summary": "Doing Britain a flavour",
-      "link": "https://www.economist.com/britain/2026/12/17/how-italian-panettone-became-a-british-christmas-staple",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "612b8c9da103ab8c",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Dog owners want to ban fireworks. Maybe it’s time to ban dogs?",
-      "summary": "Animal-lovers demand a crackdown on things that cause noise, mess and injury. Very well",
-      "link": "https://www.economist.com/leaders/2026/12/17/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "232e44f1a8d110c9",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "What are the core principles of international humanitarian law?",
-      "summary": "Also this week, science fiction, Sherlock Holmes, conversion therapy, new words, the Royal Shakespeare Company, Homer, James Bond, Warren Buffett, Scrooge",
-      "link": "https://www.economist.com/letters/2026/12/17/what-are-the-core-principles-of-international-humanitarian-law",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "a008783831ebcf1c",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Donald Trump’s schools scheme involves lots of cash, little thought",
-      "summary": "Better-designed school choice might actually work",
-      "link": "https://www.economist.com/leaders/2026/12/17/donald-trumps-schools-scheme-involves-lots-of-cash-little-thought",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "4c20f77c2189fd6b",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "A rare chance to rescue Haiti from rule by gangsters",
-      "summary": "The country—and its backers—must seize it",
-      "link": "https://www.economist.com/leaders/2026/12/17/a-rare-chance-to-rescue-haiti-from-rule-by-gangsters",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "07745d7087926b9d",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Cartoon: Putin continues to challenge reality",
-      "summary": "A lighter take on the news",
-      "link": "https://www.economist.com/the-world-this-week/2026/12/17/cartoon-putin-continues-to-challenge-reality",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "ab8476d9c529224f",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The World Ahead 2027",
-      "summary": "Future-gazing analysis, predictions and speculation",
-      "link": "https://www.economist.com/the-world-ahead/2026/12/17/the-world-ahead-2027",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "0b815d8b2a82e76d",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The world this year 2026",
-      "summary": "",
-      "link": "https://www.economist.com/the-world-this-week/2026/12/17/the-world-this-year-2026",
-      "published": "2026-12-17T15:02:40+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "2870d00640322a38",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
-      "summary": "A new report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
-      "published": "2026-12-17T15:00:04+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "d8760f58f3993b3d",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Micron to Invest $25 Billion in Advanced Packing Site in New York",
-      "summary": "The Marcy, N.Y. , site will include new cleanroom space for advanced packaging research and development and high-volume manufacturing.",
-      "link": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149?mod=rss_markets_main",
-      "published": "2026-12-17T14:57:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "265c0e2776433ea0",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Why Europe’s Central Banks Are Cooling on Rate Hikes",
-      "summary": "The Bank of England held rates steady, while the ECB delivered what many expected to be the last rate rise of its cycle.",
-      "link": "https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c?mod=rss_worldnews",
-      "published": "2026-12-17T14:52:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "c142f03e402d869d",
-      "source": "The Wall Street Journal",
-      "section": "Technology",
-      "title": "Underlying Technology Demand Remains Strong",
-      "summary": "Plus, AI deals drive global M&A surge",
-      "link": "https://www.wsj.com/cio-journal/underlying-technology-demand-remains-strong-0e77d136?mod=rss_Technology",
-      "published": "2026-12-17T14:52:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
-    },
-    {
-      "id": "367f791b996908d6",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Schiff drafting bill to require disclosure of donations for Trump projects",
-      "summary": "Democrats have said that the White House is wrongly steering funds toward construction favored by President Donald Trump.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/17/schiff-drafting-bill-require-disclosure-donations-trump-projects/",
-      "published": "2026-12-17T14:45:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "4717d9cb7ed479f4",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?",
-      "summary": "The United States has long restricted exports to its rivals. But chips continue to end up in the hands of China and Russia, with little penalty.",
-      "link": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html",
-      "published": "2026-12-17T14:44:48+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "e368c0e5712ecc18",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "Evan Gershkovich to Join <em>The Atlantic</em>",
-      "summary": "The Atlantic is pleased to announce a staff writer joining in the new year: Evan Gershkovich. Evan’s reporting as a foreign correspondent is widely known, most recently for The Wall Street Journal , and as detailed in his acclaimed book, This Cursed Beautiful Land . More is shared in the staff announcement below from editor in chief Jeffrey Goldberg. Dear all, I’m writing this morning to share the…",
-      "link": "https://www.theatlantic.com/press-releases/2026/12/evan-gershkovich-join-atlantic/689807/?utm_source=feed",
-      "published": "2026-12-17T14:36:25+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "d05bd41842e0ba74",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
-      "summary": "U.S. Treasury and European government bond yields rose on Thursday as improved equity sentiment damped demand for safe havens.",
-      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
-      "published": "2026-12-17T14:34:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "6381a611cac5a324",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Canada Producer Prices Drop 2.9% in November",
-      "summary": "The monthly decline in Canadian manufactured goods prices was much sharper than the 0.1% decrease economists were expecting.",
-      "link": "https://www.wsj.com/economy/canada-producer-prices-drop-2-9-in-november-ed6866eb?mod=rss_markets_main",
-      "published": "2026-12-17T14:34:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "123c0805e3d7600c",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Clean Cooking Eclipses Climate Change for World Leaders",
-      "summary": "Plus: 12 hours of terror aboard a tanker attacked twice by Iran, and data centers in Indiana are lowering power bills.",
-      "link": "https://www.wsj.com/business/energy-oil/clean-cooking-eclipses-climate-change-for-world-leaders-36f578d6?mod=rss_worldnews",
-      "published": "2026-12-17T14:22:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "5ba79251d4712f53",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "What lawmakers are saying about Trump’s veto of the Epstein files bill",
-      "summary": "The president's decision sparked a torrent of bipartisan criticism ahead of a vote Thursday aimed at overriding the veto.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/17/what-lawmakers-are-saying-about-trumps-veto-epstein-files-bill/",
-      "published": "2026-12-17T14:13:39+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "d4b202389652e1b7",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "A.O.C. Doesn’t Need the White House",
-      "summary": "Representative Alexandria Ocasio-Cortez’s decision to run for the Senate, rather than the White House, has disappointed some on the left. Michelle Cottle argues on “The Opinions” that Ocasio-Cortez has plenty of time to run for president. “Compared to the geriatric parade of people we’ve had running for president, she can just sit in the Senate for decades, and it still will be better,” she says.",
-      "link": "https://www.nytimes.com/video/opinion/100000011335500/aoc-doesnt-need-the-white-house.html",
-      "published": "2026-12-17T14:09:14+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "033db182bca102ca",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "U.S. Import Prices Increased in November",
-      "summary": "Overall U.S. import prices rose last month by 0.8%, after climbing 1.1% in October, according to the Bureau of Labor Statistics.",
-      "link": "https://www.wsj.com/economy/u-s-import-prices-increased-in-november-c95cd72d?mod=rss_markets_main",
-      "published": "2026-12-17T14:02:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "896a08dcf57969d7",
-      "source": "The New York Times",
-      "section": "Technology",
-      "title": "What are the export controls at issue in Lutnick’s testimony?",
-      "summary": "The restrictions have been used for years as a regulatory tool to protect national security and American economic power.",
-      "link": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony",
-      "published": "2026-12-17T13:16:36+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
-    },
-    {
-      "id": "1d6d96c204bf9edb",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Howard Lutnick in the Hot Seat",
-      "summary": "Commerce Secretary Howard Lutnick is expected to face bipartisan scrutiny from senators, especially over export controls on advanced A.I. processors.",
-      "link": "https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html",
-      "published": "2026-12-17T13:14:48+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "3c91bf4633f2e0f3",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Blackstone’s Most Secret Deal of the Year Isn’t a Buyout. It’s a Holiday Video.",
-      "summary": "At the $1.4 trillion asset manager, nobody says no when President Jon Gray casts them in a sports-themed holiday spectacle.",
-      "link": "https://www.wsj.com/lifestyle/workplace/blackstone-holiday-video-steve-schwarzman-jon-gray-a8c51f85?mod=rss_markets_main",
-      "published": "2026-12-17T13:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "e5dcc102223cd955",
-      "source": "The New York Times",
-      "section": "Technology",
-      "title": "Lutnick’s Strategy on Chips Is to Blame the Biden Administration",
-      "summary": "The secretary’s rebuttal follows months after the Trump administration approved sales of powerful Nvidia chips to China",
-      "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html",
-      "published": "2026-12-17T12:51:41+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
-    },
-    {
-      "id": "f9d8065fdb628c31",
-      "source": "The New York Times",
-      "section": "Technology",
-      "title": "Cantor Fitzgerald Gets Defensive on Ties to Howard Lutnick",
-      "summary": "The Commerce Secretary is expected to face lawmaker questions about whether his role in the administration helped his former firm — and his sons — to profit.",
-      "link": "https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.html",
-      "published": "2026-12-17T12:34:17+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
-    },
-    {
-      "id": "1976023c2b499e4e",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "A walk to Tyburn reveals how cruel and irrational London once was",
-      "summary": "And how much gentler it has become",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/a-walk-to-tyburn-reveals-how-cruel-and-irrational-england-once-was",
-      "published": "2026-12-17T12:32:29+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "91a23bf0f1d02b68",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The Economist’s Country of the Year for 2026",
-      "summary": "And the winner is....",
-      "link": "https://www.economist.com/leaders/2026/12/17/the-economists-country-of-the-year-for-2026",
-      "published": "2026-12-17T12:30:51+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "d34fda2fc9a30b80",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The Economist’s Christmas puzzles",
-      "summary": "Keep your mind in trim with our festive workouts",
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/the-economists-christmas-puzzles",
-      "published": "2026-12-17T12:30:08+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "204c9ee2967aeb0f",
-      "source": "The Washington Post",
-      "section": "Business",
-      "title": "Why Trump looms large over today’s Lutnick hearing",
-      "summary": "Trump has so far stood by Lutnick as he became the focal point of congressional scrutiny over the government’s handling of chip exports. But other Cabinet secretaries have fallen out of his good graces after publicly disappointing the president.",
-      "link": "https://www.washingtonpost.com/business/2026/12/17/lutnick-will-try-keep-trump-his-side/",
-      "published": "2026-12-17T12:30:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/business"
-    },
-    {
-      "id": "e40d4fb770d299a5",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
-      "summary": "As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.",
-      "link": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
-      "published": "2026-12-17T12:16:40+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "faec555f374c1852",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Andy Burnham’s ten-year plan is a damp squib",
-      "summary": "Britain’s prime minister is still putting off the big decisions",
-      "link": "https://www.economist.com/britain/2026/12/17/andy-burnhams-ten-year-plan-is-a-damp-squib",
-      "published": "2026-12-17T12:16:32+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "4e07d1be509365df",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair",
-      "summary": "Cassandra Matter needed a new place to live just as demand and rents began to skyrocket. Her optimism quickly turned to despair.",
-      "link": "https://www.nytimes.com/2026/12/17/us/san-francisco-apartment-hunt-housing-costs.html",
-      "published": "2026-12-17T12:10:28+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "3f5ac8c66c92ab48",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "What really goes into a Christmas cracker?",
-      "summary": "The hidden meanings of a ridiculous tradition",
-      "link": "https://www.economist.com/culture/2026/12/17/what-really-goes-into-a-christmas-cracker",
-      "published": "2026-12-17T12:04:24+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "2559d87f5c7ff728",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The coaches who help you decide whether to have kids",
-      "summary": "More and more people are feeling the baby maybes",
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/the-coaches-who-help-you-decide-whether-to-have-kids",
-      "published": "2026-12-17T12:00:52+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "50c8b1acc00f724f",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "A Day in the Sex Life of Jensen Huang",
-      "summary": "America’s most powerful CEO keeps busy.",
-      "link": "https://www.theatlantic.com/newsletters/2026/12/jensen-huang-sex-diaries/689806/?utm_source=feed",
-      "published": "2026-12-17T12:00:00+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "46e53bf8f42cefd5",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "Can We Live Without Encryption?",
-      "summary": "Not being able to trust internet communications might be dangerous. It might also be weird, surprising, and even delightful.",
-      "link": "https://www.theatlantic.com/ideas/2026/12/encryption-ai-cryptography-cybersecurity/689788/?utm_source=feed",
-      "published": "2026-12-17T12:00:00+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "311ac78165b8f574",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "Who Gets Labeled as a Domestic Terrorist?",
-      "summary": "Daniel Sanchez got 30 years for moving a box of political art and zines.",
-      "link": "https://www.theatlantic.com/podcasts/2026/12/prairieland-ice-protest-daniel-sanchez/689787/?utm_source=feed",
-      "published": "2026-12-17T12:00:00+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "8e5f5f7fa957a2b0",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Democratic lawmaker demands Nvidia briefing from attorney general, FBI director",
-      "summary": "Rep. Jamie Raskin (D-Maryland), who will lead the Judiciary Committee, accused the Trump administration of a “sham exoneration.”",
-      "link": "https://www.washingtonpost.com/politics/2026/12/17/democratic-lawmaker-demands-nvidia-briefing-attorney-general-fbi-director/",
-      "published": "2026-12-17T12:00:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "ca3163270378d6dc",
-      "source": "The New York Times",
-      "section": "Technology",
-      "title": "Lutnick took a softer line on Nvidia as calls for tougher controls grew.",
-      "summary": "",
-      "link": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/lutnick-took-a-softer-line-on-nvidia-as-calls-for-tougher-controls-grew",
-      "published": "2026-12-17T11:55:24+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
-    },
-    {
-      "id": "5c6f9ff2665b880c",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "What a chimp war reveals about humans",
-      "summary": "Our primate cousins have divisive politics, too",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/what-a-chimp-war-reveals-about-humans",
-      "published": "2026-12-17T11:55:03+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "c6da7be194a2e5c3",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Behind the Blockade",
-      "summary": "We look at the dire situation in Cuba.",
-      "link": "https://www.nytimes.com/2026/12/17/briefing/cuba-in-crisis.html",
-      "published": "2026-12-17T11:48:24+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "a990c48010bc1b39",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
-      "summary": "The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.",
-      "link": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html",
-      "published": "2026-12-17T11:37:15+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "0dfaa248352a2a22",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The war on fireworks",
-      "summary": "Police, pet-lovers and environmentalists threaten to snuff out an explosive tradition",
-      "link": "https://www.economist.com/culture/2026/12/17/the-war-on-fireworks",
-      "published": "2026-12-17T11:35:37+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "499f2386ed508239",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Why eating reindeer could help save the planet",
-      "summary": "A natural experiment shows the benefits of roasted Rudolph",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/why-eating-reindeer-could-help-save-the-planet",
-      "published": "2026-12-17T11:30:18+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "8af2e81c5f33a0a5",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "We’re Watching the Wrong Stock Market Target",
-      "summary": "Plus, can Micron keep it going?",
-      "link": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main",
-      "published": "2026-12-17T11:16:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "bc306164d3e3e40e",
-      "source": "The Washington Post",
-      "section": "Business",
-      "title": "How one company experimented with a unique approach to return-to-office",
-      "summary": "Firms such as J.M. Smucker experimented with requiring employees to show up in-office only during specific times of the year.",
-      "link": "https://www.washingtonpost.com/business/2026/12/17/how-one-company-experimented-with-unique-approach-return-to-office/",
-      "published": "2026-12-17T11:00:01+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/business"
-    },
-    {
-      "id": "9795da80192a6f25",
-      "source": "The Washington Post",
-      "section": "Business",
-      "title": "How an intern captured a striking photo of Trump watching the press",
-      "summary": "Finn Gomez, a photographer for Getty Images, said he carefully planned the shot, in which the White House press corps appears reflected in the president’s eye.",
-      "link": "https://www.washingtonpost.com/business/2026/12/17/how-an-intern-captured-striking-photo-trump-watching-press/",
-      "published": "2026-12-17T11:00:01+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/business"
-    },
-    {
-      "id": "80add50b15802706",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Are we ready for a world without work?",
-      "summary": "If the optimists are right about AI, brace yourselves",
-      "link": "https://www.economist.com/leaders/2026/12/17/are-we-ready-for-a-world-without-work",
-      "published": "2026-12-17T10:58:23+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "03cb2cbb161d72e0",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "summary": "For clues, look at the millions who already work when they don’t have to",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "published": "2026-12-17T10:56:53+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "f5c165a7154d1bfb",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up",
-      "summary": "Plus, Trump vetoes the new Epstein records bill, and our columnist explains why the search for value in the stock market has got so weird.",
-      "link": "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_worldnews",
-      "published": "2026-12-17T10:45:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "4e6f06aa1e5d02ac",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Head in the sand: where is Saudi’s MBS?",
-      "summary": "Also on the daily podcast: Harry Potter’s wizarding economy and poignant war songs",
-      "link": "https://www.economist.com/podcasts/2026/12/17/head-in-the-sand-where-is-saudis-mbs",
-      "published": "2026-12-17T10:44:24+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "f4bb613c9554bdd7",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "The man who saved savers over $570bn",
-      "summary": "Jack Bogle’s creation was the most important financial innovation of the past century",
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/the-man-who-saved-savers-over-570bn",
-      "published": "2026-12-17T10:33:41+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "4ff7ba3eb297b00e",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "The Search for Value in the Stock Market Has Become Really Weird",
-      "summary": "This is one of those moments that makes Wall Street pay attention: It is only the second time that value has been recorded as more expensive than growth.",
-      "link": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main",
-      "published": "2026-12-17T10:30:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "d93d5364f6831707",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
-      "summary": "Inflation-protected securities are assuming prices come back in line with the Fed’s target.",
-      "link": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main",
-      "published": "2026-12-17T10:30:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "141c1c5b5a872753",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Gold Is Headed for Its Weakest Year Since 2013. Here’s What Could Turn It Around",
-      "summary": "Gold prices are on course for their worst year in more than a decade, but some of the forces behind their spectacular reversal from January records could lay the groundwork for a recovery in 2027.",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-is-headed-for-its-weakest-year-since-2013-heres-what-could-turn-it-around-fd4f9e9d?mod=rss_markets_main",
-      "published": "2026-12-17T10:30:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "eb99bda27e89e948",
-      "source": "The Wall Street Journal",
-      "section": "Technology",
-      "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
-      "summary": "Police reliance on face-matching technology is leading to the wrong suspects, leaving Americans fighting to clear their names.",
-      "link": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?mod=rss_Technology",
-      "published": "2026-12-17T10:30:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
-    },
-    {
-      "id": "579f6b831e9a5f50",
-      "source": "The Wall Street Journal",
-      "section": "Technology",
-      "title": "U.S. Biotech VCs Are Investing in China, Drawing Scrutiny At Home",
-      "summary": "The Treasury Department proposes banning biotech venture investment in China and other countries of concern.",
-      "link": "https://www.wsj.com/pro/venture-capital/u-s-biotech-vcs-are-investing-in-china-drawing-scrutiny-at-home-8e47d631?mod=rss_Technology",
-      "published": "2026-12-17T10:30:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
-    },
-    {
-      "id": "6d369c44540d32d3",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "AI will redraw the boundaries of companies",
-      "summary": "But how, exactly?",
-      "link": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
-      "published": "2026-12-17T10:26:02+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "5983949641749711",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "Sara Duterte convicted in Philippines impeachment trial, will be removed from office",
-      "summary": "The vice president was impeached on charges of accumulating unexplained wealth while in office. The Senate vote means she can never run for public office again.",
-      "link": "https://www.washingtonpost.com/world/2026/12/17/sara-duterte-convicted-philippines-impeachment-trial/",
-      "published": "2026-12-17T10:24:17+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "ef2d76715e85ecd4",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "It’s Howard Lutnick’s turn in the barrel",
-      "summary": "The commerce secretary will appear before the Senate Banking Committee to answer questions about his role in the flow of Nvidia’s advanced chips into China.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/17/its-howard-lutnicks-turn-barrel/",
-      "published": "2026-12-17T10:23:17+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "fd16afbd681e253a",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Plot Twist newsletter: The real mystery of Agatha Christie",
-      "summary": "Andy Miller, our special correspondent, investigates the case of her disappearance",
-      "link": "https://www.economist.com/culture/2026/12/17/plot-twist-newsletter-the-real-mystery-of-agatha-christie",
-      "published": "2026-12-17T10:21:08+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "d775bfef476076ca",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C.",
-      "summary": "A City Council vote on Thursday could force Amazon to change its relationships with the firms that use vans and e-cargo bikes to deliver its packages.",
-      "link": "https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html",
-      "published": "2026-12-17T10:04:30+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "3683a718b6cefb45",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails",
-      "summary": "Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.",
-      "link": "https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html",
-      "published": "2026-12-17T10:04:18+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "5a86671396dbdfc5",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "5 Cultural Moments That Helped Us Survive 2026",
-      "summary": "“MobLand,” Raye and messy ancestors. It may have been a ”tough year,” but the Opinion columnist Tressie McMillan Cottom doesn’t think it was all bad. These are Tressie’s top five cultural moments that helped her get through 2026.",
-      "link": "https://www.nytimes.com/video/opinion/100000011344193/5-cultural-moments-that-helped-us-survive-2026.html",
-      "published": "2026-12-17T10:03:15+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "28cedf71ac9e5b20",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Five Ways the World Made No Sense",
-      "summary": "Before the last gasp of 2026, the satirist Frankie McNamara stares into the abyss and tries to make sense of a year full of contradictions. For Opinion’s 26 Lists That Explain 2026, he bristles at a culture that says one thing and does another.",
-      "link": "https://www.nytimes.com/video/opinion/100000011344190/five-ways-the-world-made-no-sense.html",
-      "published": "2026-12-17T10:03:14+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "806efdc840e2174f",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "3 Things A.I. Can’t Take Away From Us",
-      "summary": "Similar to Grand Theft Auto VI, Pablo Torre wants you to find freedom and go on a side quest. For Opinion’s 26 Lists That Explain 2026, he shares a few activities that A.I. can’t ruin, including “the premise of surprise.”",
-      "link": "https://www.nytimes.com/video/opinion/100000011344177/3-things-ai-cant-take-away-from-us.html",
-      "published": "2026-12-17T10:03:13+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "a0a39cffa6209c55",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Chimp Once Rescued From a Lab Is First to Receive a Pacemaker",
-      "summary": "Once rescued from a lab, the 35-year-old chimp developed a serious heart rhythm disorder earlier this year. “He hasn’t skipped a beat,” a veterinarian said.",
-      "link": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html",
-      "published": "2026-12-17T10:02:32+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "733af6926392d427",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "How A.I. Is Speeding Up the Hunt for New Factory Sites",
-      "summary": "Developers are using new tools to predict everything from how demographic changes could affect the available work force to how developments in preliminary stages can affect a proposal.",
-      "link": "https://www.nytimes.com/2026/12/17/business/ai-factory-warehouse-sites.html",
-      "published": "2026-12-17T10:00:19+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "4d56da319e6a7f8c",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "A Closer Look at Robin Williams’s Dance Number in ‘The Birdcage,’ 30 Years On",
-      "summary": "Thirty years ago, Vincent Paterson created a miniature spectacle for Robin Williams in “The Birdcage.” It merits a fresh round of applause — and a closer look.",
-      "link": "https://www.nytimes.com/2026/12/17/arts/dance/the-birdcage-dance-robin-williams-fosse.html",
-      "published": "2026-12-17T10:00:08+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "fbd34caef0f21901",
-      "source": "The Washington Post",
-      "section": "Business",
-      "title": "There’s an easy way to lower your electricity bill. Here’s how.",
-      "summary": "Making dramatic changes to your electricity consumption isn’t necessary to save.",
-      "link": "https://www.washingtonpost.com/business/2026/12/17/heres-how-lower-your-electricity-bill/",
-      "published": "2026-12-17T10:00:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/business"
-    },
-    {
-      "id": "0e7cd3152de0d03e",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "It reads like a Trump Truth Social post. It’s a Justice Dept. court filing.",
-      "summary": "Court filings defending the president’s D.C. projects borrow his tone, as Attorney General Todd Blanche blurs the line between his agency and the White House.",
-      "link": "https://www.washingtonpost.com/national-security/2026/12/17/trash-island-fake-justice-dept-filings-increasingly-sound-like-trump/",
-      "published": "2026-12-17T10:00:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "afee2005ad5b6441",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Stock Market Today: Nasdaq Jumps More Than 3% on Tech Optimism",
-      "summary": "Dow, S&P 500 also rise after flurry of chip deals restore some optimism in the tech sector",
-      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
-      "published": "2026-12-17T09:48:10+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "3b90d1d7640ac210",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Oil Prices to Trend Lower as Supplies Grow",
-      "summary": "Oil prices were expected to trend lower as supplies grew and the risk premium deflated, Julius Baer said.",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-recent-selling-appears-overdone-1f125846?mod=rss_markets_main",
-      "published": "2026-12-17T09:45:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "bcf247c98606930c",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Read Trump’s message vetoing bill to release more Epstein files",
-      "summary": "President Donald Trump described the bill as unconstitutional, said it would expose the identities of Jeffrey Epstein's victims and accused lawmakers of having the \"Epstein Yips.\"",
-      "link": "https://www.washingtonpost.com/politics/2026/12/17/read-trumps-message-vetoing-bill-release-more-epstein-files/",
-      "published": "2026-12-17T09:41:09+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "29b3ad44407c741a",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Indians are borrowing against their family gold",
-      "summary": "Literally",
-      "link": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
-      "published": "2026-12-17T09:35:00+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "22e07a1237b03631",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "Are ultra-processed foods always bad?",
-      "summary": "A handpicked article read aloud from the latest issue of The Economist",
-      "link": "https://www.economist.com/podcasts/2026/12/17/are-ultra-processed-foods-always-bad",
-      "published": "2026-12-17T09:30:00+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "07590a034a27ce80",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "European Indexes Open Higher on Tech Rebound",
-      "summary": "European indexes opened higher after suffering heavy losses over the week on artificial-intelligence trade fears and interest-rate-hike expectations.",
-      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-3-tracking-wall-street-gains-859fdd92?mod=rss_markets_main",
-      "published": "2026-12-17T08:45:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "ece5b048ffe6b4e6",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Elite NYC Private School Ignored Signs of Sexual Abuse by Teacher, Lawsuit Says",
-      "summary": "Parents of a former Packer Collegiate Institute student say their son, who died of a drug overdose at 27, had told friends he’d been sexually assaulted in the eighth grade.",
-      "link": "https://www.nytimes.com/2026/12/17/nyregion/private-school-sexual-assault.html",
-      "published": "2026-12-17T08:00:05+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "721e672624655a78",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "U.S. Army officer accused of sending spy offer to Russia — by mail",
-      "summary": "The lieutenant colonel’s alleged use of an envelope and stamp to offer his services to Moscow struck experts as a throwback to a bygone era of analog espionage.",
-      "link": "https://www.washingtonpost.com/world/2026/12/17/us-army-officer-accused-sending-spy-offer-russia-by-mail/",
-      "published": "2026-12-17T08:00:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "c0a0643bece3e196",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Trump vetoes new Epstein files measure, risking override by Congress",
-      "summary": "The House plans to vote Thursday morning on an override, which would require a two-thirds majority in both chambers.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/16/trump-vetoes-epstein-files-disclosure-bill/",
-      "published": "2026-12-17T06:12:51+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "6476bccf89fe44b0",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Iran War Pushed Global Coal Use to a Record High",
-      "summary": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
-      "link": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-      "published": "2026-12-17T06:00:06+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "eda5d30045010a69",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook",
-      "summary": "Investors weighed developments in the tech sector against the prospect of more interest-rate increases by the Federal Reserve.",
-      "link": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c?mod=rss_markets_main",
-      "published": "2026-12-17T05:42:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
     }
   ]
 }
