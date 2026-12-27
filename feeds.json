@@ -1,6 +1,266 @@
 {
-  "generatedAt": "2026-12-26T17:33:43.988448+00:00",
+  "generatedAt": "2026-12-27T05:14:17.092755+00:00",
   "items": [
+    {
+      "id": "bd84b81e7461a0d4",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Will Serbia’s New Government Take On Russia?",
+      "summary": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+      "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+      "published": "2026-12-27T05:01:22+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "03a3723e14e5a32f",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Pope Leo Is Still Sometimes Just Bob Prevost",
+      "summary": "Pope Leo often refers to himself by his prepapal name, blurring the boundary between spiritual leader and private individual.",
+      "link": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
+      "published": "2026-12-27T05:01:17+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "c079e9b78b6d4569",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
+      "summary": "The city’s hardware market celebrates grit and self-made fortunes. It is also where parts for Russia’s war machine can change hands.",
+      "link": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
+      "published": "2026-12-27T05:01:10+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "9c4782f40aa83ebf",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "See How China’s Navy Is Advancing in the Pacific",
+      "summary": "An analysis of more than a decade of ship movements shows how Chinese ships are extending their reach.",
+      "link": "https://www.wsj.com/world/asia/see-how-chinas-navy-is-advancing-in-the-pacific-30807f7d?mod=rss_worldnews",
+      "published": "2026-12-27T03:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "cfe41d263fe645ee",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Trump’s Right-Wing Allies in South America Hit a Wall of Discontent",
+      "summary": "Plunging polls, protests and election setbacks threaten to erode a coalition Washington relies on for trade, migration and countering China.",
+      "link": "https://www.wsj.com/world/americas/trumps-right-wing-allies-in-south-america-hit-a-wall-of-discontent-b3628be4?mod=rss_worldnews",
+      "published": "2026-12-27T03:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "393d501274049525",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "The Clue Linking a Chain of European Disasters to Sabotage",
+      "summary": "Many explosions and fires that officials link to Russia happened predawn, an unusual time for industrial accidents.",
+      "link": "https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b?mod=rss_worldnews",
+      "published": "2026-12-27T03:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "60066326d1f78b3e",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Pepper Spray Is Now Easier to Buy in New York",
+      "summary": "Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.",
+      "link": "https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html",
+      "published": "2026-12-27T02:12:18+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "5f57e3cbaa0427ee",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Your Home Insurance Claim Was Denied. Here’s What to Do Next.",
+      "summary": "Homeowners and insurance experts share strategies on how to get claims paid—and at a sum commensurate with the damage.",
+      "link": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40?mod=rss_markets_main",
+      "published": "2026-12-27T02:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "0e3521084b883cf0",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+      "summary": "Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.",
+      "link": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
+      "published": "2026-12-27T02:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "c4c0394de8a9e5ba",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "China Industrial Profit Growth Slows in November",
+      "summary": "",
+      "link": "https://www.wsj.com/articles/china-industrial-profit-growth-slows-in-november-915ab46c?mod=rss_worldnews",
+      "published": "2026-12-27T01:53:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "36dde66eed386f63",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+      "summary": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
+      "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+      "published": "2026-12-27T00:43:01+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "7945a447721dae77",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+      "summary": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+      "published": "2026-12-27T00:02:46+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "460193e83670d252",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Thousands answer Netanyahu’s call to protest Israel’s new government",
+      "summary": "At least 13 police officers were injured in clashes with protesters. Some officials have raised alarm about Netanyahu’s refusal to accept the election results.",
+      "link": "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
+      "published": "2026-12-26T22:39:44+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "5bbaf48c9ae558b3",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+      "summary": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
+      "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+      "published": "2026-12-26T22:27:05+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "da28116f6468271b",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+      "summary": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+      "published": "2026-12-26T22:26:50+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "8a69b314ba20d894",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
+      "summary": "The Israel Defense Forces said in a statement the target was Bilal Abu Issa, whom it identified as Hezbollah’s military chief of staff.",
+      "link": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
+      "published": "2026-12-26T22:24:46+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "cde74bc327f51ad2",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
+      "summary": "The Trump administration asked that the case be steered away from U.S. District Judge Ana Reyes, who has previously clashed with Justice Department lawyers.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/",
+      "published": "2026-12-26T21:00:01+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "f30ca5530bfb74f0",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+      "summary": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+      "published": "2026-12-26T20:45:09+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "2b5870d57678acc8",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+      "summary": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
+      "link": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+      "published": "2026-12-26T20:18:06+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "39871843261f6e8c",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Johnny Flynn, a Shy Actor, Plays Villains on ‘MobLand’ and ‘Harry Potter’",
+      "summary": "He’s gentle in real life. But Johnny Flynn is making a name for himself by playing villains on “MobLand” and the new “Harry Potter” series.",
+      "link": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html",
+      "published": "2026-12-26T20:07:48+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "6d3164d13a04e837",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
+      "summary": "A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.",
+      "link": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
+      "published": "2026-12-26T20:06:22+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "098e1347f2e890b8",
+      "source": "The Washington Post",
+      "section": "Business",
+      "title": "What really happens if you pay the minimums on your credit cards",
+      "summary": "If you pay only what is required, your principal balance will barely decline each month.",
+      "link": "https://www.washingtonpost.com/business/2026/12/26/what-really-happens-if-you-pay-minimums-your-credit-cards/",
+      "published": "2026-12-26T19:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/business"
+    },
+    {
+      "id": "3931d305784de9ed",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+      "summary": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+      "published": "2026-12-26T18:51:15+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "d089b6005bf19abf",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Apparent Russian missile was flying toward arms depot in Finland, military says",
+      "summary": "The commander of the Finnish Air Force said F/A-18 Hornet fighter jets were scrambled to shoot down a missile as it approached a weapons depot.",
+      "link": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/",
+      "published": "2026-12-26T17:54:02+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "af27f68db44916fb",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "published": "2026-12-26T17:51:00+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "dca112d2835a9ce3",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Why Is Unsubscribing Such a Journey?",
+      "summary": "“Signing up takes one click; canceling takes a maze.” But why? The Opinion writer Rotimi Adeoye argues that Congress should pass the Unsubscribe Act, a bipartisan bill that would not only make it easier to withdraw from a commitment, but also save you money.",
+      "link": "https://www.nytimes.com/video/opinion/100000011340981/why-is-unsubscribing-such-a-journey.html",
+      "published": "2026-12-26T17:48:20+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
     {
       "id": "16356c066725e019",
       "source": "The Wall Street Journal",
@@ -10,16 +270,6 @@
       "link": "https://www.wsj.com/sports/basketball/doge-left-him-jobless-now-he-scours-africa-for-americas-next-basketball-star-bc728890?mod=rss_worldnews",
       "published": "2026-12-26T17:00:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "3931d305784de9ed",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-      "summary": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
-      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-      "published": "2026-12-26T16:53:01+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "daa1a1abcf58a2a4",
@@ -80,16 +330,6 @@
       "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
       "published": "2026-12-26T15:45:54+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "7945a447721dae77",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
-      "summary": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
-      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-      "published": "2026-12-26T15:37:45+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
       "id": "67d765785676e299",
@@ -230,16 +470,6 @@
       "link": "https://www.theatlantic.com/books/2026/12/cazalet-chronicles-elizabeth-jane-howard-book-review/689917/?utm_source=feed",
       "published": "2026-12-26T13:20:00+00:00",
       "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "af27f68db44916fb",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-      "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-      "published": "2026-12-26T13:11:02+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
       "id": "35f7087d98ea0e7c",
@@ -462,16 +692,6 @@
       "source_url": "https://feeds.washingtonpost.com/rss/politics"
     },
     {
-      "id": "5bbaf48c9ae558b3",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-      "summary": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
-      "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-      "published": "2026-12-26T10:54:18+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
       "id": "19e42b3a6c70e282",
       "source": "The New York Times",
       "section": "Business",
@@ -482,16 +702,6 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
     },
     {
-      "id": "39871843261f6e8c",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Johnny Flynn, a Shy Actor, Plays Villains on ‘MobLand’ and ‘Harry Potter’",
-      "summary": "He’s gentle in real life. But Johnny Flynn is making a name for himself by playing villains on “MobLand” and the new “Harry Potter” series.",
-      "link": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html",
-      "published": "2026-12-26T10:00:58+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
       "id": "1c822925c85601f9",
       "source": "The New York Times",
       "section": "Home Page",
@@ -500,16 +710,6 @@
       "link": "https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html",
       "published": "2026-12-26T10:00:31+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "2b5870d57678acc8",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
-      "summary": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
-      "link": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-      "published": "2026-12-26T10:00:29+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "b42ce81c5e7135b1",
@@ -958,7 +1158,7 @@
       "title": "Jesus’ Kingdom Was Not of the World",
       "summary": "His refusal to rule earthly kingdoms is still bracing.",
       "link": "https://www.nytimes.com/2026/12/25/opinion/christ-christmas-power-powerlessness.html",
-      "published": "2026-12-25T15:46:50+00:00",
+      "published": "2026-12-25T15:46:51+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
@@ -3262,16 +3462,6 @@
       "source_url": "https://www.theatlantic.com/feed/all/"
     },
     {
-      "id": "dca112d2835a9ce3",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Why Is Unsubscribing Such a Journey?",
-      "summary": "“Signing up takes one click; canceling takes a maze.” But why? The Opinion writer Rotimi Adeoye argues that Congress should pass the Unsubscribe Act, a bipartisan bill that would not only make it easier to withdraw from a commitment, but also save you money.",
-      "link": "https://www.nytimes.com/video/opinion/100000011340981/why-is-unsubscribing-such-a-journey.html",
-      "published": "2026-12-23T17:56:46+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
       "id": "cfce442d0f1346c3",
       "source": "The Wall Street Journal",
       "section": "Opinion",
@@ -3388,7 +3578,7 @@
       "title": "The Chaos of Amazon Is Staring Right at Us",
       "summary": "Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.",
       "link": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
-      "published": "2026-12-23T17:20:31+00:00",
+      "published": "2026-12-23T17:20:32+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
     },
     {
@@ -8340,266 +8530,6 @@
       "link": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
       "published": "2026-12-20T08:53:31+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "f4e92154955b6dc1",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
-      "summary": "A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.",
-      "link": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
-      "published": "2026-12-20T05:01:07+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "3463ddac081ce0a7",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-      "summary": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
-      "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-      "published": "2026-12-20T04:07:34+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "c10c30e629be4cf6",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
-      "summary": "U.S. peace envoys floated to the Kremlin a plan to rethink the continent’s security. Allies asked: Is America still on our side?",
-      "link": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=rss_worldnews",
-      "published": "2026-12-20T02:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "8675909e16829e61",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Somali Refugees Feel Fresh Fear After Rubio Deportation Threat",
-      "summary": "Thousands of Somalis who were admitted to the United States after undergoing rigorous screening have been deemed a threat to the country by the U.S. State Department.",
-      "link": "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html",
-      "published": "2026-12-20T01:56:58+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "aa99430ba1c1f701",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
-      "summary": "The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.",
-      "link": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
-      "published": "2026-12-20T01:07:42+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "b3226ce5b640dae3",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-      "summary": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
-      "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
-      "published": "2026-12-20T00:45:50+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "00bdca5e3342ca1a",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
-      "summary": "An artificial-intelligence team managed my portfolio for weeks. Many of the trades were busts.",
-      "link": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
-      "published": "2026-12-20T00:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "a05bada5d3d7a11c",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "France deploys 70,000 police to stanch protests over high costs",
-      "summary": "An estimated 73,000 protestors participated nationwide and about 650 people were arrested, but no major incidents of violence were reported.",
-      "link": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/",
-      "published": "2026-12-19T21:45:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "672fcec76a2d8770",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
-      "summary": "Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.",
-      "link": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
-      "published": "2026-12-19T21:40:28+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "fffd1f01700fa690",
-      "source": "The Washington Post",
-      "section": "Business",
-      "title": "N.Y. governor to veto nation’s strictest ban on algorithmic pricing",
-      "summary": "The bill aimed to ban companies from charging users different prices based on their shopping history or personal characteristics.",
-      "link": "https://www.washingtonpost.com/business/2026/12/19/ny-governor-veto-nations-strictest-ban-algorithmic-pricing/",
-      "published": "2026-12-19T21:32:35+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/business"
-    },
-    {
-      "id": "815c91246e59bd3a",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Vance defiant as hecklers try to overtake Turning Point speech",
-      "summary": "The vice president is seeking to build his own following as President Donald Trump tests MAGA's loyalty.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/19/vance-defiant-hecklers-try-overtake-turning-point-speech/",
-      "published": "2026-12-19T21:28:57+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "4db4720a0d09957b",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama",
-      "summary": "“Dune: Part Three” was to premiere in China next week. Its costume designer said one ensemble had been inspired by the Tibetan spiritual leader whom China views as a separatist.",
-      "link": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html",
-      "published": "2026-12-19T21:26:29+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "6edcdea899540454",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Oklahoma becomes first state to sue DOJ for records under new Epstein files law",
-      "summary": "Attorney General Gentner Drummond said his office has a duty to investigate any allegations of crimes against Oklahoma women that are mentioned in the documents.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/19/oklahoma-becomes-first-state-sue-doj-records-under-new-epstein-files-law/",
-      "published": "2026-12-19T21:15:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "d6e90a8925ba561d",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "What the new Epstein files law does",
-      "summary": "The Epstein Files Transparency Act II gives states and victims a new way to obtain documents related to the investigation of the late Jeffrey Epstein’s crimes.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/19/what-know-about-epstein-files-transparency-act-ii/",
-      "published": "2026-12-19T21:14:47+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "21b91119710cb227",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Jeffries says Trump’s $6 billion arms sale to Israel is ‘unacceptable’",
-      "summary": "The House Democrats said the agreement was not approved by Congress and violates guardrails meant to protect Palestinian civilians amid the war in the Middle East.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/19/jeffries-says-trumps-6-billion-arms-sale-israel-is-unacceptable/",
-      "published": "2026-12-19T20:54:32+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "4f93bbe0827f621d",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "Netanyahu rallies protesters against Israel’s new government",
-      "summary": "In a video statement to the crowd in Tel Aviv, former prime minister Benjamin Netanyahu railed against Gadi Eisenkot’s coalition and urged continued protests.",
-      "link": "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/",
-      "published": "2026-12-19T20:30:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "642429d158878639",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-      "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
-      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-      "published": "2026-12-19T20:04:12+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "658025b0ba6abd14",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Relationships, Investing and Stripping",
-      "summary": "For Julie financial stability comes with a complex set of pressures.",
-      "link": "https://www.nytimes.com/2026/12/19/opinion/gen-z-economy-stripper.html",
-      "published": "2026-12-19T20:00:05+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "126e774c6e113650",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Senate passes resolution honoring WNBA champs after objections from Ted Cruz",
-      "summary": "The Texas Republican tried to block the resolution honoring the Golden State Valkyries on Thursday, saying it was “advancing DEI.” Friday it passed unanimously.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/19/senate-passes-resolution-honoring-wnba-champs-after-objections-ted-cruz/",
-      "published": "2026-12-19T19:30:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "f3bdfa281ebe1e6f",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
-      "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-      "published": "2026-12-19T19:21:34+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "2e4882eaece7612c",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Holiday Catalogs Don’t Have Prices. Why?",
-      "summary": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
-      "link": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
-      "published": "2026-12-19T19:20:42+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "5bb3df9ec0f206ed",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Three People Rescued After U.S. Strike on Suspected Drug Boat",
-      "summary": "The survivors, who are being taken to Colombia, could offer rare firsthand accounts of Trump’s deadly boat strike campaign.",
-      "link": "https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=rss_worldnews",
-      "published": "2026-12-19T19:19:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "44c35c0887fd3cf3",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
-      "summary": "A mining firm alleges the Trump administration is favoring a company linked to a U.A.E. royal in a dispute over a site with potentially more than $100 billion of gold.",
-      "link": "https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews",
-      "published": "2026-12-19T18:43:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "b95f23462daca1f7",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Doomscroll, Interrupted",
-      "summary": "I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.",
-      "link": "https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html",
-      "published": "2026-12-19T18:27:01+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "30f7927c11b32dd3",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-      "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
-      "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
-      "published": "2026-12-19T18:17:53+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "8bdf46b2cdafcdbe",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "The Dangers of the Anti-Aging Obsession",
-      "summary": "Cosmetic procedures are yet another marker of our societal aversion to getting older.",
-      "link": "https://www.theatlantic.com/newsletters/2026/12/anti-aging-obsession-america/689881/?utm_source=feed",
-      "published": "2026-12-19T17:43:00+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
     }
   ]
 }
