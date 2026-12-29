@@ -533,13 +533,20 @@ def create_scan_page(title):
     return data["id"]
 
 
+NOTION_MAX_CHILDREN_PER_REQUEST = 100  # Notion rejects PATCH .../children with more than 100 blocks at once
+
+
 def append_blocks(page_id, children):
-    http_json(
-        f"https://api.notion.com/v1/blocks/{page_id}/children",
-        method="PATCH",
-        headers=notion_headers(),
-        payload={"children": children},
-    )
+    # Appending to a freshly-created page (no "after" needed): each chunk
+    # lands after whatever the previous chunk just added, so order is kept.
+    for i in range(0, len(children), NOTION_MAX_CHILDREN_PER_REQUEST):
+        chunk = children[i : i + NOTION_MAX_CHILDREN_PER_REQUEST]
+        http_json(
+            f"https://api.notion.com/v1/blocks/{page_id}/children",
+            method="PATCH",
+            headers=notion_headers(),
+            payload={"children": chunk},
+        )
 
 
 def build_prose_summary_blocks(summary_text):
