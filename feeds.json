@@ -1,6 +1,716 @@
 {
-  "generatedAt": "2027-01-01T06:13:42.978376+00:00",
+  "generatedAt": "2027-01-01T19:40:25.165505+00:00",
   "items": [
+    {
+      "id": "95dbfa6c870db126",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Opinion | Israel Can’t Afford to Withdraw From Syria",
+      "summary": "Replacing the IDF with U.N. peacekeepers would revive the illusion of quiet that cost so much in Gaza.",
+      "link": "https://www.wsj.com/opinion/israel-cant-afford-to-withdraw-from-syria-b8b87e72?mod=rss_worldnews",
+      "published": "2027-01-01T19:35:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "61505b4f8012689b",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "The K-12 Education Menu Goes à la Carte",
+      "summary": "A growing number of public-school students have siblings at charter, private or home schools.",
+      "link": "https://www.wsj.com/opinion/the-k-12-education-menu-goes-a-la-carte-23a9fc89?mod=rss_opinion",
+      "published": "2027-01-01T19:33:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "ed96f00ec3f94d77",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Opinion | Notable & Quotable: Mencken Looks Ahead in 1927",
+      "summary": "‘When it comes to future prospects . . . we Americanos have it all over the other peoples of the earth.’",
+      "link": "https://www.wsj.com/opinion/notable-quotable-mencken-looks-ahead-in-1927-ea37cdda?mod=rss_worldnews",
+      "published": "2027-01-01T19:32:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "7c638ae3b63d2d99",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Trump Thinks He Can Break Cuba. He’s Wrong.",
+      "summary": "The island’s future must be decided in Havana, not in Washington.",
+      "link": "https://www.nytimes.com/2026/12/31/opinion/cuba-attack-castro-reform.html",
+      "published": "2027-01-01T19:27:12+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "26ac326437d304bd",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+      "summary": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+      "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+      "published": "2027-01-01T19:19:33+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "e4aa271ea1827935",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+      "summary": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
+      "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+      "published": "2027-01-01T19:13:58+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "dfc85309e1df0b3d",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
+      "summary": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+      "published": "2027-01-01T18:56:39+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "d9b7b3c2792ad38b",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Kevin McCarthy: My Advice to Hakeem Jeffries",
+      "summary": "Lasting change is possible with clarity of purpose and cheerful persistence, even during a period of divided government.",
+      "link": "https://www.nytimes.com/2027/01/01/opinion/kevin-mccarthy-advice-hakeem-jeffries.html",
+      "published": "2027-01-01T18:53:15+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "69d873f14f8f5f6d",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1",
+      "summary": "On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.",
+      "link": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
+      "published": "2027-01-01T18:46:27+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "9bc3f06c7fafbfa2",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+      "summary": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+      "published": "2027-01-01T18:40:55+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "423bba66b400d106",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "A Libertarian Economist’s Century of Lessons",
+      "summary": "Approaching his 100th birthday, the 2002 Nobel Prize winner on what he learned from Adam Smith and why he dislikes the term ‘free market.’",
+      "link": "https://www.wsj.com/opinion/a-libertarian-economists-century-of-lessons-dbd3acae?mod=rss_opinion",
+      "published": "2027-01-01T18:39:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "4708da14a6e8bd38",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Opinion | 2027 Is the Year of the Drone and AI",
+      "summary": "When Donald Trump talks about China, technology and World War III, better not tune out altogether.",
+      "link": "https://www.wsj.com/opinion/2027-is-the-year-of-the-drone-and-ai-c6a39de5?mod=rss_worldnews",
+      "published": "2027-01-01T18:38:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "4e2f5247ce6ba349",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+      "summary": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
+      "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+      "published": "2027-01-01T18:37:27+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "f16339c045b2105f",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+      "summary": "By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.",
+      "link": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+      "published": "2027-01-01T18:18:52+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "b404fcfc9582f50c",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
+      "summary": "Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.",
+      "link": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
+      "published": "2027-01-01T18:15:09+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "1a82df211bc5132b",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+      "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+      "published": "2027-01-01T18:14:21+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "12d2b7271aa72537",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+      "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+      "published": "2027-01-01T18:04:27+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "5ebb98f8aefcac15",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Who Will Keep Us Out of World War III?",
+      "summary": "With wars multiplying, the world is sorely in need of a global peacemaker.",
+      "link": "https://www.nytimes.com/2027/01/01/opinion/war-peace-world-un.html",
+      "published": "2027-01-01T17:56:37+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "cd29b872a70b8cbf",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Why ‘Avengers: Doomsday’ Is So Boring",
+      "summary": "Many of the superheroes of ”Avengers: Doomsday” have become good dads and are now superboring.",
+      "link": "https://www.nytimes.com/2026/12/31/opinion/avengers-doomsday-mcu-dads.html",
+      "published": "2027-01-01T17:44:29+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "f2ee21c1bd816bae",
+      "source": "The Wall Street Journal",
+      "section": "Technology",
+      "title": "Wikipedia Edits and Prada Photos Follow Millennial Governors to Their New Gigs",
+      "summary": "Three newly elected state executives enter governors’ mansions with the baggage of a generation: online history from a more carefree era of the internet.",
+      "link": "https://www.wsj.com/politics/wikipedia-edits-and-prada-photos-follow-millennial-governors-to-their-new-gigs-1672a16a?mod=rss_Technology",
+      "published": "2027-01-01T17:34:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
+    },
+    {
+      "id": "8089c8a979451fe6",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "How Democrats Can Win in 2028",
+      "summary": "The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.",
+      "link": "https://www.nytimes.com/video/opinion/100000011341030/how-democrats-win-in-2028.html",
+      "published": "2027-01-01T17:32:30+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "1882bdd879061f44",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "How Democrats Can Form a Lasting Governing Majority",
+      "summary": "The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.",
+      "link": "https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html",
+      "published": "2027-01-01T17:29:08+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "69327a9ed0f13858",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "How Democrats Can Win in 2028",
+      "summary": "The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.",
+      "link": "https://www.nytimes.com/video/opinion/100000011372761/how-democrats-win-in-2028.html",
+      "published": "2027-01-01T17:28:29+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "b2fed6c7b197fc3d",
+      "source": "The Wall Street Journal",
+      "section": "World News",
+      "title": "Opinion | The Debate Over Medical Assistance in Dying",
+      "summary": "Nearly 50 Canadians a day now end their lives under the law. Readers argue about whether this is an act of mercy or a failure of care.",
+      "link": "https://www.wsj.com/opinion/the-debate-over-medical-assistance-in-dying-3db2bf16?mod=rss_worldnews",
+      "published": "2027-01-01T16:58:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+    },
+    {
+      "id": "375a267edbe6bedd",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "Administrative Bloat Drives Healthcare Costs",
+      "summary": "Roughly one-quarter of American healthcare spending is attributable to waste. Simplifying the bureaucracy is the solution.",
+      "link": "https://www.wsj.com/opinion/administrative-bloat-drives-healthcare-costs-e6e1df48?mod=rss_opinion",
+      "published": "2027-01-01T16:58:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "e2e44277255b04bc",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "Calling for a Truce in the Leaf-Blower Battle",
+      "summary": "Residents annoyed by the sound and exhaust from gas-powered equipment can work with landscapers to find solutions.",
+      "link": "https://www.wsj.com/opinion/calling-for-a-truce-in-the-leaf-blower-battle-194f49df?mod=rss_opinion",
+      "published": "2027-01-01T16:57:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "c13fa5828862854b",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "I Was Once Time Magazine’s Person of the Year",
+      "summary": "And come to think of it, so were you.",
+      "link": "https://www.wsj.com/opinion/i-was-once-time-magazines-person-of-the-year-a98de1aa?mod=rss_opinion",
+      "published": "2027-01-01T16:56:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "4c5c59bc1dfee801",
+      "source": "The Wall Street Journal",
+      "section": "Opinion",
+      "title": "Warren Buffett Showed That Wealth Propels Philanthropy",
+      "summary": "Imagine what would happen if government allowed more wealth creation without excessive taxation.",
+      "link": "https://www.wsj.com/opinion/warren-buffett-showed-that-wealth-propels-philanthropy-8640a287?mod=rss_opinion",
+      "published": "2027-01-01T16:55:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+    },
+    {
+      "id": "66bfdba488691f68",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Mamdani Ran on Big Promises. How Has He Done So Far?",
+      "summary": "Mayor Zohran Mamdani vowed to make “relentless improvement” in New Yorkers’ lives as mayor. He has made good on some campaign promises but has abandoned others.",
+      "link": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html",
+      "published": "2027-01-01T16:54:45+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "af3e2daec7b15268",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "How One Democrat Overcame Attacks on Transgender Issues",
+      "summary": "In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.",
+      "link": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
+      "published": "2027-01-01T16:33:26+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "5f6698c85f4523d7",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "The “Checks and Balance” mailbag",
+      "summary": "Our weekly podcast on America. This week, we kick off 2027 by answering your questions",
+      "link": "https://www.economist.com/podcasts/2027/01/01/the-checks-and-balance-mailbag",
+      "published": "2027-01-01T16:15:00+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "904e9c8fbcaab1c2",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "J.K. Rowling, Her Books and Her Beliefs",
+      "summary": "Readers respond to a guest essay about how the reputation of the author of the Harry Potter series has been affected by her views on trans people. Also: Guatemala’s past and present.",
+      "link": "https://www.nytimes.com/2027/01/01/opinion/rowling-trans-rights.html",
+      "published": "2027-01-01T16:10:11+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "6d60b2f7b6982730",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "Argentina’s Milei leans on Trump friendship in push to win Falklands from U.K.",
+      "summary": "Argentina has never relinquished its claims to the British-controlled islands. President Javier Milei says his ties to the White House could change the equation.",
+      "link": "https://www.washingtonpost.com/world/2027/01/01/argentinas-milei-leans-trump-friendship-push-win-falklands-uk/",
+      "published": "2027-01-01T15:37:39+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "17ab4ead1943e89a",
+      "source": "The Washington Post",
+      "section": "World",
+      "title": "See how the world celebrated to welcome in 2027",
+      "summary": "From fireworks to drone shows and New Year’s Day swims, here’s how people around the world began 2027.",
+      "link": "https://www.washingtonpost.com/world/2027/01/01/see-how-world-celebrated-welcome-2027/",
+      "published": "2027-01-01T15:28:59+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    {
+      "id": "0a9e2a8d53c54773",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+      "summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+      "link": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+      "published": "2027-01-01T15:16:44+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "43472f95bd9ba213",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+      "summary": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
+      "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+      "published": "2027-01-01T14:22:17+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "4a9d88715a60deaf",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
+      "summary": "The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.",
+      "link": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
+      "published": "2027-01-01T14:00:05+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "679f0db2b16cb436",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+      "summary": "The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.",
+      "link": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
+      "published": "2027-01-01T13:48:22+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "e11ab375b5a057a1",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Bad, Vibe. Very Bad.",
+      "summary": "The vibe has become an all-purpose explanation for whatever you currently wish, fear, imagine or project onto the world.",
+      "link": "https://www.nytimes.com/2027/01/01/opinion/vibe-shift-culture-politics.html",
+      "published": "2027-01-01T13:19:00+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "a3d8a6fb3cf3fee8",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Eight Big Predictions for Tech in 2027",
+      "summary": "Can AI overcome its PR crisis?",
+      "link": "https://www.theatlantic.com/podcasts/2027/01/galaxy-brain-eight-big-predictions-tech-2027/689898/?utm_source=feed",
+      "published": "2027-01-01T13:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "e3f40fc0e1030f85",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Cover Story newsletter: Change in Cuba requires patience. Donald Trump has none",
+      "summary": "An exclusive look at how we designed our cover",
+      "link": "https://www.economist.com/the-world-this-week/2027/01/01/cover-story-newsletter-change-in-cuba-requires-patience-donald-trump-has-none",
+      "published": "2027-01-01T12:49:54+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "7321ed85756c49ce",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+      "summary": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”",
+      "link": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+      "published": "2027-01-01T12:17:11+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "190483f6bf55e260",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Resolve to Read These Seven Books",
+      "summary": "Literature shouldn’t be part of a dreary routine, like eating your vegetables. In 2027, try these unconventional titles, each beautiful and bizarre in its own way.",
+      "link": "https://www.theatlantic.com/books/2027/01/anti-resolution-reading-list-2027-new-year/689971/?utm_source=feed",
+      "published": "2027-01-01T12:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "2f9abfbc7b8e4b45",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "The ‘TMZ Question’ Is Taking Over Capitol Hill",
+      "summary": "The outlet rarely bothers with policy issues. It just wants to see some viral authenticity.",
+      "link": "https://www.theatlantic.com/politics/2027/01/tmz-dc-washington-pop-politics/689939/?utm_source=feed",
+      "published": "2027-01-01T12:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "d042e629a41b721a",
+      "source": "The Atlantic",
+      "section": "All Stories",
+      "title": "Photographs Do Not Exist Anymore",
+      "summary": "I tried to cull the 50,000 pictures on my iPhone. Now I don’t know what a photo is.",
+      "link": "https://www.theatlantic.com/ideas/2027/01/iphone-storage-photos-deleting/689927/?utm_source=feed",
+      "published": "2027-01-01T12:00:00+00:00",
+      "source_url": "https://www.theatlantic.com/feed/all/"
+    },
+    {
+      "id": "625e6b9444c4f270",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Your Anti-Resolutions",
+      "summary": "What readers are resolving not to do in 2027",
+      "link": "https://www.nytimes.com/2027/01/01/briefing/your-anti-resolutions.html",
+      "published": "2027-01-01T11:05:34+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "4f5d8c5016a87229",
+      "source": "The New York Times",
+      "section": "Technology",
+      "title": "2026 Was Unpredictable. 2027 Will Be Impossible.",
+      "summary": "“Predictions are always wrong. Reality is always so much crazier and more surprising and creative than anything that we could imagine.”",
+      "link": "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html",
+      "published": "2027-01-01T11:00:19+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+    },
+    {
+      "id": "f23be3a95c83759d",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "Banning Chinese E.V.s Won’t Help U.S. Automakers",
+      "summary": "Banning Chinese E.V.s will put Detroit further behind the curve.",
+      "link": "https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html",
+      "published": "2027-01-01T11:00:19+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "043863ec253ea6e9",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "What a Different Kind of Calendar Can Teach Us",
+      "summary": "Egyptians once used special page-a-day calendars to track their year. We can still learn from that model as we each consider what a new year should be.",
+      "link": "https://www.nytimes.com/2027/01/01/opinion/new-year-calendar-ancient-egypt-islam-christian.html",
+      "published": "2027-01-01T11:00:09+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "64c85939f7baf7e0",
+      "source": "The New York Times",
+      "section": "Opinion",
+      "title": "I Miss When Technology Was Just Annoying",
+      "summary": "Thirty years ago, Microsoft debuted Clippy, an animated assistant intended to ease users into the computer era. Have we learned nothing since then?",
+      "link": "https://www.nytimes.com/2027/01/01/opinion/technology-ai-microsoft-clippy-assistant.html",
+      "published": "2027-01-01T11:00:05+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
+    },
+    {
+      "id": "2970e00f4664e0f7",
+      "source": "The Wall Street Journal",
+      "section": "Technology",
+      "title": "This Economist Has a Way to Make Resolutions Stick. It Involves Rolling the Dice.",
+      "summary": "Randomization can make New Year’s goals accessible—and enjoyable.",
+      "link": "https://www.wsj.com/lifestyle/randomization-resolution-new-years-97ebc64a?mod=rss_Technology",
+      "published": "2027-01-01T11:00:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
+    },
+    {
+      "id": "54ae0edf21618277",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
+      "summary": "North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.",
+      "link": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
+      "published": "2027-01-01T10:41:08+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "c4643a702fc62d27",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Future-grazing: our predictions for 2027",
+      "summary": "Our “World Ahead” analysis, and the conclusion of our night-sky-wonderment series",
+      "link": "https://www.economist.com/podcasts/2027/01/01/future-grazing-our-predictions-for-2027",
+      "published": "2027-01-01T10:30:00+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "bd13396eb5a7c154",
+      "source": "The Wall Street Journal",
+      "section": "Markets",
+      "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
+      "summary": "Once coveted for its celebrity-like status, the top job at many regional and community banks is losing candidates to more glamorous areas of finance.",
+      "link": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
+      "published": "2027-01-01T10:30:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+    },
+    {
+      "id": "0d45c6dd7b61ac53",
+      "source": "The Wall Street Journal",
+      "section": "Technology",
+      "title": "Forget Humanoids. The Real Robot Revolution Is 52 Tons of Construction Muscle.",
+      "summary": "In an industry facing static productivity, an aging workforce and the biggest projects ever, autonomous excavators are riding to the rescue.",
+      "link": "https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b?mod=rss_Technology",
+      "published": "2027-01-01T10:30:00+00:00",
+      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
+    },
+    {
+      "id": "304d7c45268d06c1",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+      "summary": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+      "published": "2027-01-01T10:08:46+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "52eb9bbdac6a4764",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+      "summary": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
+      "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+      "published": "2027-01-01T10:02:06+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "51ff0d7ea3167109",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Trump’s Ban on Payments to Somalia May Backfire",
+      "summary": "Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.",
+      "link": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
+      "published": "2027-01-01T10:02:02+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "0b2626ee2b5e9ece",
+      "source": "The New York Times",
+      "section": "Business",
+      "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+      "summary": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
+      "link": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+      "published": "2027-01-01T10:01:46+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "id": "fa448ff88bb9fe3e",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
+      "summary": "G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.",
+      "link": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
+      "published": "2027-01-01T10:01:33+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "d73c0842a77d76b3",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "The Coming Collision Between Congress’s Wish List and Social Security",
+      "summary": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
+      "link": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+      "published": "2027-01-01T10:00:45+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "49ef159102595df2",
+      "source": "The New York Times",
+      "section": "Technology",
+      "title": "How AI is Changing Movies and TV, According to Christopher Nolan, the ‘South Park’ Creators and Others",
+      "summary": "We asked filmmakers, stars and executives, including Christopher Nolan, Matt Stone and Trey Parker, and Brit Marling, about the changes overtaking their industry.",
+      "link": "https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html",
+      "published": "2027-01-01T10:00:41+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+    },
+    {
+      "id": "42156057a41ed904",
+      "source": "The New York Times",
+      "section": "Home Page",
+      "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+      "summary": "The alarming consequences of offloading our cognitive tasks to machines.",
+      "link": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+      "published": "2027-01-01T10:00:25+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+    },
+    {
+      "id": "1d421b786f4e2885",
+      "source": "The Washington Post",
+      "section": "Business",
+      "title": "This 2027 move sounds extreme, but it could be just what your finances need",
+      "summary": "This one move could be the financial reset you need for the coming year.",
+      "link": "https://www.washingtonpost.com/business/2027/01/01/try-no-spend-january-your-new-year-resolution/",
+      "published": "2027-01-01T10:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/business"
+    },
+    {
+      "id": "82f87965208ff2ad",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Democrats have a strategy to make the most of investigating Trump",
+      "summary": "Dems say they must strike a balance while dividing the investigatory pie as they look to avoid duplicative efforts and keep legislation affordable.",
+      "link": "https://www.washingtonpost.com/politics/2027/01/01/how-democrats-are-strategizing-make-most-investigating-trump/",
+      "published": "2027-01-01T10:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "8937471ef253a369",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "House lawmakers aiming for child-friendly rule changes in next Congress",
+      "summary": "The incoming freshman class includes what is probably a record number of working mothers of young children.",
+      "link": "https://www.washingtonpost.com/politics/2026/11/29/house-lawmakers-aiming-child-friendly-changes-next-congress/",
+      "published": "2027-01-01T10:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "48622e955f0216a4",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "How the new GOP minority leaders plan to navigate the Democratic majority",
+      "summary": "John Thune and Jim Jordan, the incoming Republican leaders in the Senate and House, are an odd couple with a shared goal.",
+      "link": "https://www.washingtonpost.com/politics/2027/01/01/how-new-gop-minority-leaders-plan-navigate-new-democratic-majority/",
+      "published": "2027-01-01T10:00:00+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "id": "a16ac39c3af51fe7",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
+      "summary": "For three straight weeks, large demonstrations in Israel against the new government have descended into riots, with attacks on Arabs and clashes with the police.",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
+      "published": "2027-01-01T09:59:03+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "1f5d2c82086b68ce",
+      "source": "The Economist",
+      "section": "Latest Stories",
+      "title": "Dating with autism: a parents’ guide",
+      "summary": "For families of autistic adults, the hardest question is when to let go",
+      "link": "https://www.economist.com/interactive/1843/2027/01/01/dating-with-autism-a-parents-guide",
+      "published": "2027-01-01T09:10:19+00:00",
+      "source_url": "https://www.economist.com/latest/rss.xml"
+    },
+    {
+      "id": "40cb711c383c91f9",
+      "source": "The New York Times",
+      "section": "World",
+      "title": "New Year’s 2027: Celebrations Around the World",
+      "summary": "See how people across the globe ushered in the new year.",
+      "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+      "published": "2027-01-01T08:55:18+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "id": "f1493401876127f9",
+      "source": "The Washington Post",
+      "section": "Politics",
+      "title": "Panel advances Trump plan to build plaza at Lincoln Memorial, paint Eisenhower building",
+      "summary": "Officials also advanced the president’s plan to overhaul the Tidal Basin area, in a marathon session that began on the last day of the year.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/31/trump-lincoln-memorial-promenade-moves-forward-after-panel-vote/",
+      "published": "2027-01-01T06:53:34+00:00",
+      "source_url": "https://feeds.washingtonpost.com/rss/politics"
+    },
     {
       "id": "b5399e1dd51fe60a",
       "source": "The New York Times",
@@ -12,54 +722,14 @@
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
-      "id": "5ebb98f8aefcac15",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "We Know How to Start Wars. We’ve Forgotten How to End Them.",
-      "summary": "With wars multiplying, the world is sorely in need of a global peacemaker.",
-      "link": "https://www.nytimes.com/2027/01/01/opinion/war-peace-world-un.html",
-      "published": "2027-01-01T06:00:05+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "f1493401876127f9",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Federal panel advances Trump’s plans to remake Lincoln Memorial, Tidal Basin",
-      "summary": "Officials also were poised early Saturday to approve the president’s plan to paint the Eisenhower Executive Office Building, in a marathon session that began on the last day of the year.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/31/trump-lincoln-memorial-promenade-moves-forward-after-panel-vote/",
-      "published": "2027-01-01T05:38:31+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "40cb711c383c91f9",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "New Year’s 2027: Celebrations Around the World",
-      "summary": "See how people across the globe ushered in the new year.",
-      "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-      "published": "2027-01-01T05:22:07+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "e4aa271ea1827935",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
-      "summary": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
-      "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
-      "published": "2027-01-01T05:01:04+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
       "id": "ad7db2449be3f7ab",
       "source": "The New York Times",
-      "section": "Home Page",
+      "section": "Business",
       "title": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
       "summary": "Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.",
       "link": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
-      "published": "2027-01-01T05:00:25+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+      "published": "2027-01-01T05:00:26+00:00",
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
     },
     {
       "id": "0d164670c043eccd",
@@ -128,7 +798,7 @@
       "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
       "summary": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
       "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-      "published": "2027-01-01T02:39:53+00:00",
+      "published": "2027-01-01T02:39:54+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
@@ -172,16 +842,6 @@
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
     },
     {
-      "id": "0a9e2a8d53c54773",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-      "summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
-      "link": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
-      "published": "2027-01-01T01:39:05+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
       "id": "5fc49fd0df5e9918",
       "source": "The New York Times",
       "section": "Home Page",
@@ -218,7 +878,7 @@
       "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
       "summary": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
       "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-      "published": "2027-01-01T00:21:33+00:00",
+      "published": "2027-01-01T00:21:34+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
     },
     {
@@ -270,16 +930,6 @@
       "link": "https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06?mod=rss_Technology",
       "published": "2026-12-31T23:57:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
-    },
-    {
-      "id": "cd29b872a70b8cbf",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Why ‘Avengers: Doomsday’ Is So Boring",
-      "summary": "Many of the superheroes of ”Avengers: Doomsday” have become good dads, and are now superboring.",
-      "link": "https://www.nytimes.com/2026/12/31/opinion/avengers-doomsday-mcu-dads.html",
-      "published": "2026-12-31T23:49:25+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
       "id": "5f0923a66207a147",
@@ -1079,16 +1729,6 @@
       "summary": "President Trump has been hinting at an attack on Cuba for weeks. But why now? In a live conversation on “The Opinions,” the historian Michael Bustamante explains the historical significance of the timing and why Trump may want to act before a Democratic Congress takes office.",
       "link": "https://www.nytimes.com/video/opinion/100000011370139/trumps-cuba-gamble.html",
       "published": "2026-12-31T14:44:31+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "7c638ae3b63d2d99",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Trump Thinks He Can Break Cuba. He’s Wrong.",
-      "summary": "The island’s future must be decided in Havana, not in Washington.",
-      "link": "https://www.nytimes.com/2026/12/31/opinion/cuba-attack-castro-reform.html",
-      "published": "2026-12-31T14:17:23+00:00",
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
     },
     {
@@ -2960,16 +3600,6 @@
       "link": "https://www.economist.com/briefing/2026/12/30/how-bad-a-disaster-will-it-take-to-slow-down-ai-development",
       "published": "2026-12-30T12:51:44+00:00",
       "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "dfc85309e1df0b3d",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
-      "summary": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
-      "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
-      "published": "2026-12-30T12:31:35+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
     },
     {
       "id": "301d26c514e96e22",
@@ -8240,436 +8870,6 @@
       "link": "https://www.wsj.com/opinion/i-miss-freshman-english-before-chatgpt-88f1cece?mod=rss_Technology",
       "published": "2026-12-25T19:57:00+00:00",
       "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
-    },
-    {
-      "id": "1f29498ab3818612",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-      "summary": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-      "published": "2026-12-25T17:47:16+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "8d59615492790cab",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "King Charles warns technology must not overtake ‘light of humanity within us’",
-      "summary": "The king used his annual Christmas speech to express concern for the role of humans amid technological advances.",
-      "link": "https://www.washingtonpost.com/world/2026/12/25/king-charles-delivers-monarchy-annual-christmas-message/",
-      "published": "2026-12-25T17:06:53+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "7fd6eb93c08b5292",
-      "source": "The Wall Street Journal",
-      "section": "Technology",
-      "title": "Every Business in America Wants to Know: Are You a Superuser?",
-      "summary": "Companies now count on their biggest fans to generate an outsize portion of revenue through premium subscriptions and perks.",
-      "link": "https://www.wsj.com/tech/personal-tech/super-users-tech-and-media-walmart-spotify-amc-ca288617?mod=rss_Technology",
-      "published": "2026-12-25T17:00:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD"
-    },
-    {
-      "id": "658c1cd6bc1c7dca",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "The Difference Between Health and Healthcare",
-      "summary": "We should judge our system not simply by the volume of medical services that Americans use, but by the health those services produce.",
-      "link": "https://www.wsj.com/opinion/the-difference-between-health-and-healthcare-ccf83e34?mod=rss_opinion",
-      "published": "2026-12-25T16:52:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "6e440df46929a3d8",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Opinion | The Blind Spots in Rahm Emanuel’s Middle East Thinking",
-      "summary": "The tenuous hold of the Syrian government on various armed factions and the immense Turkish influence inside Syria are future problems for the U.S.",
-      "link": "https://www.wsj.com/opinion/the-blind-spots-in-rahm-emanuels-middle-east-thinking-9def2007?mod=rss_worldnews",
-      "published": "2026-12-25T16:51:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "b3a2271a423b88aa",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Opinion | Cuba’s Long Wait for Liberty",
-      "summary": "While the world debates and the years go by, millions of Cubans continue to suffer.",
-      "link": "https://www.wsj.com/opinion/cubas-long-wait-for-liberty-5680ebd7?mod=rss_worldnews",
-      "published": "2026-12-25T16:50:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "bd401e2696baf682",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "Why Gentle Parenting Needs a New Makeover",
-      "summary": "Can’t two things be true at the same time?",
-      "link": "https://www.wsj.com/opinion/why-gentle-parenting-needs-a-new-makeover-4d9e2b39?mod=rss_opinion",
-      "published": "2026-12-25T16:50:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "d94ecbeb0c868c28",
-      "source": "The Wall Street Journal",
-      "section": "Opinion",
-      "title": "Where’s the GOP Optimism?",
-      "summary": "The American public gets inundated with negative press, while Republicans do little to counter the rhetoric.",
-      "link": "https://www.wsj.com/opinion/wheres-the-gop-optimism-30c3cc73?mod=rss_opinion",
-      "published": "2026-12-25T16:49:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
-    },
-    {
-      "id": "c5fcc950b2d2c9c3",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "Pope Leo shares plea to remember suffering children in Christmas speech",
-      "summary": "The American pope, marking his second Christmas as head of the Roman Catholic church, calls on believers to remember the “joy of helping others.”",
-      "link": "https://www.washingtonpost.com/world/2026/12/25/pope-leo-xiv-asks-believers-remember-children-suffering-wars/",
-      "published": "2026-12-25T16:19:51+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "277c5b5f685b26b9",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "A Starburst Galaxy",
-      "summary": "Day 25 of the 2026 Space Telescope Advent Calendar",
-      "link": "https://www.theatlantic.com/photography/2026/12/day-25-2026-space-telescope-advent-calendar-starburst-galaxy/689748/?utm_source=feed",
-      "published": "2026-12-25T16:07:35+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "4bc44751ac8e2cd0",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Every Gilded Age Gets the Aesthetic It Deserves",
-      "summary": "If bad taste was once a social crime, now good taste is looked on as inauthentic, elitist and irrelevant.",
-      "link": "https://www.nytimes.com/2026/12/25/opinion/tech-ceos-taste-fashion.html",
-      "published": "2026-12-25T16:00:05+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "625302990c7cbecb",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
-      "summary": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
-      "published": "2026-12-25T15:50:06+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "22e7ce55e14f7dcc",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "Jesus’ Kingdom Was Not of the World",
-      "summary": "His refusal to rule earthly kingdoms is still bracing.",
-      "link": "https://www.nytimes.com/2026/12/25/opinion/christ-christmas-power-powerlessness.html",
-      "published": "2026-12-25T15:46:51+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "ad69138181d492fc",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Clint Eastwood’s Parallel Career as a Real Estate Developer",
-      "summary": "Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.",
-      "link": "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html",
-      "published": "2026-12-25T15:44:11+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "9e17032bf9aee461",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
-      "summary": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
-      "link": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
-      "published": "2026-12-25T15:34:32+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "91834ed4f841e97b",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
-      "summary": "Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.",
-      "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
-      "published": "2026-12-25T15:19:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "99b9f85994e2abb9",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "The Most Memorable Advice of 2026",
-      "summary": "Atlantic writers on being a good parent, friend, and partner in the new year",
-      "link": "https://www.theatlantic.com/newsletters/2026/12/most-memorable-advice-2026/689963/?utm_source=feed",
-      "published": "2026-12-25T13:30:00+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "c41e2006d5279f06",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "What Nepal’s Flood Survivors Need to Rebuild",
-      "summary": "Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.",
-      "link": "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html",
-      "published": "2026-12-25T13:23:44+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "a2bb6b29f86989b8",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "The Dangerous Appeal of a ‘Coherent Lie’",
-      "summary": "Why do authoritarian leaders command so much power in modern life? On “The Ezra Klein Show,” the author Meghan O’Gieblyn draws on the theorist Simone Weil to explore why people are drawn to a “coherent lie” over an “incoherent” one.",
-      "link": "https://www.nytimes.com/video/opinion/100000011341056/the-dangerous-appeal-of-a-coherent-lie.html",
-      "published": "2026-12-25T13:23:27+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "a655180681f2ce4f",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Sifting Through Other People’s Stuff, He’s Getting a Degree in Real Life",
-      "summary": "In high school, Michael Haskell made $7,000 a month flipping the contents of storage units. He is now in college in Atlanta, where he keeps uncovering cryptic personal stories.",
-      "link": "https://www.nytimes.com/2026/12/25/style/sifting-through-other-peoples-stuff-hes-getting-a-degree-in-real-life.html",
-      "published": "2026-12-25T13:15:19+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "8f0000ae3471ef8d",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "Who Will You Be at the End of the World?",
-      "summary": "The hidden hope in Emily St. John Mandel’s fiction",
-      "link": "https://www.theatlantic.com/podcasts/2026/12/emily-st-john-mandel-exit-party-timelines/689840/?utm_source=feed",
-      "published": "2026-12-25T13:00:00+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "d934116d70c7a1cf",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Clint Eastwood: Protean Artist, Oscar Whisperer and Fashion Influencer",
-      "summary": "Critics and reporters for The New York Times talk about what Eastwood meant to them beyond the catchphrases and the squint.",
-      "link": "https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html",
-      "published": "2026-12-25T12:56:24+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "3156d2970604aed1",
-      "source": "The Wall Street Journal",
-      "section": "World News",
-      "title": "Ukrainians Celebrate Christmas Despite Blackouts and Missiles",
-      "summary": "Kyivites are determined to celebrate the holiday even as the volume of incoming Russian fire has been greater than ever.",
-      "link": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51?mod=rss_worldnews",
-      "published": "2026-12-25T12:27:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
-    },
-    {
-      "id": "a394f1baad2e7f38",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "The Loss of Herd Immunity, and Trust, Fuels Measles Outbreaks",
-      "summary": "Readers worry about the dangers of vaccine skepticism. Also: The Senate is urged to prevent military action against Cuba.",
-      "link": "https://www.nytimes.com/2026/12/25/opinion/measles-outbreak.html",
-      "published": "2026-12-25T12:00:05+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "39379caf25b02727",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "The Misunderstood Story of Two of America’s Most Famous Songs",
-      "summary": "“God Bless America” and “This Land Is Your Land” grew out of a divisive World War II–era political debate. But more unites the songs and their authors than separates them.",
-      "link": "https://www.theatlantic.com/ideas/2026/12/irving-berlin-woody-guthrie/689965/?utm_source=feed",
-      "published": "2026-12-25T12:00:00+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "61373cdbe07a1a57",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "Joe Biden’s Winter",
-      "summary": "A former president with a long legacy is now remembered for his worst decision.",
-      "link": "https://www.theatlantic.com/politics/2026/12/joe-biden-legacy/689944/?utm_source=feed",
-      "published": "2026-12-25T12:00:00+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "ed7043d3cb2f2b35",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "The Surprising Thing About the New <em>Harry Potter </em>Series",
-      "summary": "More than previous adaptations, the HBO show attempts to define itself as something emotionally new.",
-      "link": "https://www.theatlantic.com/culture/2026/12/harry-potter-hbo-show-tv-review/689918/?utm_source=feed",
-      "published": "2026-12-25T12:00:00+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "7f6a39fc143c6eab",
-      "source": "The Atlantic",
-      "section": "All Stories",
-      "title": "68 Facts That Blew Our Minds in 2026",
-      "summary": "Corned porpoise, anyone?",
-      "link": "https://www.theatlantic.com/science/2026/12/68-science-health-tech-facts/689904/?utm_source=feed",
-      "published": "2026-12-25T12:00:00+00:00",
-      "source_url": "https://www.theatlantic.com/feed/all/"
-    },
-    {
-      "id": "15c0095c511282de",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
-      "summary": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
-      "link": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
-      "published": "2026-12-25T11:58:54+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "c9ed295d5aa08178",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Christmas Wishes",
-      "summary": "A message for the holiday.",
-      "link": "https://www.nytimes.com/2026/12/25/briefing/christmas-wishes.html",
-      "published": "2026-12-25T11:34:48+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "7f4539c77d3ed75a",
-      "source": "The New York Times",
-      "section": "Technology",
-      "title": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
-      "summary": "“You shouldn’t overbeat scrambled eggs.”",
-      "link": "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
-      "published": "2026-12-25T11:00:16+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
-    },
-    {
-      "id": "c62fc7754001721e",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "‘You Need Help? They Got You’: The Charity Helping People Build a New Life",
-      "summary": "Catholic Charities of New York trains people to become home health aides and helps them secure their first position.",
-      "link": "https://www.nytimes.com/2026/12/25/opinion/communities-fund-catholic-charities.html",
-      "published": "2026-12-25T11:00:10+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "a0799d8e52fdad05",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "The Christmas truce: When the Western Front broke out in soccer",
-      "summary": "For a few hours, British and German soldiers sang carols, exchanged tobacco and chocolate and allegedly enjoyed a kickabout.",
-      "link": "https://www.washingtonpost.com/nation/2026/12/25/christmas-truce-when-western-front-broke-out-soccer/",
-      "published": "2026-12-25T11:00:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
-    },
-    {
-      "id": "0f33e966c037f904",
-      "source": "The Wall Street Journal",
-      "section": "Markets",
-      "title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
-      "summary": "Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.",
-      "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
-      "published": "2026-12-25T10:30:00+00:00",
-      "source_url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-    },
-    {
-      "id": "784841142769c3b8",
-      "source": "The Economist",
-      "section": "Latest Stories",
-      "title": "How fast do you lose fitness?",
-      "summary": "Gym rats seem to have it better than cardio nuts",
-      "link": "https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness",
-      "published": "2026-12-25T10:21:45+00:00",
-      "source_url": "https://www.economist.com/latest/rss.xml"
-    },
-    {
-      "id": "4e291d47d2ede627",
-      "source": "The New York Times",
-      "section": "Home Page",
-      "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-      "summary": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-      "link": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
-      "published": "2026-12-25T10:01:22+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
-    },
-    {
-      "id": "e2ecf420f3dd80a3",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.",
-      "summary": "The Mexican government put nearly 1,800 vehicles and 50 properties up for sale just before the holidays. People came to buy everything from motorcycles to office buildings.",
-      "link": "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html",
-      "published": "2026-12-25T10:01:02+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "880377b0bc9fb35d",
-      "source": "The New York Times",
-      "section": "Business",
-      "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
-      "summary": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
-      "link": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
-      "published": "2026-12-25T10:00:55+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
-    },
-    {
-      "id": "7474e500358b9dbb",
-      "source": "The New York Times",
-      "section": "World",
-      "title": "The Priest Who Became a D.J.",
-      "summary": "On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
-      "published": "2026-12-25T10:00:12+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-    },
-    {
-      "id": "9b492cdfdf98e767",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Led by a Republican, Colonial Williamsburg hopes to heal the culture wars",
-      "summary": "Carly Fiorina is spearheading an ambitious play for a more prominent role in the nation’s discourse about civics and history.",
-      "link": "https://www.washingtonpost.com/politics/2026/11/29/led-by-republican-colonial-williamsburg-hopes-heal-culture-wars/",
-      "published": "2026-12-25T10:00:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "0e867d3556f532db",
-      "source": "The Washington Post",
-      "section": "Politics",
-      "title": "Allies say Trump deserves sports president mantle after college sports bill",
-      "summary": "The president has made sports fandom a theme of his second term.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/25/trump-bids-sports-president-mantle-after-college-sports-bill/",
-      "published": "2026-12-25T10:00:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/politics"
-    },
-    {
-      "id": "dc3b0386e2a11e81",
-      "source": "The New York Times",
-      "section": "Opinion",
-      "title": "There’s No Mr. Europe. That’s a Problem.",
-      "summary": "Beset by numerous challenges, Europe’s leaders can muster very little common purpose.",
-      "link": "https://www.nytimes.com/2026/12/25/opinion/europe-elite-far-right.html",
-      "published": "2026-12-25T08:09:32+00:00",
-      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"
-    },
-    {
-      "id": "3a95a178fe8c0b79",
-      "source": "The Washington Post",
-      "section": "World",
-      "title": "Celebrating Christmas in the Holy Land, in a church scarred by arson",
-      "summary": "Taybeh, a Christian town in the Israeli-occupied West Bank, has become a target of intensifying violence by Jewish settlers. Residents say they live in fear.",
-      "link": "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/",
-      "published": "2026-12-25T08:00:00+00:00",
-      "source_url": "https://feeds.washingtonpost.com/rss/world"
     }
   ]
 }
